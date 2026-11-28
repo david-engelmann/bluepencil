@@ -23584,3 +23584,115 @@ in the round dossier, never a silent approximation.
   chars, so the failing limb is the
   manifest key alone. Item 10's
   statement stands as not rendered.
+- BP-384. The post-landing material of
+  PR 87 disposed. No landing comment
+  stands on PR 87: the owner's enqueue
+  comment 7245252283 stands last on
+  the PR, and the Trunk note
+  7244308876 stands in its merged form
+  at 113 chars as the terminal bot
+  artifact, the merge proven by the
+  merged flag, the main ref, and the
+  merge tree at BP-383. Its landing
+  verification stands confirmed at
+  this hand at BP-383: the merge tree
+  equal to the reviewed tree, main at
+  the merge commit
+  6130659aefd406b12feb25edd08e779eaf27
+  b939, the contract on main at
+  829,201 bytes with the Status range
+  at BP-1 to BP-382 and the thirteen
+  repair records outside it; its gate
+  summary agrees with the three
+  reports read whole at this hand,
+  spec PASS with no findings,
+  standards APPROVE with no findings,
+  red team APPROVE with no findings at
+  any grade and every limb executed,
+  the gate FULLY CLEAN, and the
+  owner's only body act at landing the
+  appended gate record, which brought
+  the body from the build lane's
+  20,337 chars to its final 21,500,
+  read back byte-identical. The
+  shell's figure stood at 4,755 chars
+  at the build lane's patch read,
+  posted 2026-11-28T19:07:41Z and
+  never edited, and stands unmoved
+  since, through the merge and after
+  it, so the landing read and this
+  read agree on the figure and the
+  settlement at BP-383 stands. Step 0
+  stood in its rate-limited form on PR
+  87: no review was performed under
+  it, no release-notes appendix was
+  appended to the body, nothing stood
+  to sustain or dismiss, and nothing
+  stands posted on PR 87 after the
+  owner's enqueue comment. BP-382's
+  charges to this round stand disposed
+  as follows: the shell read-back
+  discharged at BP-383, which settles
+  the shell at 4,755 chars as its true
+  final form; Round 51's closure gate
+  figures standing re-measured at this
+  round's base gate in full, charged
+  to the family at BP-385 to BP-388,
+  the closure gate having run on the
+  closure tree
+  c3bda9a5f92a0332997a31fb7604d2b31731
+  7fcd and this round's base tree
+  standing as that same tree, the
+  merge tree equal to the closure
+  tree, so the re-measurement stands
+  on the base tree as it stands; the
+  spec axis's O-1 observation answered
+  by this round's closure item BP-389,
+  which resumes the standing form and
+  enumerates the thirteen repair
+  records by number; and BP-48 carried
+  open by name, untouched by this
+  round as by every round since it was
+  named, its settlement since ruled by
+  David, the package name bluemark
+  with the description line set in the
+  same step, riding the launch-hygiene
+  fold on PR 79 and not a round, and
+  no item of this round reaches for
+  it. Item 8's state stands re-read
+  live at this hand, not carried
+  forward: the repository's homepage
+  field stands null, no website field
+  standing, and its topics stand at
+  ai-agents, developer-tools, and
+  rust, the state identical to Round
+  51's own live read and stated afresh
+  here from this round's read, NOT
+  PASSING as the standing text
+  describes against an earlier round's
+  page verification of peiratrial.dev
+  and rust, cli, deterministic, diff,
+  patch; setting the About field is
+  the owner's act, not a build lane's.
+  The fold's live state at this read
+  stands stated plainly, and not
+  graded: PR 79 stands open on its
+  branch antigravity/launch-hygiene at
+  head
+  7abd636a330c6c998f03b26dad2402c2163b
+  6532 and PR 80 stands open on its
+  branch antigravity/cross-platform-ci
+  at head
+  44cf223bccaad84df507c7a384a1d6a7bd65
+  ea88, both on base main and neither
+  merged, the fold standing charged to
+  merge between rounds under the
+  takeover after this round lands, and
+  this round touches neither branch.
+  The census at this round's base
+  contract stands at twenty-two full
+  occurrences and zero contiguous,
+  re-measured at this hand over the
+  API bytes, the attribution BP-303's
+  nineteen with BP-368's one, BP-374's
+  one, and BP-381's one.
