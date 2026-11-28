@@ -26,3 +26,11 @@ Welcome to the documentation suite for `bluepencil`, the evidence-backed rules f
 - Observations Schema: [`../schema/observations.schema.json`](../schema/observations.schema.json)
 - Proposal Schema: [`../schema/proposal.schema.json`](../schema/proposal.schema.json)
 - Runnable Examples: [`../examples/rules.md`](../examples/rules.md) & [`../examples/observations.json`](../examples/observations.json)
+
+## Distribution, Containers, Manual Page, and Reproducible Benchmarks
+
+- **Unix Installer**: [`../install.sh`](../install.sh) (`curl -fsSL https://raw.githubusercontent.com/david-engelmann/bluepencil/main/install.sh | sh`)
+- **Windows PowerShell Installer**: [`../install.ps1`](../install.ps1) (`irm https://raw.githubusercontent.com/david-engelmann/bluepencil/main/install.ps1 | iex`)
+- **Manual Page**: [`../man/bluepencil.1`](../man/bluepencil.1) (`man ./man/bluepencil.1`)
+- **Container Image**: [`../Dockerfile`](../Dockerfile) (`docker build -t bluepencil:local .`)
+- **Reproducible Scale Benchmark**: [`../scripts/bench.py`](../scripts/bench.py) (`python3 scripts/bench.py`)

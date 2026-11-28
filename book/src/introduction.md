@@ -123,3 +123,7 @@ Closed perfection rounds, 47 of 100.
 ## License
 
 MIT. See the [LICENSE](https://github.com/david-engelmann/bluepencil/blob/main/LICENSE) file.
+
+## Rust Library API Reference
+
+Programmatic callers embedding `bluepencil` as a Rust library crate can browse the hosted `rustdoc` reference at [`https://david-engelmann.github.io/bluepencil/api/bluepencil/index.html`](https://david-engelmann.github.io/bluepencil/api/bluepencil/index.html) (or run `cargo doc --no-deps --open` locally).

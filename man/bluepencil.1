@@ -1,0 +1,48 @@
+.TH BLUEPENCIL 1 "2026-11-27" "bluepencil 0.1.0" "Retrospective Line"
+.SH NAME
+bluepencil \- evidence-driven editor for agent instruction files
+.SH SYNOPSIS
+.B bluepencil propose
+.I rules.md observations.json
+.RI [ "\-o " proposals.json ]
+.br
+.B bluepencil diff
+.I rules.md proposals.json
+.RI [ "\-o " review.diff ]
+.SH DESCRIPTION
+.B bluepencil
+inventories rules inside a Markdown instruction file, joins them with an
+.B observations_version 1.0
+session-evidence JSON file, and generates SHA-256 target-pinned proposals
+to
+.B delete
+ignored rules,
+.B rewrite
+misread rules with quoted evidence, and
+.B promote
+frequently followed buried rules without modifying input files.
+.SH COMMANDS
+.TP
+.BI "propose " "rules.md observations.json " "[\-o " "proposals.json" "]"
+Inventory rules, join observations, and emit a 1.0 proposal JSON file.
+.TP
+.BI "diff " "rules.md proposals.json " "[\-o " "review.diff" "]"
+Verify target SHA-256 and hunk integrity and render a review diff.
+.SH EXIT STATUS
+.TP
+.B 0
+Command succeeded.
+.TP
+.B 1
+Named structural, target-hash, encoding, or I/O refusal.
+.TP
+.B 2
+Command-line usage error.
+.SH EXAMPLES
+.nf
+bluepencil propose examples/rules.md examples/observations.json \
+  -o proposals.json
+bluepencil diff examples/rules.md proposals.json
+.fi
+.SH SEE ALSO
+https://github.com/david-engelmann/bluepencil
