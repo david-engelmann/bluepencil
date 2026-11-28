@@ -23060,3 +23060,94 @@ in the round dossier, never a silent approximation.
   failing limb is the manifest key
   alone. Item 10's statement stands as
   not rendered.
+- BP-377. The post-landing material of
+  PR 85 disposed. No landing comment
+  stands on PR 85: the owner's enqueue
+  comment 7242033948 stands last on
+  the PR, and the Trunk note
+  7240729429 stands in its merged form
+  at 113 chars as the terminal bot
+  artifact, the merge proven by the
+  merged flag, the main ref, and the
+  merge tree at BP-376. Its landing
+  verification stands confirmed at
+  this hand at BP-376: the merge tree
+  equal to the reviewed tree, main at
+  the merge commit
+  4f8c88aeec749c55d8093707cf83bbd9b6ce
+  8630, the contract on main at
+  809,269 bytes with the Status range
+  at BP-1 to BP-375 and the thirteen
+  repair records outside it; its gate
+  summary agrees with the three
+  reports read whole at this hand,
+  spec REPAIR on F-1, standards REPAIR
+  on S-1, the two read axes converging
+  on the one body-only Minor, the
+  body's Step 0 paragraph carrying the
+  appendix pair as unfilled template
+  tokens, red team APPROVE with no
+  findings and every limb executed,
+  and the Minor discharged by the
+  owner's landing body patch, which
+  substituted the pair solved on the
+  patched body and appended the gate
+  record, the appendix preserved byte
+  for byte, the final body standing at
+  23,615 chars read back
+  byte-identical. The shell's figure
+  stood at 10,951 chars at the body's
+  patch read, at 10,953 at the three
+  axes' reads with last edit
+  2026-11-28T14:39:59Z, and at 10,955
+  at the owner's landing read with
+  last edit 2026-11-28T16:10:26Z, and
+  stands unmoved since, through the
+  merge and after it, so the landing
+  read and this read agree on the
+  figure and the settlement at BP-376
+  stands. Step 0 stood in its
+  automatic form on PR 85 in one act,
+  the bot having reviewed at the
+  opening with no duplicate trigger
+  posted: its review of the closure
+  head generated no actionable
+  comments, its recent review status
+  stating so, nothing standing to
+  sustain or dismiss, and its shell
+  and the release-notes appendix
+  standing absorbed by the owner's
+  landing patch and described in the
+  body's gate record. Nothing stands
+  dismissed on PR 85, and nothing
+  stands posted on PR 85 after the
+  owner's enqueue comment. The census
+  at this round's base contract stands
+  at twenty-one full occurrences and
+  zero contiguous, re-measured at this
+  hand over the API bytes, the
+  attribution BP-303's nineteen with
+  BP-368's one and BP-374's one.
+  BP-375's three charges to this round
+  stand disposed as follows: the shell
+  read-back discharged at BP-376,
+  which settles the shell at 10,955
+  chars, last edited
+  2026-11-28T16:10:26Z; Round 50's
+  closure gate figures standing
+  re-measured at this round's base
+  gate in full, charged to the family
+  at BP-378 to BP-381, the closure
+  gate having run on the closure tree
+  218c03966d320e3105ae3291bfef04db2eb9
+  b5bd and this round's base tree
+  standing as that same tree, the
+  merge tree equal to the closure
+  tree, so the re-measurement stands
+  on the base tree as it stands; and
+  BP-48 carried open by name,
+  untouched by this round as by every
+  round since it was named; it is the
+  owner's act, not a build lane's, and
+  no item of this round reaches for
+  it.
