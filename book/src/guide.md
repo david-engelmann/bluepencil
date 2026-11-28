@@ -138,7 +138,7 @@ bluepencil diff [-h] [-o OUTPUT] rules proposals
   ```text
   error, bluepencil never writes to its inputs
   ```
-- When `-o OUTPUT` is used on Unix, `bluepencil` draws 16 bytes from `/dev/urandom`, mixes them through SHA-256 to pick an 8-hex-character sibling temp filename (`<name>.<hex8>`), writes with mode `0600`, and renames atomically onto `OUTPUT`. Note that on builds without an OS entropy implementation (unpatched non-Unix targets), `-o` refuses the write (`error, cannot write the proposal file, ...`), whereas omitting `-o` and redirecting `stdout` works everywhere.
+- When `-o OUTPUT` is used on Unix, `bluepencil` draws 16 bytes from `/dev/urandom`, mixes them through SHA-256 to pick an 8-hex-character sibling temp filename (`<name>.<hex8>`), writes with mode `0600`, and renames atomically onto `OUTPUT`. Note that on builds without an OS entropy implementation (unpatched non-Unix targets), `-o` refuses the write (`error, cannot write the proposal file, ...` from `propose`; `error, cannot write the diff file, ...` from `diff`), whereas omitting `-o` and redirecting `stdout` works everywhere.
 - In `-o` file mode (`Mode::Strict`), unpaired UTF-16 surrogates in JSON strings fail the write cleanly (`exit 1`); on `stdout` (`Mode::Stdout`), CPython `surrogateescape` output rules apply.
 
 ---
@@ -168,7 +168,7 @@ Understanding how `bluepencil` parses Markdown instruction files prevents unexpe
    If a rule's text begins with `[ ] `, `[x] `, or `[X] ` (followed by whitespace and remaining text), the checkbox prefix is stripped from `rule.text` so observations match the clean rule text. When `bluepencil diff` renders the edit, it preserves the original source line in `- - [x] ...` and uses the list marker prefix (`- `) on `+ - ...`.
 
 5. **Indented multi-line continuations**:
-   While a rule is open, any subsequent non-blank line that is not a comment, fence, heading, or list marker and whose leading indentation (in Unicode code points) is **strictly greater** than the opening marker's indentation is appended to `rule.text` separated by `\n`, extending `line_span` to `[start_line, end_line]`. A blank line or unindented prose line closes the open rule.
+   While a rule is open, any subsequent non-blank line that is not a comment, fence, heading, or list marker and whose leading indentation (in Unicode code points) is **strictly greater** than the opening marker's indentation is appended to `rule.text` separated by `\n`, extending `line_span` to `[start_line, end_line]`. An unindented prose line closes the open rule. A blank line does not close it: a blank line only clears pending prose, so an indented continuation after a blank line still joins the open rule.
 
 6. **Fenced code blocks and HTML comments**:
    - **Fences**: A line beginning (after optional whitespace) with 3 or more backticks (`` ``` ``) or tildes (`~~~`) closes any open rule and ignores all lines until a closing fence of at least the same length using the same character (` ``` ` or `~~~`) with nothing else on the line. Bullets inside code examples are therefore never mistaken for rules. If a fence remains unclosed at EOF, `bluepencil` records `"unclosed fence at line N, the rest of the file was read as code"` in `warnings`.
@@ -235,7 +235,7 @@ For each inventoried rule `rule-1 .. rule-N` (0-based `index` in `0 .. total`), 
 | --- | --- | --- |
 | `"delete"` | `counts.ignored >= 2` **and** `counts.followed == 0` (even a single `followed` observation blocks deletion). | `{"action": "delete", "section": [...], "text": "<rule_text>"}` |
 | `"rewrite"` | First occurrence of `rule.text` has one or more `rewrites` entries whose `misreading_quote` matches a recorded `"misreading"` observation on that rule. | `{"action": "rewrite", "section": [...], "old": "<rule_text>", "new": "<replacement>"}` |
-| `"promote"` | `2 * index >= total` (rule stands in the second half of the file by rule count), `counts.followed >= 2`, **and** `rule.section != rules[0].section` (not already in the opening section). | `{"action": "move", "from_section": [...], "to_section": "<first_rule_section>", "text": "<rule_text>"}` |
+| `"promote"` | `2 * index >= total` (rule stands in the second half of the file by rule count), `counts.followed >= 2`, **and** `rule.section != rules[0].section` (not already in the opening section). | `{"action": "move", "from_section": [...], "to_section": [...], "text": "<rule_text>"}` |
 
 Every generated proposal embeds the filtered `evidence` array of observations that triggered it; `validate_proposals` and `diff` refuse any proposal with an empty `evidence` list or an unquoted observation.
 

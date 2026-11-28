@@ -6,13 +6,13 @@
   <circle cx="32" cy="31" r="6" fill="#EF4444"/>
   <circle cx="52" cy="31" r="6" fill="#F59E0B"/>
   <circle cx="72" cy="31" r="6" fill="#10B981"/>
-  <text x="106" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#94A3B8">bluepencil  --  verified CLI capture  (47 / 100 rounds)</text>
+  <text x="106" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#94A3B8">bluepencil  --  verified CLI capture</text>
   <rect x="24" y="68" width="912" height="25" rx="5" fill="#152036"/>
   <text x="34" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600" fill="#F8FAFC">$ bluepencil propose examples/rules.md examples/observations.json -o proposal.json</text>
   <rect x="24" y="99" width="912" height="25" rx="5" fill="#152036"/>
   <text x="34" y="115" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600" fill="#F8FAFC">$ bluepencil diff examples/rules.md proposal.json</text>
   <text x="34" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600" fill="#38BDF8">bluepencil diff, 3 proposals (delete 1, rewrite 1, promote 1)</text>
-  <text x="34" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" fill="#94A3B8">target sha256 76f1c52a...  |  input guard active: never mutates rules.md</text>
+  <text x="34" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" fill="#94A3B8">target sha256 c6e65712...  |  input guard active: never mutates rules.md</text>
   <text x="34" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" fill="#FBBF24">## rewrite rule-2 (Repository rules)</text>
   <text x="34" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" fill="#F87171">- - Run the verification gate before opening a pull request</text>
   <text x="34" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600" fill="#34D399">+ - Run the full verification gate and confirm it exits 0 before opening any draft or ready pull request</text>

@@ -82,7 +82,7 @@ target sha256 c6e6571273e93b6a525da154beb77f16bc709b4f08fd0b091593371374565938
 - **Delete threshold**: `ignored >= 2` and `followed == 0`.
 - **Rewrite verification**: Every rewrite entry must quote a recorded `misreading` observation on that exact rule, or the run exits `1`.
 - **Promote threshold**: `followed >= 2`, rule stands in the second half of the rules inventory, and its section differs from the first rule's section.
-- **Input write-refusal**: Pointing `-o` at any input file refuses and exits `1` (`error, bluepencil never writes to its inputs`). Atomic sibling tempfiles draw 16 bytes from the OS CSPRNG (`/dev/urandom` on Unix, `BCryptGenRandom` on Windows).
+- **Input write-refusal**: Pointing `-o` at any input file refuses and exits `1` (`error, bluepencil never writes to its inputs`). Atomic sibling tempfiles draw 16 bytes from the OS CSPRNG (`/dev/urandom` on Unix); on platforms without an OS entropy source, `-o` writes refuse while stdout output works everywhere, and native Windows entropy (`BCryptGenRandom`) is staged in companion portability PR #80.
 
 ## Performance
 
