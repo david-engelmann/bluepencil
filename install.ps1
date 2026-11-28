@@ -82,7 +82,7 @@ try {
         if (-not $Trimmed) { continue }
         $Parts = $Trimmed -split "\s+", 2
         if ($Parts.Count -ge 2) {
-            $Name = $Parts[1].TrimStart("*").replace("./", "")
+            $Name = $Parts[1].TrimStart("*")-replace '^\./', ''
             if ($Name -eq $Archive) {
                 $ExpectedSha = $Parts[0].ToLowerInvariant()
                 break

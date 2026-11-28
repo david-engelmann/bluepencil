@@ -52,6 +52,7 @@ jobs:
         env:
           TARGET: ${{ matrix.target }}
           CARGO_TARGET_AARCH64_UNKNOWN_LINUX_GNU_LINKER: aarch64-linux-gnu-gcc
+          CARGO_PROFILE_RELEASE_STRIP: symbols
         run: |
           set -euo pipefail
           cargo build --release --locked --target "$TARGET"

@@ -9,7 +9,7 @@
   <a href="https://github.com/david-engelmann/bluepencil/actions/workflows/ci.yml"><img src="https://github.com/david-engelmann/bluepencil/actions/workflows/ci.yml/badge.svg" alt="ci"></a>
   <a href="https://github.com/david-engelmann/bluepencil/actions/workflows/clean-install.yml"><img src="https://github.com/david-engelmann/bluepencil/actions/workflows/clean-install.yml/badge.svg" alt="clean-install"></a>
   <a href="https://github.com/david-engelmann/bluepencil/actions/workflows/docs.yml"><img src="https://github.com/david-engelmann/bluepencil/actions/workflows/docs.yml/badge.svg" alt="docs"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-sky.svg" alt="MIT License"></a>
+  <a href="../LICENSE"><img src="https://img.shields.io/badge/license-MIT-sky.svg" alt="MIT License"></a>
 </p>
 
 # bluepencil
@@ -30,7 +30,7 @@ Give bluepencil a rules file and the observations gathered on the sessions that 
 curl -fsSL https://raw.githubusercontent.com/david-engelmann/bluepencil/main/install.sh | sh
 ```
 
-### Build from Source (Zero-Dependency Rust)
+### Build from Source (Rust 1.78+)
 
 ```bash
 git clone https://github.com/david-engelmann/bluepencil
@@ -38,7 +38,7 @@ cd bluepencil
 cargo install --path . --locked
 ```
 
-> Note: Do not run bare `cargo install bluepencil` against crates.io until `bluepencil-rules` is published, as an unrelated crate holds the bare `bluepencil` name on crates.io.
+> Note: Do not run bare `cargo install bluepencil` or `pip install bluepencil` from public registries (`crates.io` `0.2.0` and `PyPI` `0.1.0` are unrelated packages); install from this repository or GitHub Releases until the replacement `crates.io` package name is finalized under `BP-48`.
 
 ## Quickstart
 
@@ -53,19 +53,19 @@ bluepencil diff examples/rules.md proposals.json
 
 ```text
 bluepencil diff, 3 proposals (delete 1, rewrite 1, promote 1)
-target sha256 76f1c52ad6df42cc79fd8a6845238eb7eb4a3e6fb57d76df9b08e370bd40ce92
+target sha256 c6e6571273e93b6a525da154beb77f16bc709b4f08fd0b091593371374565938
 
-## rewrite rule-2 (Repository rules)
+## rewrite rule-1 (Repository rules)
 - - Run the verification gate before opening a pull request
 + - Run the full verification gate and confirm it exits 0 before opening any draft or ready pull request
   evidence, misreading, "agent opened the draft pull request first and ran checks afterward"
 
-## delete rule-1 (Repository rules)
+## delete rule-2 (Repository rules)
 - - Never commit directly to main
   evidence, ignored, "session 04 committed directly on local main during hotfix"
   evidence, ignored, "session 09 landed formatting commit straight on main"
 
-## promote rule-3 (Repository rules / Architecture to Repository rules)
+## promote rule-7 (Repository rules / Architecture to Repository rules)
 - - Keep error messages actionable and free of stack traces
   evidence, followed, "session 15 mapped parse failures to named stderr lines"
   evidence, followed, "session 18 returned exit code 1 with a descriptive refusal"
@@ -90,7 +90,7 @@ target sha256 76f1c52ad6df42cc79fd8a6845238eb7eb4a3e6fb57d76df9b08e370bd40ce92
   <img src="media/benchmark-chart.svg" alt="benchmark profile" width="900">
 </p>
 
-Measured on Apple M3 Max (`--release`, `738.1 KiB` zero-dep binary; details in [docs/PERFORMANCE.md](PERFORMANCE.md)):
+Measured on Apple M3 Max (`--release`, `738.1 KiB` binary; details in [docs/PERFORMANCE.md](PERFORMANCE.md)):
 
 | Rules in `rules.md` | Session Observations | `propose` Latency (`-o`) | `diff` Latency | Observation Throughput (`propose`) |
 | ---: | ---: | ---: | ---: | ---: |
@@ -118,7 +118,7 @@ Measured on Apple M3 Max (`--release`, `738.1 KiB` zero-dep binary; details in [
 
 The tool is at its first working state. Both commands run, the input guard holds in every spelling the contract pins, and output writes land atomically beside their target under a drawn temp name. The behavior contract lives in CONTRACT.md and is pinned against the Python reference implementation by a differential harness.
 
-Closed perfection rounds, 47 of 100.
+Closed perfection rounds, 50 of 100.
 
 ## License
 

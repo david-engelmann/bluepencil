@@ -61,12 +61,14 @@ def main() -> None:
 
         propose_ms = measure([str(bin_path), "propose", str(rules_p), str(obs_p), "-o", str(prop_p)])
         diff_ms = measure([str(bin_path), "diff", str(rules_p), str(prop_p)])
+        obs_per_sec = round(args.obs / (max(propose_ms, 0.001) / 1000.0))
         results = {
             "rules": args.rules,
             "observations": args.obs,
             "propose_ms": propose_ms,
             "diff_ms": diff_ms,
-            "throughput_obs_per_sec": round(args.obs / (propose_ms / 1000.0)),
+            "obs_per_sec": obs_per_sec,
+            "throughput_obs_per_sec": obs_per_sec,
         }
 
     if args.json:
