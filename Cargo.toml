@@ -1,8 +1,17 @@
 [package]
-name = "bluepencil"
+name = "bluemark"
 version = "0.1.0"
 edition = "2021"
 license = "MIT"
+description = "An editor for rules files that works the way a copy editor works copy: strikes the rules no agent follows, rewrites the ones agents misread, and moves the buried ones to the top, receipts attached."
+
+[lib]
+name = "bluepencil"
+path = "src/lib.rs"
+
+[[bin]]
+name = "bluepencil"
+path = "src/main.rs"
 
 [dependencies]
 sha2 = "0.10"
@@ -12,3 +21,14 @@ sha2 = "0.10"
 
 [profile.dev]
 debug = 0
+
+[profile.release]
+strip = "symbols"
+
+[package.metadata.binstall]
+pkg-url = "{ repo }/releases/download/v{ version }/bluepencil-{ target }{ archive-suffix }"
+bin-dir = "bluepencil-{ target }/{ bin }{ binary-ext }"
+pkg-fmt = "txz"
+
+[package.metadata.binstall.overrides.x86_64-pc-windows-msvc]
+pkg-fmt = "zip"
