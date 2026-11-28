@@ -23343,3 +23343,37 @@ in the round dossier, never a silent approximation.
   2026-11-28T18:24:53Z, counted once,
   here; no figure in this family rests
   on any other attempt.
+- BP-382. Round 51 closes on the
+  family head
+  a7fbfec8c00d4efe0a0018f3590d9d1a595a
+  ff2f, over the base head
+  4f8c88aeec749c55d8093707cf83bbd9b6ce
+  8630. The round settles the PR 85
+  record whole, discharges the charges
+  BP-375 laid in the scoped form
+  BP-377 settled, and re-measures the
+  standing laws on the new base, with
+  the wrap census at the closure head
+  standing at twenty-two full
+  occurrences of the identifier and
+  zero contiguous, BP-381's citation
+  carrying the twenty-second, measured
+  over this contract as it stands at
+  this head. Status range BP-1 to
+  BP-382, thirteen repair records
+  standing outside the range. README
+  reads 51 of 100 in this commit
+  alone; Cargo.toml stands untouched.
+  The closure gate runs whole on the
+  closure tree itself under the
+  asserting resolver, and its figures
+  stand deferred to the PR record in
+  the standing form. Round 52 stands
+  charged with the CodeRabbit shell's
+  true final form read-back and with
+  re-measuring the closure gate's
+  figures on the closure tree; BP-48
+  stands carried open, the manifest's
+  missing description field an act of
+  the owner's or of David's, and
+  untouched here.
