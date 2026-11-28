@@ -6,6 +6,7 @@ Usage:
 """
 import argparse
 import json
+import os
 import pathlib
 import subprocess
 import tempfile
@@ -13,11 +14,18 @@ import time
 
 
 def measure(cmd: list[str], runs: int = 5) -> float:
-    samples = []
-    for _ in range(runs):
-        t0 = time.perf_counter()
-        subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        samples.append((time.perf_counter() - t0) * 1000.0)
+    # The sink is a write-only null handle opened here, not
+    # subprocess.DEVNULL: CPython opens its DEVNULL read-write (the
+    # same backing it gives a missing standard stream), and the
+    # binary reads that access mode on stdout as closed at launch
+    # and refuses to emit, exiting 1. A write-only handle discards
+    # the output without tripping the probe.
+    with open(os.devnull, "wb") as sink:
+        samples = []
+        for _ in range(runs):
+            t0 = time.perf_counter()
+            subprocess.run(cmd, check=True, stdout=sink, stderr=sink)
+            samples.append((time.perf_counter() - t0) * 1000.0)
     samples.sort()
     return round(samples[len(samples) // 2], 2)
 
