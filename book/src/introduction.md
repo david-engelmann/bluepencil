@@ -90,13 +90,13 @@ target sha256 c6e6571273e93b6a525da154beb77f16bc709b4f08fd0b091593371374565938
   <img src="media/benchmark-chart.svg" alt="benchmark profile" width="900">
 </p>
 
-Measured on Apple M3 Max (`--release`, `738.1 KiB` binary; details in [docs/PERFORMANCE.md](performance.md)):
+Measured on a GitHub-hosted ubuntu-latest runner (`--release`, `631.9 KiB` binary; details in [docs/PERFORMANCE.md](performance.md)):
 
 | Rules in `rules.md` | Session Observations | `propose` Latency (`-o`) | `diff` Latency | Observation Throughput (`propose`) |
 | ---: | ---: | ---: | ---: | ---: |
-| `25` | `250` | `12.48 ms` | `10.15 ms` | `20,032 obs/s` |
-| `100` | `1,500` | `26.78 ms` | `18.94 ms` | `56,012 obs/s` |
-| `500` | `10,000` | `147.08 ms` | `203.77 ms` | `67,990 obs/s` |
+| `50` | `500` | `3.34 ms` | `1.67 ms` | `149,701 obs/s` |
+| `100` | `1,500` | `8.08 ms` | `2.91 ms` | `185,644 obs/s` |
+| `500` | `10,000` | `42.51 ms` | `15.29 ms` | `235,239 obs/s` |
 
 ## Where `bluepencil` Fits in the Retrospective Line
 
