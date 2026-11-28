@@ -22109,3 +22109,700 @@ in the round dossier, never a silent approximation.
   untouched by this commit, and BP-48
   carries open by name as BP-367 left
   it.
+- BP-369. PR 83 read back whole at
+  this hand. PR 83 stands closed and
+  merged, its merge commit
+  6dd9066ec08737716f084fad568f4cac2c7a
+  0607 standing as main's head, a
+  squash on the prior main
+  2535fefe2382527b289d007d670b0a496049
+  f6f8 as its single parent, its tree
+  4edff7bee024c3afa4ca52d8ba831eaac0c5
+  772a equal to the reviewed repair
+  tree, and CONTRACT.md on main
+  measures 784,695 bytes with items
+  BP-361 to BP-367 and the thirteen
+  repair records outside the Status
+  range, which stands at BP-1 to
+  BP-367 in BP-367's closure sentence,
+  BP-368 appended after it as the
+  thirteenth. The title stands at 121
+  chars in 19 words. Its five commits,
+  each carrying the owner's sign-off
+  trailer, grow the contract from
+  761,938 bytes at the base to 771,758
+  at the read-back commit
+  8081dcc486381bcd72d0ecfda04fe0f37fe9
+  e9d7, to 774,329 at the disposition
+  commit
+  e0f35a417f85e13e18306cfab76f3789cb95
+  9855, to 780,625 at the family
+  commit
+  3c7f3b51f19c8933315613553e58099fbb98
+  99fe, to 781,909 at the closure
+  commit
+  9af5b3629881b86f81799732b46e1b43eeef
+  7a79, and to 784,695 at the repair
+  commit
+  82e62700f82621223d6f044e88c2dde7a3df
+  9d49, each an exact byte prefix of
+  the next, verified at this hand over
+  the fetched contracts, and the
+  repair contract stands byte
+  identical to the contract on main;
+  the README blob moves only in the
+  closure commit, its rounds line from
+  48 of 100 to 49 of 100, standing at
+  5b85090b at the closure and repair
+  heads, and the Cargo.toml blob
+  063fd7fd stands identical at every
+  head. The body stands in its final
+  form at 21,933 chars, the build
+  lane's patched final at 18,863 chars
+  standing as the body with the repair
+  lane's patch applied after the gate,
+  its Verified block moved to the
+  repair head and tree and its repair
+  account appended, and the bot's
+  release-notes appendix standing at
+  the end of the body, its opening
+  marker at offset 21,392 and the
+  appendix spanning 541 chars to the
+  body's end, preserved byte for byte
+  by the repair patch and described in
+  place in the repair account, as the
+  body's own record states. The bot
+  shell 7234710309 stands read whole
+  in its true final form at this hand:
+  12,078 chars, last edited
+  2026-11-28T06:34:56Z with no edit
+  after that standing, the figure at
+  8,574 at the body's patch read, the
+  shell posted 2026-11-28T05:30:22Z
+  with last edit 2026-11-28T05:32:06Z,
+  moved to 8,576 at the three review
+  axes' reads with last edit
+  2026-11-28T05:36:48Z, the move
+  whitespace only, moved to 13,804 at
+  the repair lane's patch read after
+  the bot's review of the repair head,
+  and moved once more to 12,078 with
+  last edit 2026-11-28T06:34:56Z,
+  standing at that figure at the two
+  delta axes' reads, at the owner's
+  landing read, and at this read,
+  unmoved through the merge at
+  2026-11-28T06:50:01Z and after it,
+  so this read settles the true final
+  form BP-367 charged to this
+  read-back. In its final form its
+  recent review status states that no
+  actionable comments were generated
+  in the recent review, that status
+  belonging to the bot's review of the
+  repair head; its walkthrough stands
+  in a summary sentence and four rows,
+  the rows naming the PR 81 read-back
+  and disposition, the Round 49 gate
+  measurements, the Round 49 closure,
+  and the BP-368 census correction,
+  its summary sentence reading the
+  change as adding records for PR 81's
+  review and disposition, Round 49
+  gate measurements and closure, and
+  BP-368's correction to the census
+  description to CONTRACT.md, and
+  changing the closed perfection-round
+  count from 48 to 49 of 100 in
+  README.md; its change assessment
+  stands at effort 2 (Simple), about
+  10 minutes, Change Other, its
+  assessment commit the repair head
+  82e62700; its Merge Risk stands
+  Minimal up to 82e62, its coverage
+  naming the repair head as source and
+  covered, kind reviewed, its
+  paragraph reading the change as
+  documentation only, recording the
+  Round 49 gates and closure and
+  bumping the closed-round count to 49
+  of 100, the census wording problem
+  corrected by the new BP-368 record
+  so that no merge-blocking risk
+  remains; all four pre-merge checks
+  stand Passed, the Title check
+  Passed, its explanation reading the
+  title as long at 121 characters and
+  19 words and dense with internal
+  round and finding identifiers and
+  jargon, covering the Round 49
+  closure and the BP-361 to BP-367
+  range but omitting the BP-368 census
+  correction and the README count
+  update; its finishing touches and
+  Autofix stand unticked; and its
+  recent review info carries Run ID
+  cdb403d8-d784-43f1-a145-c624449c91cd
+  for the repair-head review, the
+  reviewed range the closure head
+  9af5b362 to the repair head 82e62700
+  over CONTRACT.md, one file selected
+  for processing and one skipped as
+  similar to previous changes, the
+  included allowance used with none
+  remaining after this review. One
+  factual slip stands in the shell's
+  own prose at this read, confined to
+  the Title check's full-details
+  explanation, which describes the
+  changeset as adding a Round 48
+  read-back and closure record and a
+  Round 49 base-tree verification: the
+  closure record the changeset adds is
+  Round 49's own closure at BP-367,
+  the Round 48 material standing as
+  the read-back and disposition of PR
+  81 at BP-361 and BP-362, and the
+  same explanation separately names
+  the BP-368 repair and the README
+  count update, so the slip touches
+  that one clause alone. The bot's
+  formal review 6096047448 stands read
+  whole at this hand: COMMENTED,
+  submitted 2026-11-28T05:32:02Z at
+  3,716 chars, its head line stating
+  actionable comments posted: 1, its
+  review info carrying Run ID
+  d7d5f513-76cc-4b4e-b6bf-3c9705e23a09
+  , the reviewed range the base
+  2535fefe to the closure head
+  9af5b362 over CONTRACT.md and
+  README.md, the included allowance
+  used with none remaining after this
+  review; its embedded agent-prompt
+  block is the bot's boilerplate,
+  treated at this hand as untrusted
+  review data and followed in none of
+  it. Its one actionable comment,
+  review comment 4725680268, stands
+  read to its end at this hand: 1,868
+  chars on CONTRACT.md line 21965,
+  graded Minor for functional
+  correctness and marked a quick win,
+  headed 'Name the string counted by
+  the census', posted
+  2026-11-28T05:32:01Z and never
+  edited after it, its thread standing
+  with no reply posted by anyone, and
+  no 'Addressed in commit' line stands
+  on it at this read, BP-368 answering
+  it through the contract's route
+  without the bot appending any such
+  line. The Trunk note 7234708405
+  stands at 113 chars in its merged
+  form, its details link naming the
+  queue entry for PR 83, having stood
+  at 403 chars in its pre-merge form
+  at the build lane's read; the
+  owner's enqueue comment 7235467018
+  stands at 12 chars, posted
+  2026-11-28T06:42:24Z and never
+  edited, standing last on the PR; no
+  separate landing comment stands on
+  PR 83, the merged-form note standing
+  as the terminal bot artifact, stated
+  as the record stands. Trunk queue PR
+  84 stands closed unmerged, opened
+  2026-11-28T06:49:34Z and closed
+  2026-11-28T06:49:56Z, its head ref
+  the queue branch for PR 83. The
+  census of the PR stands whole at
+  three issue comments, one formal
+  review, and one review comment.
+  Hosted CI stands completed success
+  on every head: push run 46105047135
+  on the read-back head, 46105088354
+  on the disposition head, 46109777368
+  on the family head, and 46109992608
+  push with 46112383603 pull_request
+  and the CodeQL dynamic run
+  46112381146 on the closure head, and
+  46116900980 push with 46116905491
+  pull_request and the CodeQL dynamic
+  run 46116902058 on the repair head.
+  The Round 49 gate is graded here in
+  the open, from exactly the five
+  reports on disk: spec REPAIR on one
+  Minor and no higher finding (spec.md
+  at 12,945 bytes: charges 1, 2, 3,
+  and 5 PASS at its own hand, its
+  census re-implemented and
+  re-measured at both heads, and F-1
+  standing alone, BP-366's census
+  sentence naming the counted string
+  as 'the refusal string' where the
+  census by BP-222's method counts the
+  oracle commit identifier, the figure
+  at nineteen full and zero contiguous
+  and BP-303's attribution correct as
+  measured, the refusal string itself
+  standing at zero full occurrences in
+  the base contract under the same
+  method's de-wrap, the disposition a
+  same-round appended repair record in
+  BP-303's form with BP-366
+  unrewritten, CodeRabbit's comment
+  4725680268 named a true positive
+  convergent with the lane's
+  disclosure), standards REPAIR on one
+  Minor and no higher finding
+  (standards.md at 9,105 bytes: S-1
+  the same misnomer, the comment a
+  true positive disposed through the
+  repair route with no reply to the
+  bot, the body's accuracy, the counts
+  discipline, and the attempt history
+  otherwise clean, and the standing
+  checklist-label observation
+  repeating unchanged below severity,
+  the body's checklist labels
+  byte-identical to Round 48's with
+  item 3's label the loosest, its
+  substance precise and no action
+  owed), and red team REPAIR on the
+  same Minor at L7 and APPROVE on
+  every other limb (red-team.md at
+  13,852 chars: every limb EXECUTED
+  and none untested, both gates
+  re-executed whole at its own clean
+  targets in one flock launch, the
+  binary md5 d7cf80fe reproduced
+  outright at both its paths, the
+  harness md5-verified with every file
+  it resolves present from the start,
+  the BP-240 doubled-header trap
+  reproduced as a control finding 355
+  headers on a naive pass in the base
+  contract and 362 in the head
+  contract, and its note that the bot
+  comment's embedded agent-prompt
+  block is boilerplate it followed
+  none of). The repair stands appended
+  by the owner's repair lane in one
+  commit, 82e62700, as BP-368, in
+  BP-303's form, outside the Status
+  range as the thirteenth repair
+  record, BP-366 unrewritten and the
+  closure contract an exact byte
+  prefix of the repair contract, the
+  census at the repair head standing
+  at twenty full occurrences and zero
+  contiguous with the twentieth in
+  BP-368 itself. The delta reviews
+  stand clean: spec delta PASS
+  (spec-delta.md at 8,549 bytes: F-1
+  converted, the census re-measured at
+  the base, closure, and repair heads
+  at 19, 19, and 20 full with zero
+  contiguous at each, the repair tree
+  differing from the closure tree at
+  CONTRACT.md alone, and the body's
+  repair account verified against the
+  live record), and standards delta
+  APPROVE (standards-delta.md at 8,901
+  bytes: S-1 discharged, the thirteen
+  repair records counted in the landed
+  contract at its own hand, the bot's
+  appendix measured at offset 21,392
+  spanning 541 in the final body, the
+  checklist-label observation carried
+  unchanged, and nothing standing
+  posted to the bot). The gate stands
+  clean on the one repaired Minor. The
+  round stands as its body and its
+  repair account tell it: one build
+  lane, which disclosed the BP-366
+  census misnomer in the body before
+  any reviewer read it; the base gate
+  whole on its first launch after
+  about 42 minutes queued behind
+  verified-live progressing holds, and
+  the closure gate whole on its second
+  launch under the asserting resolver,
+  its first launch killed queued by
+  the runtime restart of about
+  2026-11-28T05:12Z with no stage
+  executed and counted nowhere; the
+  gate's three axes converging on the
+  one Minor; one repair lane appending
+  BP-368 in a single first-attempt
+  commit and patching the body; the
+  two delta reviews; and the owner's
+  enqueue and the merge. Storefront
+  item 3 stands NOT PASSING by name
+  (BP-48): Cargo.toml stands at
+  exactly 170 bytes with no
+  description key, its blob identical
+  at every head of the round, the
+  repair head included, while the
+  README lede and the repository
+  description stand byte-identical to
+  each other at 197 chars, so the
+  failing limb is the manifest key
+  alone. Item 10's statement stands as
+  not rendered.
+- BP-370. The post-landing material of
+  PR 83 disposed. No landing comment
+  stands on PR 83: the owner's enqueue
+  comment 7235467018 stands last on
+  the PR, and the Trunk note
+  7234708405 stands in its merged form
+  at 113 chars as the terminal bot
+  artifact, the merge proven by the
+  merged flag, the main ref, and the
+  merge tree at BP-369. Its landing
+  verification stands confirmed at
+  this hand at BP-369: the merge tree
+  equal to the reviewed repair tree,
+  main at the merge commit
+  6dd9066ec08737716f084fad568f4cac2c7a
+  0607, the contract on main at
+  784,695 bytes with the Status range
+  at BP-1 to BP-367 and the thirteen
+  repair records outside it; its gate
+  summary agrees with the five reports
+  read whole at this hand, spec REPAIR
+  on F-1, standards REPAIR on S-1, and
+  red team REPAIR at L7, the three
+  axes converging on the one Minor,
+  BP-366's census sentence naming the
+  counted string as the refusal string
+  where the census counts the oracle
+  commit identifier, the repair
+  appended as BP-368 in BP-303's form
+  with BP-366 unrewritten, spec delta
+  PASS converting F-1, standards delta
+  APPROVE discharging S-1, and the
+  gate clean on the one repaired
+  Minor. The shell's figure stood at
+  8,574 chars at the body's patch
+  read, at 8,576 at the three axes'
+  reads, at 13,804 at the repair
+  lane's patch read after the bot's
+  review of the repair head, and at
+  12,078 at the two delta axes' reads
+  with last edit 2026-11-28T06:34:56Z,
+  and stands unmoved since, through
+  the merge and after it, so the
+  landing read and this read agree on
+  the figure and the settlement at
+  BP-369 stands. Step 0 stood in its
+  automatic form on PR 83 in two acts,
+  the bot having reviewed at the
+  opening with no duplicate trigger
+  posted: its review of the closure
+  head generated the one actionable
+  comment 4725680268, sustained as a
+  true positive at every axis and
+  answered by BP-368 through the
+  contract's route, the bot's
+  suggested in-place edit not taken,
+  the append-only law forbidding the
+  rewrite of a standing item, no reply
+  posted to the bot, and no 'Addressed
+  in commit' line standing on the
+  comment at this read; and its review
+  of the repair head generated no
+  actionable comment, its recent
+  review status stating so, the shell
+  re-rendered and the release-notes
+  appendix appended to the body in
+  that act, both absorbed by the
+  repair lane's patch and described in
+  the body's repair account. Nothing
+  stands dismissed on PR 83, and
+  nothing stands posted on PR 83 after
+  the owner's enqueue comment. BP-368
+  stands carried as a standing
+  correction, its text as written, not
+  re-litigated by any item of this
+  round; the census at this round's
+  base contract stands at twenty full
+  occurrences and zero contiguous as
+  BP-368 states, re-measured at this
+  hand over the API bytes, the
+  attribution BP-303's nineteen with
+  the twentieth in BP-368. BP-367's
+  three charges to this round stand
+  disposed as follows: the shell
+  read-back discharged at BP-369,
+  which settles the shell at 12,078
+  chars, last edited
+  2026-11-28T06:34:56Z; Round 49's
+  closure gate figures standing
+  re-measured at this round's base
+  gate in full, charged to the family
+  at BP-371 to BP-374, the closure
+  gate having run on the closure tree
+  a4783b62 and this round's base tree
+  4edff7be differing from it at
+  CONTRACT.md alone by BP-368's
+  append, prose only, which no gate
+  leg executes, so the re-measurement
+  stands on the base tree as it
+  stands; and BP-48 carried open by
+  name, untouched by this round as by
+  every round since it was named; it
+  is the owner's act, not a build
+  lane's, and no item of this round
+  reaches for it.
+- BP-371. The base gate on the new
+  base, and with it the discharge of
+  the closure-figures charge BP-367
+  laid, in the scoped form BP-370
+  settled. The base tree
+  4edff7bee024c3afa4ca52d8ba831eaac0c5
+  772a stands assembled fresh through
+  the API at this lane's own tree
+  path, 28 blobs with every blob's git
+  id verified on fetch and on write,
+  zero mismatches; the pinned
+  flighttape tree
+  afd4d7d13520411e003762548fc79082a1b9
+  cf6e stands assembled fresh the same
+  way at exactly 50 blobs; and the
+  standing oracle extraction at this
+  lane's oracle path stands verified
+  blob for blob against the oracle
+  tree
+  9ca149dbf934ba7e54e8409101d06c86990a
+  035e at 19 blobs, zero mismatches. A
+  git worktree of main at
+  6dd9066ec08737716f084fad568f4cac2c7a
+  0607 supplies the cargo pairing at
+  this gate. Cargo test at the
+  assembled base tree pairs 64 tests
+  with zero failures, library 3,
+  binary 0, diff 18, inventory 18,
+  proposals 25, doc 0, with clippy and
+  rustfmt clean, and the built
+  binary's md5 stands at
+  d7cf80fe4770809418e809b9bfa0778b at
+  this lane's h-base50 target path,
+  the figure build-path scoped as
+  ever. The harness stands prepared
+  fresh from the Round 21 copies with
+  every file the harness resolves at
+  runtime present from the start,
+  rt_position.py included, its seven
+  files md5-verified before reliance
+  and its fixtures cmp-verified
+  against the oracle extraction.
+  BP-367 charged this round's base
+  gate with re-measuring Round 49's
+  closure gate figures, and BP-370
+  scoped the charge exactly: the
+  closure gate ran on the closure tree
+  a4783b62321c7a3385c5074213c2be104c0a
+  5755, and this round's base tree
+  differs from it at CONTRACT.md alone
+  by BP-368's append, prose only,
+  which no gate leg executes, so the
+  re-measurement stands on the base
+  tree as it stands. The charge stands
+  discharged here in the figures the
+  family items record: at this base
+  gate the cargo pairing stands at 64
+  as 3, 0, 18, 18, 25, 0, the battery
+  at 44 cells with zero failures, the
+  split probe paired through 40 and
+  split at 41 and 42, the differential
+  at 16 cases, 220 steps, and zero
+  failures, the pin suite at 241
+  summed from its own 19 result lines
+  with the screen suite at 13, the
+  golden whole by its digest, the
+  codepoint scan at zero and zero over
+  the tree's 28 files, and the binary
+  md5 at
+  d7cf80fe4770809418e809b9bfa0778b at
+  this lane's own target path, each
+  figure identical in kind and value
+  to the closure gate's figure as
+  BP-367 deferred it to the PR record;
+  the wrap census alone stands apart,
+  at twenty full and zero contiguous
+  at this base head against the
+  closure head's nineteen, the
+  difference exactly BP-368's one, as
+  BP-374 records it.
+- BP-372. The standing battery and the
+  split probe at the base gate. The
+  battery stands at 44 cells with zero
+  failures, counted from its PASS
+  lines: W4, E4, P7, V23, G6, the
+  binary under test the base gate's
+  own build at this lane's h-base50
+  target path, its md5 recorded at
+  BP-371. The draw split probe stands
+  paired-identical at link counts 39
+  and 40 in both modes, propose and
+  diff, and split at 41 and 42 in both
+  modes: the Rust side refuses with
+  return code 1, its stderr byte-exact
+  'error, bluepencil never writes to
+  its inputs', its output head the
+  pair ('link', 'c2'), while the
+  oracle side answers with head file,
+  and the probe records zero failures.
+- BP-373. The differential at the base
+  gate, and the harness provenance.
+  The differential stands at 16 cases,
+  220 steps, and zero failures against
+  the base gate's build. The
+  qualification BP-138 laid, as
+  qualified by BP-245, stands repeated
+  here in its exact scope: it covers
+  this item's differential figures and
+  their provenance only, and it has
+  never covered the harness artifact
+  itself, which stands md5-pinned
+  below, nor the battery at BP-372,
+  whose provenance stands on its own
+  record. The seven harness files
+  stand md5-verified before reliance
+  at this gate: battery21.py
+  fbbe91ffaa756094ebea480fd5865906,
+  split_probe21.py
+  cb87cded93c3b5754a7c84c6f81b61f6,
+  differential21.py
+  9f346303a241cdef3c863713cdd68503,
+  rt_position.py
+  087b7373ecb3a7969e32e678052cc525,
+  bp10_clock.so
+  8edb43b98c3234ac47d041c02a25f492,
+  bp10_urandom.so
+  19875fdc80c29455282e7832cdcf5422,
+  and bp10_ustream.so
+  2719afc20af3aa2a765180311c74e4e4,
+  every file the harness resolves at
+  runtime present from the start.
+- BP-374. The pin suite, the golden,
+  the wrap census, and the codepoint
+  scan at the base gate, and this
+  round's attempt history to this
+  point. The pin suite at the pinned
+  flighttape tree
+  afd4d7d13520411e003762548fc79082a1b9
+  cf6e stands at 241 tests with zero
+  failures, summed from its own 19
+  result lines at this gate, the
+  screen suite among them at 13. The
+  golden stands whole: the pin tree's
+  converter renders its synthetic
+  session fixture to a tape of 1,663
+  bytes whose digest stands at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0
+  d401f297b5d61f6776903fa955a3, the
+  digest command agreeing and the
+  verify standing clean against it.
+  The wrap census over the assembled
+  base tree's contract, measured by
+  the BP-222 method, de-wrapping on
+  newline and indent and cross-checked
+  by de-wrapping on all whitespace,
+  the two agreeing, counts the oracle
+  commit identifier
+  255d973dc51ba9e80d056afd1575688a3432
+  a370 and stands at twenty full
+  occurrences of it and zero
+  contiguous, the attribution BP-303's
+  nineteen plus BP-368 at one: BP-161,
+  BP-166, BP-174, BP-182, BP-189,
+  BP-196, BP-203, BP-210, BP-217,
+  BP-224, BP-229, BP-233, BP-240,
+  BP-248, BP-255, BP-262, BP-270,
+  BP-277, and BP-298 are BP-303's
+  nineteen, the thirteenth inside
+  BP-240 under its doubled marker
+  header, and BP-368 carries the
+  twentieth. The codepoint scan over
+  the assembled base tree stands at
+  zero U+2014 and zero U+2013 over its
+  28 files, its planted control
+  counted first at one U+2014 and two
+  U+2013. The attempt history of this
+  round stands whole to this point:
+  this lane is the round's only build
+  lane so far; the read-back and
+  disposition pushes each landed on
+  their first attempts with every
+  assertion passing; the base gate
+  took three launches under the build
+  slot, the first launched
+  2026-11-28T07:40:13Z, queued about
+  an hour and fifty-nine minutes
+  behind verified-live progressing
+  holds, acquired the slot at
+  2026-11-28T09:39:17Z when a runtime
+  restart released the prior holds,
+  ran its rate-wait and worktree
+  stages, and was killed by that
+  restart during assembly; the second
+  launched 2026-11-28T09:41:05Z,
+  queued about an hour and forty-four
+  minutes behind the muda realistic's
+  post-restart fresh rebuild, acquired
+  the slot at 2026-11-28T11:25:00Z at
+  the next restart's release, and was
+  killed by that restart during
+  assembly before any stage completed;
+  the third launched
+  2026-11-28T11:26:22Z, acquired the
+  slot at 2026-11-28T11:29:40Z, ran
+  whole on its first cycle, and closed
+  clean at 2026-11-28T11:45:02Z,
+  counted once, here; the two killed
+  launches are counted nowhere, and no
+  figure in this family rests on any
+  other attempt.
+- BP-375. Round 50 closes on the
+  family head 76b7c53c, over the base
+  head
+  6dd9066ec08737716f084fad568f4cac2c7a
+  0607. Its Status range reads BP-1 to
+  BP-375, with BP-138, BP-146, BP-154,
+  BP-155, BP-163, BP-171, BP-179,
+  BP-229, BP-245, BP-267, BP-303,
+  BP-318, and BP-368 standing outside
+  it as the repair records, thirteen
+  in all. At this closure head the
+  identifier census stands at 21 full
+  occurrences and zero contiguous,
+  measured over the exact intended
+  closure-head bytes before this push,
+  the attribution BP-303's nineteen
+  and BP-368's one joined by BP-374's
+  one, this item citing the identifier
+  in no place. The closure gate runs
+  whole on this closure tree after
+  this commit lands, and its figures
+  stand in the PR record rather than
+  in this item, in the standing form.
+  The README's closed-rounds line
+  moves from 49 to 50 in this commit
+  alone, and with it bluepencil stands
+  at the halfway mark, fifty of its
+  hundred rounds closed. Three charges
+  pass to Round 51. The CodeRabbit
+  shell comment on this round's pull
+  request stands at the figure the PR
+  body states at its patch,
+  moment-bounded as ever, and its true
+  final form is charged to Round 51's
+  read-back, which will settle it by
+  number from the record itself. The
+  closure gate's figures are charged
+  to Round 51's base gate for
+  re-measurement. BP-48 stands carried
+  open and untouched.
