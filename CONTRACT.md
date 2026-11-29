@@ -25680,3 +25680,60 @@ in the round dossier, never a silent approximation.
   first attempts over the gate's own
   assembled tree; no other attempt
   stands against the family.
+- BP-411. The closure gate stands
+  charged in BP-396's form: it runs
+  whole on the closure tree itself
+  under a resolver that asserts the
+  head and tree it resolves and aborts
+  on mismatch, its cargo total, its
+  clippy and fmt standing, its binary
+  md5 at the closure gate's own target
+  path, its battery, split,
+  differential, pin, and golden
+  figures deferred to this round's
+  pull request record, the gate's
+  verdict stated there and nowhere in
+  this contract. The closure census is
+  measured over the closure bytes in
+  BP-412.
+- BP-412. Round 55 closes. Status
+  range BP-1 to BP-412, this closure
+  record its last item inside the
+  range, the thirteen repair records
+  standing outside it, enumerated by
+  number here in full in BP-396's form
+  and in answer to the named precedent
+  the Round 54 standards axis recorded
+  at its O-1: BP-138, BP-146, BP-154,
+  BP-155, BP-163, BP-171, BP-179,
+  BP-229, BP-245, BP-267, BP-303,
+  BP-318, and BP-368. The closure
+  census, measured over the intended
+  closure bytes at this lane's hand
+  and charged to re-measurement on the
+  landed bytes in the pull request
+  record, stands at twenty-six full
+  occurrences and zero contiguous, the
+  counted string named at BP-409, the
+  attribution standing at BP-303's
+  nineteen plus BP-368 at one plus
+  BP-374 at one plus BP-381 at one
+  plus BP-388 at one plus BP-395 at
+  one plus BP-401 at one plus BP-409
+  at one, no other occurrence standing
+  in BP-405 to BP-412. The README
+  rounds line moves to 55 of 100 in
+  this commit, and the book
+  introduction's rounds line moves
+  from 52 of 100 to 55 of 100 in the
+  same commit, the two moves together
+  under the owner's fold-hygiene sync
+  direction stated at BP-405, no other
+  line of either file moving. The
+  charges forward stand as their items
+  state them: BP-397's handbook line
+  charge stands discharged by the sync
+  in this commit, and this round's own
+  pull request shell to Round 56's
+  read-back. The next round opens at
+  BP-413.
