@@ -25125,3 +25125,45 @@ in the round dossier, never a silent approximation.
   script's first run, no pushed byte
   standing behind it; no other attempt
   stands against the family.
+- BP-403. The closure gate stands
+  charged in BP-396's form: it runs
+  whole on the closure tree itself
+  under a resolver that asserts the
+  head and tree it resolves and aborts
+  on mismatch, its cargo total, its
+  clippy and fmt standing, its binary
+  md5 at the closure gate's own target
+  path, its battery, split,
+  differential, pin, and golden
+  figures deferred to this round's
+  pull request record, the gate's
+  verdict stated there and nowhere in
+  this contract. The closure census is
+  measured over the closure bytes in
+  BP-404.
+- BP-404. Round 54 closes. Status
+  range BP-1 to BP-404, this closure
+  record its last item inside the
+  range. The closure census, measured
+  over the intended closure bytes at
+  this lane's hand and charged to
+  re-measurement on the landed bytes
+  in the pull request record, stands
+  at twenty-five full occurrences and
+  zero contiguous, the counted string
+  named at BP-401, the attribution
+  standing at BP-303's nineteen plus
+  BP-368 at one plus BP-374 at one
+  plus BP-381 at one plus BP-388 at
+  one plus BP-395 at one plus BP-401
+  at one, no other occurrence standing
+  in BP-397 to BP-404. The README
+  rounds line moves to 54 of 100 in
+  this commit alone, no other line of
+  that file moving. The charges
+  forward stand as their items state
+  them: PR 93's stale book line to the
+  owner's fold-hygiene pass at BP-397,
+  and this round's own pull request
+  shell to Round 55's read-back. The
+  next round opens at BP-405.
