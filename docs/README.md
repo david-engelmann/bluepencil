@@ -19,7 +19,6 @@ Welcome to the documentation suite for `bluepencil`, the evidence-backed rules f
 | [Ecosystem Comparison](COMPARISON.md) | Evaluators & leads | How `bluepencil` differs from LLM prompt optimizers (DSPy/TextGrad), static linters, and `retroforge` |
 | [Performance & Scale](PERFORMANCE.md) | Infrastructure teams | Measured benchmarks up to `500` rules x `10,000` observations (`235,239` obs/sec on a GitHub-hosted ubuntu-latest runner) |
 | [Frequently Asked Questions](FAQ.md) | All users | Crates.io naming note (package name settled as `bluemark`), why edits are never auto-applied, threshold rationale |
-| [Storefront README Draft](STOREFRONT_README_DRAFT.md) | Maintainers & Muse seat | Drop-in visual storefront upgrade preserving all contracted `README.md` pins and `52 of 100` rounds line |
 
 ## Machine-Readable Contracts
 
