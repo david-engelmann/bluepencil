@@ -26000,3 +26000,52 @@ in the round dossier, never a silent approximation.
   rounds line from 55 of 100 to 56 of
   100 in the same commit, no other
   line of either file moving.
+- BP-414. The base gate stands run
+  whole fresh on the merged base on
+  cycle 1 under this lane's own lock
+  on the IP-130 precedent: the base
+  tree
+  5e7c159113af5156e9f644cd2929a8447fe0
+  c9fd assembled fresh at 83 blobs
+  with 0 mismatches, the pinned
+  flighttape tree assembled at 50
+  blobs with 0 mismatches, the oracle
+  tree verified at 19 blobs with 0
+  mismatches, cargo at 64 tests as
+  library 3, binary 0, diff 18,
+  inventory 18, proposals 25, doc 0,
+  clippy clean and fmt clean, the
+  battery at 44 cells and 0 failures,
+  the split probe at 0 failures, the
+  differential at 16 cases, 220 steps,
+  0 failures, the pin suite at 241
+  over its 19 result lines with the
+  screen target at 13, and the golden
+  whole by its digest. The base
+  binary's md5 at this round's own
+  target path, h-base56 under this
+  round's scratch, stands at
+  0492bbe25565f4a4e65aceba02e6779d,
+  the folded value standing from Round
+  54, reproduced at this round's own
+  path on the same folded sources, no
+  source byte having changed since the
+  fold. The gate's attempt history
+  stands disclosed whole: its first
+  launch waited on the shared build
+  slot under a bounded wait of 600
+  seconds behind verified-live
+  progressing holds from sibling
+  lanes, a sibling lane's realistic
+  pass and sibling cargo gates
+  standing live on the box, the wait
+  exhausted having run no stage,
+  counted nowhere; the counted launch
+  ran whole on cycle 1 under this
+  lane's own lock on the IP-130
+  precedent, the switch and its
+  reason, a shared slot standing held
+  by live sibling work with this
+  round's gate making no progress in
+  the queue inside its bound, stated
+  here whole.
