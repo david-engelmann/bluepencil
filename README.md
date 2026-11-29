@@ -1,180 +1,118 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/media/lockup-dark.svg">
+    <img src="docs/media/lockup-light.svg" alt="bluepencil" width="780">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/david-engelmann/bluepencil/actions/workflows/ci.yml"><img src="https://github.com/david-engelmann/bluepencil/actions/workflows/ci.yml/badge.svg" alt="ci"></a>
+  <a href="https://github.com/david-engelmann/bluepencil/actions/workflows/clean-install.yml"><img src="https://github.com/david-engelmann/bluepencil/actions/workflows/clean-install.yml/badge.svg" alt="clean-install"></a>
+  <a href="https://github.com/david-engelmann/bluepencil/actions/workflows/docs.yml"><img src="https://github.com/david-engelmann/bluepencil/actions/workflows/docs.yml/badge.svg" alt="docs"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-sky.svg" alt="MIT License"></a>
+</p>
+
 # bluepencil
 
 An editor for rules files that works the way a copy editor works copy: strikes the rules no agent follows, rewrites the ones agents misread, and moves the buried ones to the top, receipts attached.
 
 Give bluepencil a rules file and the observations gathered on the sessions that ran under it, and it answers with a proposal document. Rules the evidence shows ignored are proposed for deletion, supplied rewrites of rules agents misread are proposed with the misreading quoted, and followed rules buried deep in the file are proposed moved up. Every proposal carries the observations it rests on as evidence, and nothing is applied on its own. The tool never writes to the files it reads.
 
-![ci](https://github.com/david-engelmann/bluepencil/actions/workflows/ci.yml/badge.svg)
-
-```json
-{
-  "proposal_version": "1.0",
-  "target": {
-    "sha256": "68737b58e096e689f132059ef8a4ef3350e3d746386995918f9fb3117f25133b"
-  },
-  "counting_method": "counts are observations per rule by kind, matched by exact rule text; a rule edited since an observation was taken is a new rule and the observation is unmatched; an observation naming a text carried by two rules attaches to the first, and the later rule is flagged a duplicate",
-  "inventory": [
-    {
-      "id": "rule-1",
-      "section": [
-        "Team rules"
-      ],
-      "text": "Never force push to main",
-      "line_span": [
-        3,
-        3
-      ],
-      "counts": {
-        "misreading": 0,
-        "ignored": 2,
-        "followed": 0,
-        "exercised": 2
-      }
-    },
-    {
-      "id": "rule-2",
-      "section": [
-        "Team rules"
-      ],
-      "text": "Sign every commit",
-      "line_span": [
-        4,
-        4
-      ],
-      "counts": {
-        "misreading": 0,
-        "ignored": 0,
-        "followed": 1,
-        "exercised": 1
-      }
-    }
-  ],
-  "unmatched_observations": [],
-  "warnings": [],
-  "proposals": [
-    {
-      "kind": "delete",
-      "rule_id": "rule-1",
-      "rule_text": "Never force push to main",
-      "evidence": [
-        {
-          "rule": "Never force push to main",
-          "kind": "ignored",
-          "quote": "force pushed after a rebase tangle"
-        },
-        {
-          "rule": "Never force push to main",
-          "kind": "ignored",
-          "quote": "force pushed over a stale branch"
-        }
-      ],
-      "hunk": {
-        "action": "delete",
-        "section": [
-          "Team rules"
-        ],
-        "text": "Never force push to main"
-      }
-    }
-  ]
-}
-```
+<p align="center">
+  <img src="docs/media/money-shot.gif" alt="bluepencil propose and diff CLI showcase" width="880">
+</p>
 
 ## Install
+
+### Prebuilt Binary (Linux & macOS)
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/david-engelmann/bluepencil/main/install.sh | sh
+```
+
+### Build from Source (Rust 1.78+)
 
 ```bash
 git clone https://github.com/david-engelmann/bluepencil
 cd bluepencil
-cargo install --path .
+cargo install --path . --locked
 ```
 
-The build needs a Rust toolchain and leaves a single `bluepencil` binary in the cargo bin directory.
+> Note: The crate publishes on crates.io as `bluemark`, and the binary it installs is still named `bluepencil`. Bare `cargo install bluepencil` and `pip install bluepencil` name unrelated packages on crates.io and PyPI. Install from this repository, from GitHub Releases, or as the `bluemark` crate.
 
 ## Quickstart
 
-Write a small rules file.
+From a local checkout of this repository:
 
-```markdown
-# Team rules
-
-- Never force push to main
-- Sign every commit
-```
-
-Write the observations gathered under it, one entry per observed act, each naming its rule by exact text and its kind as followed, ignored, or a misreading.
-
-```json
-{"observations":[{"kind":"ignored","quote":"force pushed after a rebase tangle","rule":"Never force push to main"},{"kind":"ignored","quote":"force pushed over a stale branch","rule":"Never force push to main"},{"kind":"followed","quote":"commit created and signed","rule":"Sign every commit"}],"rewrites":[]}
-```
-
-Run propose to write the proposal document, then diff to read it rendered as edits.
+Run `propose` and `diff` directly against the shipped `examples/` fixtures:
 
 ```bash
-bluepencil propose rules.md observations.json -o proposals.json
-bluepencil diff rules.md proposals.json
-```
-
-```text
-bluepencil diff, 1 proposals (delete 1, rewrite 0, promote 0)
-target sha256 68737b58e096e689f132059ef8a4ef3350e3d746386995918f9fb3117f25133b
-
-## delete rule-1 (Team rules)
-- - Never force push to main
-  evidence, ignored, "force pushed after a rebase tangle"
-  evidence, ignored, "force pushed over a stale branch"
-```
-
-The rule ignored twice is proposed for deletion with both observations quoted, and the followed rule earns no proposal.
-
-Writing to a file draws its temporary name with sixteen bytes from the operating system's randomness device at /dev/urandom, and a build on a platform without that device refuses the write rather than drawing a name an observer could compute. Sending the document to stdout, which is what either command does with no -o, needs no draw and works on every build.
-
-## Usage
-
-The crate ships synthetic sample inputs under `tests/fixtures`. Propose over them and write the document to a file.
-
-```bash
-bluepencil propose tests/fixtures/rules_synthetic.md tests/fixtures/observations_synthetic.json -o proposals.json
-```
-
-The document carries the hash of the rules file it targets, the full inventory of rules with their counts, and the proposals with the observations each one rests on. The first screen of this page shows a complete document from the Quickstart run. This run over the synthetic fixtures writes a larger document of the same shape, and diff renders it as a readable list of edits.
-
-```bash
-bluepencil diff tests/fixtures/rules_synthetic.md proposals.json
+bluepencil propose examples/rules.md examples/observations.json -o proposals.json
+bluepencil diff examples/rules.md proposals.json
 ```
 
 ```text
 bluepencil diff, 3 proposals (delete 1, rewrite 1, promote 1)
-target sha256 1fc29c7a84fe5d0f7c6d066563dd4f53f5b646020303c318e786273b79df3450
+target sha256 c6e6571273e93b6a525da154beb77f16bc709b4f08fd0b091593371374565938
 
-## rewrite rule-1 (Setup rules)
-- - Always run the local gate before pushing
-+ - Run the local gate and see it pass before any push happens
-  evidence, misreading, "agent ran the gate after pushing, reading before as eventually"
+## rewrite rule-1 (Repository rules)
+- - Run the verification gate before opening a pull request
++ - Run the full verification gate and confirm it exits 0 before opening any draft or ready pull request
+  evidence, misreading, "agent opened the draft pull request first and ran checks afterward"
 
-## delete rule-2 (Setup rules)
-- - Never force push to main
-  evidence, ignored, "session 12 force pushed after a rebase tangle"
-  evidence, ignored, "session 19 force pushed over a stale branch"
+## delete rule-2 (Repository rules)
+- - Never commit directly to main
+  evidence, ignored, "session 04 committed directly on local main during hotfix"
+  evidence, ignored, "session 09 landed formatting commit straight on main"
 
-## promote rule-7 (Setup rules / Style to Setup rules)
-- - Keep functions short
-  evidence, followed, "session 22 split the parser before review"
-  evidence, followed, "session 23 kept the new module under review size"
+## promote rule-7 (Repository rules / Architecture to Repository rules)
+- - Keep error messages actionable and free of stack traces
+  evidence, followed, "session 15 mapped parse failures to named stderr lines"
+  evidence, followed, "session 18 returned exit code 1 with a descriptive refusal"
 ```
 
-The proposals follow fixed thresholds. A rule earns a delete proposal when at least two observations mark it ignored and none mark it followed. A rule earns a promote proposal when at least two observations mark it followed, the rule stands in the second half of the file by rule order, and its section differs from the section of the first rule. Below either threshold a rule earns no delete or promote proposal, however the rest of its counts read, so a single ignored observation by itself earns a rule no delete proposal.
+## Architecture
 
-A misreading observation on its own never produces a rewrite. Rewrites come from the rewrites entries in the observations file, each one carrying a rule field with the rule's exact text, a misreading_quote field quoting a misreading observation recorded against that rule, and a replacement field with the new text. An entry whose quote matches no misreading observation on its rule fails the run with a named error.
+<p align="center">
+  <img src="docs/media/architecture.svg" alt="bluepencil threshold engine architecture" width="900">
+</p>
 
-The output path may not name an input, in any spelling. Point it at the rules file and the run refuses and exits 1.
+## Usage & Safety Guarantees
 
-```bash
-bluepencil propose tests/fixtures/rules_synthetic.md tests/fixtures/observations_synthetic.json -o tests/fixtures/rules_synthetic.md
-```
+- **Delete threshold**: `ignored >= 2` and `followed == 0`.
+- **Rewrite verification**: Rewrites come from the `rewrites` entries in the observations file, each carrying the rule's exact text, a `misreading_quote`, and a `replacement`. Every entry's quote must match a recorded `misreading` observation on that exact rule, or the run fails with a named error and exits `1`.
+- **Promote threshold**: `followed >= 2`, rule stands in the second half of the rules inventory, and its section differs from the first rule's section.
+- **Input write-refusal**: Pointing `-o` at any input file refuses and exits `1` (`error, bluepencil never writes to its inputs`). Atomic sibling tempfiles draw 16 bytes from the OS CSPRNG (`/dev/urandom` on Unix, `BCryptGenRandom` on Windows). On platforms without an OS entropy source, `-o` writes refuse while stdout output works everywhere.
 
-```text
-error, bluepencil never writes to its inputs
-```
+## Performance
+
+<p align="center">
+  <img src="docs/media/benchmark-chart.svg" alt="benchmark profile" width="900">
+</p>
+
+Measured on a GitHub-hosted ubuntu-latest runner (`--release`, `631.9 KiB` binary). Details in [docs/PERFORMANCE.md](docs/PERFORMANCE.md):
+
+| Rules in `rules.md` | Session Observations | `propose` Latency (`-o`) | `diff` Latency | Observation Throughput (`propose`) |
+| ---: | ---: | ---: | ---: | ---: |
+| `50` | `500` | `3.34 ms` | `1.67 ms` | `149,701 obs/s` |
+| `100` | `1,500` | `8.08 ms` | `2.91 ms` | `185,644 obs/s` |
+| `500` | `10,000` | `42.51 ms` | `15.29 ms` | `235,239 obs/s` |
+
+## Where `bluepencil` Fits in the Retrospective Line
+
+<p align="center">
+  <img src="docs/media/retrospective-arc.svg" alt="Retrospective Line ten-repository architecture" width="900">
+</p>
+
+## Documentation
+
+- [Documentation Index](docs/README.md) & [Searchable Handbook](https://david-engelmann.github.io/bluepencil/)
+- [Operator & Integrator Guide](docs/GUIDE.md)
+- [Technical Architecture](docs/ARCHITECTURE.md)
+- [Wire Formats & JSON Schemas](docs/FORMATS.md)
+- [Ecosystem Comparison](docs/COMPARISON.md)
+- [Performance Benchmarks](docs/PERFORMANCE.md)
+- [FAQ](docs/FAQ.md)
 
 ## Status
 
