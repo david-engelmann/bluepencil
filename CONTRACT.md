@@ -24297,3 +24297,217 @@ in the round dossier, never a silent approximation.
   attribution BP-303's nineteen with
   BP-368's one, BP-374's one, BP-381's
   one, and BP-388's one.
+- BP-392. The base gate on the new
+  base, and with it the discharge of
+  the closure-figures charge BP-389
+  laid, in the form BP-389 itself
+  stated. The base tree
+  18b19ead7b062e58de9a0f358ea15f46556a
+  2745 stands assembled fresh through
+  the API at this lane's own tree
+  path, 28 blobs with every blob's git
+  id verified on fetch and on write,
+  zero mismatches; the pinned
+  flighttape tree
+  afd4d7d13520411e003762548fc79082a1b9
+  cf6e stands assembled fresh the same
+  way at exactly 50 blobs; and the
+  standing oracle extraction at this
+  lane's oracle path stands verified
+  blob for blob against the oracle
+  tree
+  9ca149dbf934ba7e54e8409101d06c86990a
+  035e at 19 blobs, zero mismatches. A
+  git worktree of main at
+  54cedc5a2379e5c30fdda3e68a7e6aaf41bc
+  7ecd supplies the cargo pairing at
+  this gate. Cargo test at the
+  assembled base tree pairs 64 tests
+  with zero failures, library 3,
+  binary 0, diff 18, inventory 18,
+  proposals 25, doc 0, with clippy and
+  rustfmt clean, and the built
+  binary's md5 stands at
+  d7cf80fe4770809418e809b9bfa0778b at
+  this lane's h-base53 target path,
+  the figure build-path scoped as
+  ever. The harness stands prepared
+  fresh from the Round 21 copies with
+  every file the harness resolves at
+  runtime present from the start,
+  rt_position.py included, its seven
+  files md5-verified before reliance
+  and its fixtures cmp-verified
+  against the assembled tree. BP-389
+  charged this round with re-measuring
+  Round 52's closure gate figures on
+  the closure tree, and the scope
+  stands exactly as charged: the
+  closure gate ran on the closure tree
+  18b19ead7b062e58de9a0f358ea15f46556a
+  2745, and this round's base tree
+  stands as that same tree, the merge
+  tree equal to the closure tree, so
+  the re-measurement stands on the
+  base tree as it stands. The charge
+  stands discharged here in the
+  figures the family items record: at
+  this base gate the cargo pairing
+  stands at 64 as 3, 0, 18, 18, 25, 0,
+  the battery at 44 cells with zero
+  failures, the split probe paired
+  through 40 and split at 41 and 42,
+  the differential at 16 cases, 220
+  steps, and zero failures, the pin
+  suite at 241 summed from its own 19
+  result lines with the screen suite
+  at 13, the golden whole by its
+  digest, the codepoint scan at zero
+  and zero over the tree's 28 files,
+  the binary md5 at
+  d7cf80fe4770809418e809b9bfa0778b at
+  this lane's own target path, and the
+  wrap census at twenty-three full and
+  zero contiguous, each figure
+  identical in kind and value to the
+  closure gate's figure as BP-389
+  deferred it to the PR record, the
+  census standing identical as well,
+  no item since BP-388 having cited
+  the identifier, as BP-395 records
+  it.
+- BP-393. The standing battery and the
+  split probe at the base gate. The
+  battery stands at 44 cells with zero
+  failures, counted from its PASS
+  lines: W4, E4, P7, V23, G6, the
+  binary under test the base gate's
+  own build at this lane's h-base53
+  target path, its md5 recorded at
+  BP-392. The draw split probe stands
+  paired-identical at link counts 39
+  and 40 in both modes, propose and
+  diff, and split at 41 and 42 in both
+  modes: the Rust side refuses with
+  return code 1, its stderr byte-exact
+  'error, bluepencil never writes to
+  its inputs', its output head the
+  pair ('link', 'c2'), while the
+  oracle side answers with head file,
+  and the probe records zero failures.
+- BP-394. The differential at the base
+  gate, and the harness provenance.
+  The differential stands at 16 cases,
+  220 steps, and zero failures against
+  the base gate's build. The
+  qualification BP-138 laid, as
+  qualified by BP-245, stands repeated
+  here in its exact scope: it covers
+  this item's differential figures and
+  their provenance only, and it has
+  never covered the harness artifact
+  itself, which stands md5-pinned
+  below, nor the battery at BP-393,
+  whose provenance stands on its own
+  record. The seven harness files
+  stand md5-verified before reliance
+  at this gate: battery21.py
+  fbbe91ffaa756094ebea480fd5865906,
+  split_probe21.py
+  cb87cded93c3b5754a7c84c6f81b61f6,
+  differential21.py
+  9f346303a241cdef3c863713cdd68503,
+  rt_position.py
+  087b7373ecb3a7969e32e678052cc525,
+  bp10_clock.so
+  8edb43b98c3234ac47d041c02a25f492,
+  bp10_urandom.so
+  19875fdc80c29455282e7832cdcf5422,
+  and bp10_ustream.so
+  2719afc20af3aa2a765180311c74e4e4,
+  every file the harness resolves at
+  runtime present from the start.
+- BP-395. The pin suite, the golden,
+  the wrap census, and the codepoint
+  scan at the base gate, and this
+  round's attempt history to this
+  point. The pin suite at the pinned
+  flighttape tree
+  afd4d7d13520411e003762548fc79082a1b9
+  cf6e stands at 241 tests with zero
+  failures, summed from its own 19
+  result lines at this gate, the
+  screen suite among them at 13. The
+  golden stands whole: the pin tree's
+  converter renders its synthetic
+  session fixture to a tape of 1,663
+  bytes whose digest stands at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0
+  d401f297b5d61f6776903fa955a3, the
+  digest command agreeing and the
+  verify standing clean against it.
+  The wrap census over the assembled
+  base tree's contract, measured by
+  the BP-222 method, de-wrapping on
+  newline and indent and cross-checked
+  by de-wrapping on all whitespace,
+  the two agreeing, counts the oracle
+  commit identifier
+  255d973dc51ba9e80d056afd1575688a3432
+  a370 and stands at twenty-three full
+  occurrences of it and zero
+  contiguous, the attribution BP-303's
+  nineteen plus BP-368 at one plus
+  BP-374 at one plus BP-381 at one
+  plus BP-388 at one: BP-161, BP-166,
+  BP-174, BP-182, BP-189, BP-196,
+  BP-203, BP-210, BP-217, BP-224,
+  BP-229, BP-233, BP-240, BP-248,
+  BP-255, BP-262, BP-270, BP-277, and
+  BP-298 are BP-303's nineteen, the
+  thirteenth inside BP-240 under its
+  doubled marker header, BP-368
+  carries the twentieth, BP-374 the
+  twenty-first, BP-381 the
+  twenty-second, and BP-388 the
+  twenty-third. The codepoint scan
+  over the assembled base tree stands
+  at zero U+2014 and zero U+2013 over
+  its 28 files, its planted control
+  counted first at one U+2014 and two
+  U+2013. The attempt history of this
+  round stands whole to this point:
+  this lane is the round's only build
+  lane so far; the read-back and
+  disposition pushes each landed on
+  their first attempts with every
+  assertion passing; the base gate's
+  first launch, at
+  2026-11-29T03:04:07Z, queued behind
+  verified-live progressing holds, a
+  sibling lane's realistic cycle, the
+  onrecord lane's clippy run, the fold
+  red team's test, and the tetlock
+  lane's chain, each observed
+  progressing at this lane's own
+  checks, and was killed by the
+  runtime restart of about
+  2026-11-29T04:31Z before it acquired
+  the slot, having run no stage, and
+  it is counted nowhere; its second
+  launch, at 2026-11-29T04:34:18Z,
+  queued behind the same holds
+  relaunched after the restart and
+  observed progressing team by team to
+  team-19, and was killed by a second
+  runtime restart, of about
+  2026-11-29T06:47Z, before it
+  acquired the slot, having run no
+  stage, and it is counted nowhere;
+  the counted launch relaunched at
+  once, acquired the slot at once at
+  2026-11-29T06:49:08Z, ran whole on
+  its first cycle, and closed clean at
+  2026-11-29T07:05:00Z, counted once,
+  here; no figure in this family rests
+  on any other attempt.
