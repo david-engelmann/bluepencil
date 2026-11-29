@@ -385,8 +385,20 @@ pub fn render_diff(lines: &[Text], rules: &[Rule], document: &Value) -> Result<T
         .get("proposals")
         .and_then(Value::as_array)
         .expect("shaped proposals");
+    let mut inv_by_id: std::collections::HashMap<&[u16], &Value> =
+        std::collections::HashMap::with_capacity(inventory.len());
+    for entry in inventory {
+        if let Some(id) = get_str(entry, "id") {
+            inv_by_id.insert(id.units(), entry);
+        }
+    }
+    let mut rule_by_id: std::collections::HashMap<&[u16], &Rule> =
+        std::collections::HashMap::with_capacity(rules.len());
+    for rule in rules {
+        rule_by_id.insert(rule.id.units(), rule);
+    }
     let mut counts = [0i64; 3];
-    let mut blocks: Vec<Msg> = Vec::new();
+    let mut blocks: Vec<Msg> = Vec::with_capacity(proposals.len());
     for proposal in proposals {
         let kind = kind_of(proposal).expect("a shaped kind");
         counts[KINDS
@@ -395,11 +407,7 @@ pub fn render_diff(lines: &[Text], rules: &[Rule], document: &Value) -> Result<T
             .expect("a kind")] += 1;
         let rule_id = get_str(proposal, "rule_id").expect("a shaped id").clone();
         let rule_text = get_str(proposal, "rule_text").expect("a shaped text");
-        let entry = inventory
-            .iter()
-            .rev()
-            .find(|entry| get_str(entry, "id") == Some(&rule_id));
-        let entry = match entry {
+        let entry = match inv_by_id.get(rule_id.units()).copied() {
             Some(entry) if get_str(entry, "text") == Some(rule_text) => entry,
             _ => {
                 return Err(named_with_id(
@@ -409,7 +417,7 @@ pub fn render_diff(lines: &[Text], rules: &[Rule], document: &Value) -> Result<T
                 ))
             }
         };
-        let rule = rules.iter().rev().find(|rule| rule.id == rule_id);
+        let rule = rule_by_id.get(rule_id.units()).copied();
         let entry_section = get_section(entry, "section").expect("a shaped section");
         let rule = match rule {
             Some(rule) if rule.text == *rule_text && rule.section == entry_section => rule,
