@@ -24869,3 +24869,73 @@ in the round dossier, never a silent approximation.
   PASSING as the checklist below
   states. Item 10's statement stands
   as not rendered.
+- BP-398. The base gate stands run
+  whole fresh on the merged base on
+  cycle 1 under the shared build slot,
+  acquired promptly at its launch: the
+  base tree a5bdbaac assembled fresh
+  at 83 blobs with 0 mismatches, the
+  pinned flighttape tree assembled at
+  50 blobs with 0 mismatches, the
+  oracle tree verified at 19 blobs
+  with 0 mismatches, cargo at 64 tests
+  as library 3, binary 0, diff 18,
+  inventory 18, proposals 25, doc 0,
+  clippy clean and fmt clean, the
+  battery at 44 cells and 0 failures,
+  the split probe at 0 failures, the
+  differential at 16 cases, 220 steps,
+  0 failures, the pin suite at 241
+  over its 19 result lines with the
+  screen target at 13, and the golden
+  whole by its digest. The base
+  binary's md5 at this round's own
+  target path, h-base54 under this
+  round's scratch, stands at
+  0492bbe25565f4a4e65aceba02e6779d, a
+  new value against the
+  d7cf80fe4770809418e809b9bfa0778b the
+  contract has carried, and the reason
+  stands plain: the fold changed the
+  source bytes the binary builds from,
+  the value is build-path and source
+  scoped, and no figure in this round
+  claims d7cf80fe for the folded base.
+  The re-measurement BP-396 charged
+  stands discharged by execution on
+  Round 53's closure tree itself, head
+  aa57a7a3 and tree f843dbbf assembled
+  fresh at 83 blobs with 0 mismatches:
+  cargo at 64 in the same pairing, the
+  binary md5
+  d7cf80fe4770809418e809b9bfa0778b
+  reproduced outright at the
+  re-measurement's own target path,
+  the battery at 44 cells and 0
+  failures, the split probe at 0
+  failures, the differential at 16
+  cases, 220 steps, 0 failures, the
+  pin suite at 241 over its 19 result
+  lines in the same distribution, the
+  golden whole by its digest, and the
+  codepoint scan clean; the closure
+  census stands re-measured at this
+  hand at twenty-four full occurrences
+  and zero contiguous as BP-397
+  states. The re-measurement's attempt
+  history stands disclosed whole: its
+  first launch queued under the shared
+  build slot behind verified-live
+  holds from sibling lanes and was
+  killed at this lane's hand after
+  forty minutes having run no stage,
+  counted nowhere; its second launch
+  ran whole on cycle 1 under this
+  lane's own lock on the IP-130
+  precedent, the switch and its
+  reason, a shared slot standing
+  jammed behind a sibling harness pass
+  that had itself run past thirty
+  minutes on one leg with a further
+  hold queued ahead, stated here
+  whole.
