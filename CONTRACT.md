@@ -25452,3 +25452,51 @@ in the round dossier, never a silent approximation.
   rust, NOT PASSING as the checklist
   below states. Item 10's statement
   stands as not rendered.
+- BP-406. The base gate stands run
+  whole fresh on the merged base on
+  cycle 1 under this lane's own lock
+  on the IP-130 precedent: the base
+  tree
+  26b1b0b49dbce54020750b528d576ea961d8
+  83a1 assembled fresh at 83 blobs
+  with 0 mismatches, the pinned
+  flighttape tree assembled at 50
+  blobs with 0 mismatches, the oracle
+  tree verified at 19 blobs with 0
+  mismatches, cargo at 64 tests as
+  library 3, binary 0, diff 18,
+  inventory 18, proposals 25, doc 0,
+  clippy clean and fmt clean, the
+  battery at 44 cells and 0 failures,
+  the split probe at 0 failures, the
+  differential at 16 cases, 220 steps,
+  0 failures, the pin suite at 241
+  over its 19 result lines with the
+  screen target at 13, and the golden
+  whole by its digest. The base
+  binary's md5 at this round's own
+  target path, h-base55 under this
+  round's scratch, stands at
+  0492bbe25565f4a4e65aceba02e6779d,
+  the folded value standing from Round
+  54, reproduced at this round's own
+  path on the same folded sources, no
+  source byte having changed since the
+  fold. The gate's attempt history
+  stands disclosed whole: its first
+  launch queued under the shared build
+  slot behind verified-live
+  progressing holds from sibling
+  lanes, a sibling lane's realistic
+  pass standing past thirty minutes on
+  one leg with a further hold queued
+  ahead of it, and was withdrawn at
+  this lane's hand having run no
+  stage, counted nowhere; the counted
+  launch ran whole on cycle 1 under
+  this lane's own lock on the IP-130
+  precedent, the switch and its
+  reason, a shared slot standing
+  jammed behind live sibling work with
+  this round's gate making no progress
+  in the queue, stated here whole.
