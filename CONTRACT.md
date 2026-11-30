@@ -27810,3 +27810,58 @@ in the round dossier, never a silent approximation.
   over the gate's own assembled tree;
   no other attempt stands against the
   family.
+- BP-443. The closure gate stands
+  charged in BP-435's form: it runs
+  whole on the closure tree itself
+  under a resolver that asserts the
+  head and tree it resolves and aborts
+  on mismatch, its cargo total, its
+  clippy and fmt standing, its binary
+  md5 at the closure gate's own target
+  path, its battery, split,
+  differential, pin, and golden
+  figures deferred to this round's
+  pull request record, the gate's
+  verdict stated there and nowhere in
+  this contract. The closure census is
+  measured over the closure bytes in
+  BP-444.
+- BP-444. Round 59 closes. Status
+  range BP-1 to BP-444, this closure
+  record its last item inside the
+  range, the thirteen repair records
+  standing outside it, enumerated by
+  number here in full in BP-396's
+  form: BP-138, BP-146, BP-154,
+  BP-155, BP-163, BP-171, BP-179,
+  BP-229, BP-245, BP-267, BP-303,
+  BP-318, and BP-368. The closure
+  census, measured over the intended
+  closure bytes at this lane's hand
+  and charged to re-measurement on the
+  landed bytes in the pull request
+  record, stands at thirty full
+  occurrences and zero contiguous, the
+  counted string named at BP-441, the
+  attribution standing at BP-303's
+  nineteen plus BP-368 at one plus
+  BP-374 at one plus BP-381 at one
+  plus BP-388 at one plus BP-395 at
+  one plus BP-401 at one plus BP-409
+  at one plus BP-417 at one plus
+  BP-425 at one plus BP-433 at one
+  plus BP-441 at one, no other
+  occurrence standing in BP-437 to
+  BP-444. The README rounds line moves
+  to 59 of 100 in this commit, and the
+  book introduction's rounds line
+  moves from 58 of 100 to 59 of 100 in
+  the same commit, the two moves
+  together under the owner's
+  sync-at-closure direction stated at
+  BP-437, no other line of either file
+  moving. The charges forward stand as
+  their items state them: this round's
+  own pull request shell to Round 60's
+  read-back. The next round opens at
+  BP-445.
