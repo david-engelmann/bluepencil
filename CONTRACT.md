@@ -26810,3 +26810,547 @@ in the round dossier, never a silent approximation.
   request shell to Round 58's
   read-back. The next round opens at
   BP-429.
+- BP-429. PR 101 read back whole at
+  this hand. PR 101 stands closed and
+  merged, its merge commit
+  210d73a6ad9e20c958cc3a8afc1b1be36bc0
+  89f8 standing as main's head, a
+  squash on
+  7f2aa3ae383c0eba7e0872aa0da99a143ae7
+  6da6 as its single parent, its tree
+  6d2cd5346d8a49ab9ffe4dada3debadfd849
+  5b9b equal to the reviewed closure
+  tree byte for byte, and CONTRACT.md
+  on main measures 949,838 bytes with
+  items BP-421 to BP-428 and BP-428
+  the closure record inside the Status
+  range, which stands at BP-1 to
+  BP-428 in BP-428's closure sentence,
+  the thirteen repair records standing
+  outside it, enumerated by number
+  here in full in the standing form:
+  BP-138, BP-146, BP-154, BP-155,
+  BP-163, BP-171, BP-179, BP-229,
+  BP-245, BP-267, BP-303, BP-318, and
+  BP-368. The title stands at 121
+  chars in 19 words. The round's own
+  four commits, each carrying the
+  owner's sign-off trailer, grow the
+  contract from 931,423 bytes at the
+  base
+  7f2aa3ae383c0eba7e0872aa0da99a143ae7
+  6da6 to 940,047 at the read-back
+  commit
+  156c49d4325e05aeccb23dac21b70a69f45d
+  8e19, to 941,452 at the base-gate
+  commit
+  2c12e9ff08ab0b20d36d45ec6cb40b80086a
+  7355, to 947,957 at the family
+  commit
+  6915b2f5171e0262180a98ca856a72c0b6bd
+  5a8b, and to 949,838 at the closure
+  commit
+  5d762e7ae3231bd6d99267d17f16d7f6a4b1
+  618b, each an exact byte prefix of
+  the next, and the closure contract
+  stands byte identical to the
+  contract on main, blob cf6b0ad9 at
+  both; the README blob 226a73b5
+  stands at the first three heads and
+  moves only in the closure commit, to
+  36fba261, its rounds line from 56 of
+  100 to 57 of 100, the book
+  introduction blob fa8b3dcf stands at
+  the first three heads and moves only
+  in the same closure commit, to
+  f735172b, its rounds line from 56 of
+  100 to 57 of 100, the two moves
+  together under the owner's
+  sync-at-closure direction, and the
+  Cargo.toml blob 8ad5b6a0, the fold's
+  bluemark settlement at 787 bytes,
+  stands identical at every head. The
+  body stands in its final form at
+  12,846 chars: the build lane's final
+  stood at 12,091 chars, and the
+  owner's gate record stands appended
+  at landing; no bot appendix stands
+  on the body at the owner's landing
+  read and none is claimed, the gate
+  record stating the absence expressly
+  in the pairless form, the body's
+  brace scan at zero and zero, so no
+  substitution stood to be made in it
+  and the Round 50 defect class does
+  not recur. The bot shell 7266173144
+  stands read whole in its TRUE FINAL
+  FORM at this hand: 11,259 chars,
+  posted 2026-11-30T01:28:57Z and last
+  edited 2026-11-30T02:53:59Z, unmoved
+  through the merge at
+  2026-11-30T03:02:15Z and after it,
+  so this read settles the true final
+  form BP-428 charged to this
+  read-back; it stood at 11,255 chars
+  at the build lane's read, last
+  edited 2026-11-30T01:31:14Z, at
+  11,257 chars at the review axes'
+  reads, and at 11,259 chars at the
+  owner's landing read, the re-renders
+  the bot's own motion, the final
+  re-render ahead of the merge
+  bringing it to the 11,259 settled
+  here. In its final form its
+  walkthrough stands accurate in three
+  rows, naming the read-back and base
+  gate with PR 99's read-back and the
+  base-gate checks, the behavioral and
+  storefront checks with the
+  pinned-suite and golden-tape checks,
+  and the closure with the README and
+  book introduction counters moving
+  from 56 to 57; its change assessment
+  stands at effort 2 (Simple), about
+  10 minutes, Change Other, priority
+  p3, its assessment commit standing
+  at the closure head 5d762e7a; its
+  Merge Risk stands Minimal up to
+  5d762, its coverage naming the
+  closure head as source and covered,
+  kind reviewed, its paragraph noting
+  the record documents and the
+  closed-round counts and that runtime
+  behavior does not change; all four
+  pre-merge checks stand Passed, the
+  Title check Passed with a
+  recommendation to simplify, its
+  explanation reading the title as
+  naming a real part of the changeset,
+  the PR 99 record contracted and the
+  counters moving from 56 to 57, while
+  calling the title overly dense in
+  its internal shorthand and two of
+  its phrases unmatched in the
+  summary's wording; its finishing
+  touches and Autofix stand unticked;
+  and its Run ID
+  954a9117-1b95-427d-a956-4ab6c7e17383
+  stands in its Recent review info,
+  its profile CHILL on the Advanced
+  plan, its files selected for
+  processing three, CONTRACT.md,
+  README.md, and
+  book/src/introduction.md, its
+  reviewing range standing from
+  7f2aa3ae383c0eba7e0872aa0da99a143ae7
+  6da6 to
+  5d762e7ae3231bd6d99267d17f16d7f6a4b1
+  618b, the included allowance used
+  with none remaining; it states that
+  no actionable comments were
+  generated in the recent review, and
+  the recurring book rounds-line Minor
+  of PR 93 and PR 95 does not stand,
+  discharged by that changeset itself,
+  which synced the book line in its
+  closure commit. No formal review
+  stands on PR 101 and no review
+  comment stands beyond the shell's
+  own record, the shell standing as an
+  issue comment carrying the review
+  record whole. The Trunk note
+  7266170010 stands at 114 chars in
+  its merged form, having stood at 403
+  chars in its pre-merge form at the
+  build lane's read, updated at the
+  merge; the owner's enqueue comment
+  7267411089 stands at 12 chars,
+  posted 2026-11-30T02:53:54Z and
+  never edited; no separate landing
+  comment stands on PR 101, the
+  owner's gate record standing on the
+  body itself. Trunk queue PR 102
+  stands closed unmerged, opened
+  2026-11-30T03:00:40Z and closed
+  2026-11-30T03:02:08Z, its head ref
+  the queue branch for PR 101. The
+  census of the PR stands whole at
+  three issue comments, no formal
+  reviews, and no review comments.
+  Hosted CI stands completed success
+  on every head of the round: push
+  runs 46332931820 (ci) and
+  46332931934 (bench) on the read-back
+  head, 46334592727 (ci) and
+  46334592731 (bench) on the base-gate
+  head, and 46334640344 (ci) and
+  46334640296 (bench) on the family
+  head, and on the closure head push
+  runs 46334826070 (ci) and
+  46334826152 (bench) with
+  pull_request runs 46335119278 (ci),
+  46335119355 (docs), and 46335119358
+  (clean-install) and the CodeQL
+  dynamic run 46335116332, the closure
+  head's check runs standing at
+  nineteen at this hand including the
+  Trunk Merge Queue check, the literal
+  gate standing success among them on
+  both events, the Pages deploy
+  skipped. The Round 57 gate is graded
+  here in the open, from exactly the
+  three reports on disk at
+  bp57-reviews: spec PASS with no
+  findings at any grade (spec.md at
+  7,622 bytes; every charge PASS
+  outright at its own hand, with one
+  observation below severity carrying
+  no action, that the shell
+  re-rendered once more after the
+  build lane's read to stand at 11,257
+  against the body's moment-bounded
+  11,255, the covered form, its true
+  final form charged to this read-back
+  and settled above), standards
+  APPROVE with no findings at
+  Critical, Major, or Minor
+  (standards.md at 5,952 bytes; the
+  copy bar, counts discipline, staging
+  attribution, disclosure, mechanical
+  forms, and scope charges all passing
+  at its hand, with the same
+  below-severity shell observation),
+  and red team APPROVE with no
+  findings at any grade (red-team.md
+  at 10,181 bytes; every limb L1 to L6
+  EXECUTED and none stood down, the
+  folded binary md5
+  0492bbe25565f4a4e65aceba02e6779d
+  reproduced outright at both of its
+  paths, the closure census
+  re-measured at the closure head at
+  twenty-eight full and zero
+  contiguous under both de-wrap forms,
+  its own asserting resolver executed
+  live against the branch, its heavy
+  legs run under its own lane lock
+  after the shared build slot stood
+  held through its bounded 600-second
+  wait, the first launch completing
+  seven of ten stages before a box
+  restart killed it mid pin stage and
+  a marker-guarded relaunch completing
+  the pin, scan, and census stages, no
+  figure counted from the killed
+  launch). No finding stands at any
+  grade on any axis, and the gate
+  stands FULLY CLEAN. Storefront item
+  3 stands PASSING by name on main,
+  BP-48 discharged by the fold's
+  settlement, the three-home byte
+  check re-executed in this round's
+  family at BP-434. Item 8's state
+  stands re-read live at this hand,
+  not carried forward: the
+  repository's homepage field stands
+  null and its topics stand at
+  ai-agents, developer-tools, and
+  rust, NOT PASSING as the checklist
+  below states. Item 10's statement
+  stands as not rendered. The owner's
+  sync-at-closure direction stands
+  executed at BP-428 and stands
+  inherited by this round in the same
+  form, stated here plainly so the
+  axes grade it as spec: this round's
+  closure commit moves the README's
+  rounds line from 57 of 100 to 58 of
+  100 and the book introduction's
+  rounds line from 57 of 100 to 58 of
+  100 in the same commit, no other
+  line of either file moving.
+- BP-430. The base gate stands run
+  whole fresh on the merged base under
+  the shared build slot: the base tree
+  6d2cd5346d8a49ab9ffe4dada3debadfd849
+  5b9b assembled fresh at 83 blobs
+  with 0 mismatches, the pinned
+  flighttape tree assembled at 50
+  blobs with 0 mismatches, the oracle
+  tree verified at 19 blobs with 0
+  mismatches, cargo at 64 tests as
+  library 3, binary 0, diff 18,
+  inventory 18, proposals 25, doc 0,
+  clippy clean and fmt clean, the
+  battery at 44 cells and 0 failures,
+  the split probe at 0 failures, the
+  differential at 16 cases, 220 steps,
+  0 failures, the pin suite at 241
+  over its 19 result lines with the
+  screen target at 13, and the golden
+  whole by its digest. The base
+  binary's md5 at this round's own
+  target path, h-base58 under this
+  round's scratch, stands at
+  0492bbe25565f4a4e65aceba02e6779d,
+  the folded value standing from Round
+  54, reproduced at this round's own
+  path on the same folded sources, no
+  source byte having changed since the
+  fold. The gate's attempt history
+  stands disclosed whole: its first
+  launch waited bounded on the shared
+  build slot under a bound of 600
+  seconds, acquired it, and ran the
+  rate, worktree, assembly, and cargo
+  stages whole before a box restart
+  killed it during the harness stage,
+  no figure counted from the
+  incomplete stage; its second launch,
+  again under the shared build slot,
+  resumed on the stage markers and ran
+  the harness, pin, and scan stages
+  whole on cycle 1,
+  RUN58_ALL_STAGES_DONE at
+  2026-11-30T03:49:06Z, no completed
+  stage repeated, and no fallback lock
+  standing against the family this
+  round.
+- BP-431. The harness batteries stand
+  re-executed fresh on the merged base
+  at this lane's own targets, nothing
+  carried: the battery's 44 cells and
+  0 failures counted from its own PASS
+  lines, W4, E4, P7, V23, G6, the
+  harness copies md5-verified at this
+  hand against the seven recorded sums
+  with every file the harness resolves
+  at runtime present from the start,
+  rt_position.py among them. The W
+  cells carry the dangling-chain walk
+  of BP-96; the E cells carry the
+  entropy interposition asymmetry of
+  BP-81, the port refusing both
+  commands under an entropy source
+  whose reads fail while the oracle
+  writes, the draw of BP-55 standing
+  behind them; the P cells carry the
+  loader's precedence chain of BP-56
+  and BP-63, shape before version
+  before entries; the V cells carry
+  the observations_version acceptance
+  set, "1.0" or absence accepted and
+  any other value refused by name; the
+  G cells carry the general paired
+  arms. The split probe stands at 0
+  failures: paired-identical at 39 and
+  40 links in both modes, split
+  outright at 41 and 42 in both modes
+  with the port's refusal stderr
+  byte-exact, 'error, bluepencil never
+  writes to its inputs', and the head
+  link standing as the pair ('link',
+  'c2').
+- BP-432. The differential stands
+  re-executed fresh at this lane's own
+  targets at 16 cases, 220 steps, 0
+  failures, under BP-138 as qualified
+  by BP-245, the qualification
+  covering the differential's figures
+  and provenance only, not the harness
+  artifact and not the battery, the
+  harness copies md5-verified at this
+  hand against the seven recorded sums
+  with every file the harness resolves
+  at runtime present from the start.
+- BP-433. The pin suite stands
+  re-executed fresh at this lane's own
+  assembly of the pinned flighttape
+  tree
+  afd4d7d13520411e003762548fc79082a1b9
+  cf6e at exactly 50 blobs with 0
+  mismatches, summed from its own 19
+  result lines at 241 passed and 0
+  failed, the screen target at 13, and
+  the golden tape stands whole by its
+  digest, 1,663 bytes at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0
+  d401f297b5d61f6776903fa955a3 with
+  the digest agreeing and the verify
+  standing clean, the golden standing
+  as the pin tree's fixture
+  conversion. The wrap census over the
+  merged base contract stands at
+  twenty-eight full occurrences and
+  zero contiguous by BP-222's method,
+  both de-wrap forms agreeing, the
+  counted string named here as the
+  oracle commit identifier
+  255d973dc51ba9e80d056afd1575688a3432
+  a370, the attribution standing at
+  BP-303's nineteen plus BP-368 at one
+  plus BP-374 at one plus BP-381 at
+  one plus BP-388 at one plus BP-395
+  at one plus BP-401 at one plus
+  BP-409 at one plus BP-417 at one
+  plus BP-425 at one. The codepoint
+  scan stands clean over the assembled
+  base tree, 81 text files of its 83
+  blobs at zero U+2014 and zero U+2013
+  with the planted control counted
+  first, the two media binaries
+  standing outside the text scan.
+- BP-434. Storefront item 3 stands
+  PASSING outright at its three homes
+  on the merged main, verified byte
+  for byte at this hand: the
+  repository description, the README
+  lede at its line 17, and the
+  Cargo.toml description stand as one
+  byte-identical canonical line at 197
+  chars, the manifest standing as the
+  fold's bluemark settlement,
+  [package] name "bluemark" with [lib]
+  and [[bin]] names bluepencil, strip
+  = "symbols" in the release profile,
+  and the binstall templates hardcoded
+  to bluepencil-{target}; BP-48 stands
+  discharged by that settlement, and
+  no direction call stands open on it.
+  Items 6 and 7 stand re-executed on
+  the merged tree at this hand. Item
+  6: the manifest carries license MIT
+  and version 0.1.0, and CITATION.cff
+  carries the repository field as
+  repository-code naming this
+  repository's URL, its version
+  "0.1.0" and license MIT agreeing
+  with the manifest, so the fields
+  stand present and correct in the
+  forms the tree carries them. Item 7:
+  the relative links of the tree's
+  documents stand checked at this
+  hand, 63 relative links over the
+  README, the docs tree, and the book
+  tree, counted over inline markdown
+  links and image references together
+  with HTML image sources and anchors,
+  srcset not counted, 52 resolving in
+  the tree as it stands, and the
+  remaining eleven, the book pages'
+  media references, resolving under
+  the docs workflow's own
+  construction, which copies
+  docs/media into book/src/media
+  before the build, as docs.yml stands
+  written; the hosted docs build step
+  stood success on PR 101's closure
+  head, the docs run 46335119355
+  completed success with its build
+  mdBook and rustdoc check at success.
+  The storefront checklist stands
+  re-measured live whole at this hand:
+  item 1 PASSING, the title and the
+  one-line description standing as the
+  lede; item 2 PASSING outright, the
+  README's Quickstart carrying the
+  worked example with its full diff
+  output in the README itself; item 3
+  PASSING by name as above; item 4
+  PASSING, the Documentation section
+  and docs/README.md orienting a new
+  reader; item 5 PASSING, no TODO,
+  FIXME, or placeholder text standing
+  in the tree, the only XXX-shaped
+  strings being unicode escape
+  notation in the JSON code; item 6
+  PASSING on the basis stated above;
+  item 7 PASSING as executed above;
+  item 8 NOT PASSING on the fresh live
+  read at BP-429, the homepage field
+  null and the topics standing at
+  ai-agents, developer-tools, and
+  rust; item 9 graded on this pull
+  request's own head in the body's
+  Verified block; item 10 not
+  rendered, the README carrying its
+  media in the tree, the lockup pair,
+  the money-shot GIF, and the
+  architecture and benchmark charts,
+  and no rendered check standing at
+  this hand, so nothing beyond their
+  presence is claimed; item 11, the
+  crate standing as a library, its
+  library target proven by the gate's
+  own cargo pairing at library 3, the
+  package standing as bluemark under
+  the settlement, no crate published
+  at this read, the release sequence
+  standing as the owner's later act in
+  the takeover. The family's attempt
+  history to this point stands
+  disclosed whole: the base gate's two
+  launches stand as BP-430 states
+  them, the second running the
+  harness, pin, and scan stages whole
+  on cycle 1 under the shared build
+  slot; the census, the item 6 and 7
+  checks, and the three-home byte
+  check ran at this hand on their
+  first attempts over the gate's own
+  assembled tree; no other attempt
+  stands against the family.
+- BP-435. The closure gate stands
+  charged in BP-427's form: it runs
+  whole on the closure tree itself
+  under a resolver that asserts the
+  head and tree it resolves and aborts
+  on mismatch, its cargo total, its
+  clippy and fmt standing, its binary
+  md5 at the closure gate's own target
+  path, its battery, split,
+  differential, pin, and golden
+  figures deferred to this round's
+  pull request record, the gate's
+  verdict stated there and nowhere in
+  this contract. The closure census is
+  measured over the closure bytes in
+  BP-436.
+- BP-436. Round 58 closes. Status
+  range BP-1 to BP-436, this closure
+  record its last item inside the
+  range, the thirteen repair records
+  standing outside it, enumerated by
+  number here in full in BP-396's
+  form: BP-138, BP-146, BP-154,
+  BP-155, BP-163, BP-171, BP-179,
+  BP-229, BP-245, BP-267, BP-303,
+  BP-318, and BP-368. The closure
+  census, measured over the intended
+  closure bytes at this lane's hand
+  and charged to re-measurement on the
+  landed bytes in the pull request
+  record, stands at twenty-nine full
+  occurrences and zero contiguous, the
+  counted string named at BP-433, the
+  attribution standing at BP-303's
+  nineteen plus BP-368 at one plus
+  BP-374 at one plus BP-381 at one
+  plus BP-388 at one plus BP-395 at
+  one plus BP-401 at one plus BP-409
+  at one plus BP-417 at one plus
+  BP-425 at one plus BP-433 at one, no
+  other occurrence standing in BP-429
+  to BP-436. The README rounds line
+  moves to 58 of 100 in this commit,
+  and the book introduction's rounds
+  line moves from 57 of 100 to 58 of
+  100 in the same commit, the two
+  moves together under the owner's
+  sync-at-closure direction stated at
+  BP-429, no other line of either file
+  moving. The charges forward stand as
+  their items state them: this round's
+  own pull request shell to Round 59's
+  read-back. The next round opens at
+  BP-437.
