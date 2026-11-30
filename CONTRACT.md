@@ -27069,3 +27069,50 @@ in the round dossier, never a silent approximation.
   rounds line from 57 of 100 to 58 of
   100 in the same commit, no other
   line of either file moving.
+- BP-430. The base gate stands run
+  whole fresh on the merged base under
+  the shared build slot: the base tree
+  6d2cd5346d8a49ab9ffe4dada3debadfd849
+  5b9b assembled fresh at 83 blobs
+  with 0 mismatches, the pinned
+  flighttape tree assembled at 50
+  blobs with 0 mismatches, the oracle
+  tree verified at 19 blobs with 0
+  mismatches, cargo at 64 tests as
+  library 3, binary 0, diff 18,
+  inventory 18, proposals 25, doc 0,
+  clippy clean and fmt clean, the
+  battery at 44 cells and 0 failures,
+  the split probe at 0 failures, the
+  differential at 16 cases, 220 steps,
+  0 failures, the pin suite at 241
+  over its 19 result lines with the
+  screen target at 13, and the golden
+  whole by its digest. The base
+  binary's md5 at this round's own
+  target path, h-base58 under this
+  round's scratch, stands at
+  0492bbe25565f4a4e65aceba02e6779d,
+  the folded value standing from Round
+  54, reproduced at this round's own
+  path on the same folded sources, no
+  source byte having changed since the
+  fold. The gate's attempt history
+  stands disclosed whole: its first
+  launch waited bounded on the shared
+  build slot under a bound of 600
+  seconds, acquired it, and ran the
+  rate, worktree, assembly, and cargo
+  stages whole before a box restart
+  killed it during the harness stage,
+  no figure counted from the
+  incomplete stage; its second launch,
+  again under the shared build slot,
+  resumed on the stage markers and ran
+  the harness, pin, and scan stages
+  whole on cycle 1,
+  RUN58_ALL_STAGES_DONE at
+  2026-11-30T03:49:06Z, no completed
+  stage repeated, and no fallback lock
+  standing against the family this
+  round.
