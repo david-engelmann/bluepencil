@@ -30117,3 +30117,78 @@ in the round dossier, never a silent approximation.
   naming this repo as a sibling link
   only, and this lane acts on none of
   them.
+- BP-470. The base gate stands run
+  whole fresh on the merged base: the
+  base tree
+  d2cdedd046dcb6eea9f24c20595c9fffbeda
+  ddfd assembled fresh at 83 blobs
+  with 0 mismatches, the pinned
+  flighttape tree assembled at 50
+  blobs with 0 mismatches, the oracle
+  tree verified at 19 blobs with 0
+  mismatches, cargo at 64 tests as
+  library 3, binary 0, diff 18,
+  inventory 18, proposals 25, doc 0,
+  clippy clean and fmt clean, the
+  battery at 44 cells and 0 failures,
+  the split probe at 0 failures, the
+  differential at 16 cases, 220 steps,
+  0 failures, the pin suite at 241
+  over its 19 result lines with the
+  screen target at 13, and the golden
+  whole by its digest. The base
+  binary's md5 at this round's own
+  target path, h-base63 under this
+  round's scratch, stands at
+  0492bbe25565f4a4e65aceba02e6779d,
+  the folded value standing from Round
+  54, reproduced at this round's own
+  path on the same folded sources, no
+  source byte having changed since the
+  fold. The gate's course stands
+  disclosed whole: the Codespace
+  course stood exhausted before it at
+  its bound of three, each create
+  refused HTTP 402 on billing
+  account-wide, no machine started and
+  no stop owed, as BP-474 states in
+  the family's attempt history; the
+  gate ran under two launches, each
+  waiting on the shared build slot
+  under a flock bound of 600 seconds
+  with the bound expiring unacquired
+  and the launcher then taking this
+  lane's own lane lock at the same
+  minute on the IP-130 precedent, the
+  Round 61 form: the first launch at
+  2026-12-02T14:23:21Z, its bound
+  expiring at 2026-12-02T14:33:22Z,
+  ran the waitrate, gitwt, assembly,
+  gate, and harness stages whole and
+  then died silently in the pin stage,
+  no exit line standing in the lock
+  course and no exhaustion standing in
+  its log, an interruption of this
+  lane's own shell at about
+  2026-12-02T14:46Z marking the likely
+  runtime restart; the second launch
+  at 2026-12-02T15:06:53Z, its bound
+  expiring at 2026-12-02T15:16:53Z,
+  resumed on the stage markers at the
+  pin stage, ran the pin and scan
+  stages whole, and exited 0 at
+  2026-12-02T15:18:59Z, no completed
+  stage repeated and every stage run
+  exactly once whole across the two
+  launches, the fallback lock standing
+  against the base gate this round and
+  disclosed here and in the pull
+  request record. While the gate
+  waited, the settlement commit was
+  pushed through the API, no local
+  writes standing in its path: branch
+  refine/bp-round63 created at the
+  base, commit
+  6c833120e70deee694e0cb485e84a243c1ee
+  f0ad, contract 1,066,016, assertions
+  all passing.
