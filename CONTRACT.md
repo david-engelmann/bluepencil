@@ -28708,3 +28708,67 @@ in the round dossier, never a silent approximation.
   file moving, these two standing as
   the last rounds lines on the owner's
   six repos.
+- BP-454. The base gate stands run
+  whole fresh on the merged base: the
+  base tree
+  30da810f9a034b3a81c096ee2afdbab33a36
+  fece assembled fresh at 83 blobs
+  with 0 mismatches, the pinned
+  flighttape tree assembled at 50
+  blobs with 0 mismatches, the oracle
+  tree verified at 19 blobs with 0
+  mismatches, cargo at 64 tests as
+  library 3, binary 0, diff 18,
+  inventory 18, proposals 25, doc 0,
+  clippy clean and fmt clean, the
+  battery at 44 cells and 0 failures,
+  the split probe at 0 failures, the
+  differential at 16 cases, 220 steps,
+  0 failures, the pin suite at 241
+  over its 19 result lines with the
+  screen target at 13, and the golden
+  whole by its digest. The base
+  binary's md5 at this round's own
+  target path, h-base61 under this
+  round's scratch, stands at
+  0492bbe25565f4a4e65aceba02e6779d,
+  the folded value standing from Round
+  54, reproduced at this round's own
+  path on the same folded sources, no
+  source byte having changed since the
+  fold. The gate's attempt history
+  stands disclosed whole: its first
+  launch at 2026-12-02T08:28Z waited
+  on the shared build slot under a
+  flock bound of 600 seconds and never
+  acquired it, the slot standing held
+  from 2026-12-02T07:24Z by another
+  lane's gate whose log stood at 0
+  bytes at this hand's check at
+  2026-12-02T08:29Z, a holder verified
+  non-progressing, with three further
+  lanes queued ahead of it, and the
+  bound expired unacquired at about
+  2026-12-02T08:38Z, the queued flock
+  killed by its exact PID with no
+  stage run; its second launch at
+  2026-12-02T08:38Z ran under this
+  lane's own lane lock on the IP-130
+  precedent and probe-cycled through a
+  box write-fault wave, its first
+  redirect refused by that fault and
+  its retry standing, and a service
+  restart killed it at about
+  2026-12-02T09:47Z with no probe
+  passed and no stage run; its third
+  launch at 2026-12-02T09:48Z, the
+  same stage-marked runner under the
+  same lane lock, passed its first
+  probe at 2026-12-02T09:48:13Z and
+  ran every stage whole on cycle 1,
+  the runner's completion line
+  standing at 2026-12-02T10:02:57Z, no
+  completed stage repeated, the
+  fallback lock standing against the
+  base gate this round and disclosed
+  here and in the pull request record.
