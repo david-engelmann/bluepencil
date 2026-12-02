@@ -29391,3 +29391,66 @@ in the round dossier, never a silent approximation.
   unheard landing naming this repo as
   a sibling link only, and this lane
   acts on none of them.
+- BP-462. The base gate stands run
+  whole fresh on the merged base: the
+  base tree
+  e3742b42d43f208890b32d657db4cca264e9
+  71f0 assembled fresh at 83 blobs
+  with 0 mismatches, the pinned
+  flighttape tree assembled at 50
+  blobs with 0 mismatches, the oracle
+  tree verified at 19 blobs with 0
+  mismatches, cargo at 64 tests as
+  library 3, binary 0, diff 18,
+  inventory 18, proposals 25, doc 0,
+  clippy clean and fmt clean, the
+  battery at 44 cells and 0 failures,
+  the split probe at 0 failures, the
+  differential at 16 cases, 220 steps,
+  0 failures, the pin suite at 241
+  over its 19 result lines with the
+  screen target at 13, and the golden
+  whole by its digest. The base
+  binary's md5 at this round's own
+  target path, h-base62 under this
+  round's scratch, stands at
+  0492bbe25565f4a4e65aceba02e6779d,
+  the folded value standing from Round
+  54, reproduced at this round's own
+  path on the same folded sources, no
+  source byte having changed since the
+  fold. The gate's course stands
+  disclosed whole: the Codespace
+  course stood exhausted before it at
+  its bound of three, each create
+  refused HTTP 402 on billing
+  account-wide, no machine started and
+  no stop owed, as BP-466 states in
+  the family's attempt history; its
+  single launch at
+  2026-12-02T12:00:22Z waited on the
+  shared build slot under a flock
+  bound of 600 seconds and the bound
+  expired unacquired at
+  2026-12-02T12:10:22Z with no stage
+  run, the launcher then taking this
+  lane's own lane lock at the same
+  minute on the IP-130 precedent, the
+  Round 61 form, and the stage-marked
+  runner starting at
+  2026-12-02T12:10:23Z and running
+  every stage whole on cycle 1, its
+  completion line standing at
+  2026-12-02T12:24:13Z, no completed
+  stage repeated, the fallback lock
+  standing against the base gate this
+  round and disclosed here and in the
+  pull request record. While the gate
+  waited, the settlement commit was
+  pushed through the API, no local
+  writes standing in its path: branch
+  refine/bp-round62 created at the
+  base, commit
+  37c36797a8d86d96dd44a2a6fc226eeb2f64
+  cc8e, contract 1,040,409, assertions
+  all passing.
