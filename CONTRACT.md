@@ -31151,3 +31151,84 @@ in the round dossier, never a silent approximation.
   round's shell back whole to its true
   final form, as BP-477 discharged for
   Round 63's shell here.
+- BP-485. Repair record, standing
+  outside the Status range. BP-477's
+  census sentence stands corrected at
+  this record, the original
+  unrewritten. As written, BP-477
+  states: 'The merge commit b94a5d30
+  carries eleven check runs at this
+  hand, eight success, the Pages
+  deploy skipped, build mdBook and
+  rustdoc at failure, and two legs
+  standing queued, gate (macos-latest)
+  and clean archive smoke
+  (macos-latest), this count stated
+  with the standing appending note
+  that runs may append after any
+  count; the same docs job stands
+  success on the closure head's
+  pull_request run above, and no cause
+  is asserted here for the merge
+  commit's docs failure.' The stated
+  total is false against the
+  sentence's own enumerated parts:
+  eight success, the Pages deploy
+  skipped, build mdBook and rustdoc at
+  failure, and two legs standing
+  queued sum to twelve, not eleven,
+  and a census sentence must state
+  counts true at one instant, its
+  total and its parts read at the same
+  hand standing together or not at
+  all, the appending note that stands
+  in the same sentence covering runs
+  that append after a count and never
+  reconciling a total with its own
+  parts. The total stands corrected to
+  twelve, the sum of the parts as the
+  settlement lane read them; the parts
+  themselves stand unrewritten,
+  exactly as read, and which figure
+  was false as written, the total or
+  one of the parts, can no longer be
+  settled from the live list, the
+  appending having overwritten the
+  settlement instant, the list
+  standing at seventeen at the
+  standards axis's read and appending
+  since. Nothing else in the round
+  rests on the figure: the docs job's
+  failure on the merge commit is the
+  standing flagged condition, carried
+  with no cause asserted, and the
+  round's own gate rests on the
+  closure head, whose census in the
+  same item reconciles exactly. The
+  correction is directed by this
+  round's standards axis at its S-1, a
+  counts-discipline Minor
+  (standards.md at 9,592 bytes), its
+  discharge an appended repair record
+  correcting BP-477, the original
+  unrewritten, with the pull request
+  body's sentence patched to match; no
+  in-place edit is made to any
+  standing item, the append-only law
+  forbidding the rewrite. This record
+  appends text to the contract alone,
+  every other blob at this repair head
+  standing identical to the closure
+  tree's, and the closure-family
+  figures stand as executed whole on
+  the closure tree itself at the
+  closure head, unchanged by this
+  record. The wrap census stands as
+  BP-484 measured it at the closure
+  head, forty full occurrences and
+  zero contiguous: this record does
+  not cite the counted string, so no
+  occurrence is added by it and none
+  stands to be re-attributed. The
+  charges forward stand as BP-484 left
+  them.
