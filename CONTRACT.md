@@ -28968,3 +28968,86 @@ in the round dossier, never a silent approximation.
   their first attempts over the gate's
   own assembled tree; no other attempt
   stands against the family.
+- BP-459. The closure charge stands as
+  follows. The closure gate runs whole
+  on the closure tree itself,
+  assembled fresh from the API at this
+  lane's own closure targets with blob
+  equality asserted at assembly and
+  the resolver asserting the head and
+  tree it resolves and aborting on
+  mismatch, in the standing resolve43c
+  line; cargo at 64 in the standing
+  pairing, the battery at 44 cells,
+  the split probe, the differential at
+  16 cases and 220 steps, the pin
+  suite at 241 over its 19 result
+  lines with the screen target at 13,
+  and the golden whole by its digest,
+  the closure binary's md5 standing at
+  0492bbe25565f4a4e65aceba02e6779d at
+  the closure target path on the same
+  folded sources. The closure census
+  stands measured at the closure head
+  itself after the family is appended,
+  never at an earlier head, per the
+  BP-40 lesson, and the closure commit
+  removes the README's rounds line and
+  the book introduction's rounds line
+  together under David's ruling of
+  2026-11-30 as charged at BP-453. The
+  gate's figures stand deferred to the
+  pull request record in the standing
+  form, this item contracting the
+  gate's execution whole, not its
+  numbers.
+- BP-460. Round 61 closes here, the
+  Status range sentence stands written
+  here in its standing form, Status:
+  this contract records the state of
+  bluepencil at the close of Round 61.
+  The record stands at BP-1 to BP-460.
+  The closure gate ran whole on the
+  closure tree itself under the
+  asserting resolver, its figures
+  standing in the pull request record
+  as BP-459 contracts. The closure
+  census stands measured on the
+  intended closure bytes at this hand
+  before the push and stands charged
+  to re-measurement on the landed
+  bytes: thirty-four full occurrences
+  and zero contiguous, the counted
+  string named here as the oracle
+  commit identifier
+  255d973dc51ba9e80d056afd1575688a3432
+  a370, the two additions over the
+  base census at BP-457 standing
+  attributed one to BP-457, which
+  names the identifier in full once in
+  its census sentence, and one to this
+  item, which names the identifier in
+  full once in this sentence. The
+  closure commit alone removes the
+  rounds line from the README and from
+  the book introduction, the removed
+  sentence standing quoted here in
+  full: 'Closed perfection rounds, 60
+  of 100.', the line and its blank
+  line alone out of each file, the
+  README from 6,293 bytes to 6,255
+  bytes and the book introduction from
+  6,524 bytes to 6,486 bytes, the two
+  removals together under David's
+  ruling of 2026-11-30 as charged at
+  BP-453, no other line of either file
+  moving, and no rounds line standing
+  in either file after them, these two
+  standing as the last rounds lines on
+  the owner's six repos at their
+  removal. The charges forward stand
+  as follows: Round 62's settlement
+  reads this round's shell back whole
+  to its true final form, as BP-453
+  discharged for Round 60's shell
+  here.
