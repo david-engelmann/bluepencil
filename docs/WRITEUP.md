@@ -101,4 +101,4 @@ python3 scripts/bench.py --json
 
 - It does not write replacement wording on its own. A rewrite needs a supplied replacement that quotes a recorded misreading.
 - It does not read raw session transcripts. Observations come from an upstream tool such as [unheard](https://github.com/david-engelmann/unheard).
-- It does not change files. A person reads the diff and makes the edit.
+- It does not write to the files it reads. `-o` writes or overwrites a separate output file and refuses if that path names an input. A person still applies proposed rule edits by hand.
