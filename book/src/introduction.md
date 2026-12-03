@@ -22,33 +22,16 @@ Give bluepencil a rules file and the observations gathered on the sessions that 
   <img src="media/money-shot.gif" alt="bluepencil propose and diff CLI showcase" width="880">
 </p>
 
-## Install
+## Run it locally
 
-### Prebuilt Binary (Linux & macOS)
+The repository ships a rules file and an observations corpus under [`examples/`](https://github.com/david-engelmann/bluepencil/tree/main/examples). Clone the repository, build the binary, generate a proposal document, and render the target-pinned editorial diff:
 
-```bash
-curl -fsSL https://raw.githubusercontent.com/david-engelmann/bluepencil/main/install.sh | sh
-```
-
-### Build from Source (Rust 1.78+)
-
-```bash
-git clone https://github.com/david-engelmann/bluepencil
+```sh
+git clone https://github.com/david-engelmann/bluepencil.git
 cd bluepencil
-cargo install --path . --locked
-```
-
-> Note: Do not run bare `cargo install bluepencil` or `pip install bluepencil` from public registries (`crates.io` `0.2.0` and `PyPI` `0.1.0` are unrelated packages); install from this repository or GitHub Releases until the replacement `crates.io` package name is finalized under `BP-48`.
-
-## Quickstart
-
-From a local checkout of this repository:
-
-Run `propose` and `diff` directly against the shipped `examples/` fixtures:
-
-```bash
-bluepencil propose examples/rules.md examples/observations.json -o proposals.json
-bluepencil diff examples/rules.md proposals.json
+cargo build --quiet
+./target/debug/bluepencil propose examples/rules.md examples/observations.json -o proposals.json
+./target/debug/bluepencil diff examples/rules.md proposals.json
 ```
 
 ```text
@@ -71,6 +54,54 @@ target sha256 c6e6571273e93b6a525da154beb77f16bc709b4f08fd0b091593371374565938
   evidence, followed, "session 18 returned exit code 1 with a descriptive refusal"
 ```
 
+Pointing `-o` at any input file refuses and exits `1` without touching the file:
+
+```console
+$ ./target/debug/bluepencil propose examples/rules.md examples/observations.json -o examples/rules.md
+error, bluepencil never writes to its inputs
+```
+
+## Scope and boundaries
+
+| `bluepencil` does | `bluepencil` does not |
+| :--- | :--- |
+| Parse Markdown rules files (`AGENTS.md`, `CLAUDE.md`) into section-scoped rule inventories pinned by raw SHA-256 | Mutate, overwrite, or auto-apply edits to any rules file or observations input |
+| Join session observations (`followed`, `ignored`, `misreading`) to rules by exact text in `O(R + O)` | Invent or hallucinate replacement rule wording on its own; rewrites require a supplied `rewrites[]` entry quoting a recorded misreading |
+| Propose `delete` (`ignored >= 2` and `followed == 0`), `rewrite`, and `promote` (`followed >= 2` in the second half) with every supporting quote attached | Harvest raw session transcripts directly, which is [unheard](https://github.com/david-engelmann/unheard)'s job over [flighttape](https://github.com/david-engelmann/flighttape) tapes |
+| Verify `target.sha256` before rendering `diff` so stale proposals fail loudly if `rules.md` changed | Run as a daemon or hosted service; everything executes locally as a single static-style CLI or Rust library |
+
+## Sibling repositories
+
+`bluepencil` is the rules-file editor in the ten-repository Retrospective Line:
+
+- [unheard](https://github.com/david-engelmann/unheard) scores standing instructions by observed obedience across runs and writes the `observations.json` corpus `bluepencil` consumes.
+- [flighttape](https://github.com/david-engelmann/flighttape) converts finished agent sessions into canonical `1.0` flight tapes pinned by SHA-256.
+- [retroforge](https://github.com/david-engelmann/retroforge) turns multi-session flight tapes into proposed setup hunks across rules, hooks, and agent rosters.
+- [secondtake](https://github.com/david-engelmann/secondtake) compares matched before and after tapes around a setup change and proposes keep, tune, revert, or abstain.
+- [touchstone](https://github.com/david-engelmann/touchstone) tracks each proposed setup change as a registered experiment with a keep, kill, or rerun verdict.
+- [onrecord](https://github.com/david-engelmann/onrecord) keeps cross-session claims with their evidence receipts and supersession chains.
+- [tetlock](https://github.com/david-engelmann/tetlock) records plain-sentence pre-action expectations and grades them against what happened.
+- [muda](https://github.com/david-engelmann/muda) meters monthly Git rework (reverts, fix-forwards, redone tasks) back to the commit that caused it.
+- [impatient-programming](https://github.com/david-engelmann/impatient-programming) states the ten engineering principles and executable document guard governing the line.
+
+<p align="center">
+  <img src="media/retrospective-arc.svg" alt="Retrospective Line ten-repository architecture" width="900">
+</p>
+
+## Install
+
+### Build from Source (Rust 1.78+)
+
+No tagged GitHub Release or `crates.io` package has been published yet, so installing from source is the active route today. The crate compiles natively on Linux, macOS, and Windows:
+
+```bash
+git clone https://github.com/david-engelmann/bluepencil.git
+cd bluepencil
+cargo install --path . --locked
+```
+
+> Note: In `Cargo.toml`, the package is named `bluemark` (`[package] name = "bluemark"`), while both the Rust library target and installed binary are named `bluepencil`. Bare `cargo install bluepencil` (`0.2.0`) and `pip install bluepencil` (`0.1.0`) name unrelated packages on `crates.io` and `PyPI`. Once `v0.1.0` is tagged and published, `install.sh`, `install.ps1`, and `cargo install bluemark --locked` install release builds directly.
+
 ## Architecture
 
 <p align="center">
@@ -80,9 +111,9 @@ target sha256 c6e6571273e93b6a525da154beb77f16bc709b4f08fd0b091593371374565938
 ## Usage & Safety Guarantees
 
 - **Delete threshold**: `ignored >= 2` and `followed == 0`.
-- **Rewrite verification**: Every rewrite entry must quote a recorded `misreading` observation on that exact rule, or the run exits `1`.
-- **Promote threshold**: `followed >= 2`, rule stands in the second half of the rules inventory, and its section differs from the first rule's section.
-- **Input write-refusal**: Pointing `-o` at any input file refuses and exits `1` (`error, bluepencil never writes to its inputs`). Atomic sibling tempfiles draw 16 bytes from the OS CSPRNG (`/dev/urandom` on Unix); on platforms without an OS entropy source, `-o` writes refuse while stdout output works everywhere, and native Windows entropy (`BCryptGenRandom`) is staged in companion portability PR #80.
+- **Rewrite verification**: Rewrites come from the `rewrites` entries in the observations file, each carrying the rule's exact text, a `misreading_quote`, and a `replacement`. Every entry's quote must match a recorded `misreading` observation on that exact rule, or the run fails with a named error and exits `1`.
+- **Promote threshold**: `followed >= 2`, rule stands in the second half of the rules inventory (`2 * index >= total`), and its section differs from the first rule's section.
+- **Input write-refusal**: Pointing `-o` at any input file refuses and exits `1` (`error, bluepencil never writes to its inputs`). Atomic sibling tempfiles draw 16 bytes from the OS CSPRNG (`/dev/urandom` on Unix, `BCryptGenRandom` on Windows). On platforms without an OS entropy source, `-o` writes refuse while stdout output works everywhere.
 
 ## Performance
 
@@ -90,19 +121,13 @@ target sha256 c6e6571273e93b6a525da154beb77f16bc709b4f08fd0b091593371374565938
   <img src="media/benchmark-chart.svg" alt="benchmark profile" width="900">
 </p>
 
-Measured on a GitHub-hosted ubuntu-latest runner (`--release`, `631.9 KiB` binary; details in [docs/PERFORMANCE.md](performance.md)):
+Measured on a GitHub-hosted `ubuntu-latest` runner (`AMD EPYC 7763`, `--release`, `653.7 KiB` stripped binary, `O(R + O)` `HashMap` rule join). Details in [docs/PERFORMANCE.md](performance.md):
 
 | Rules in `rules.md` | Session Observations | `propose` Latency (`-o`) | `diff` Latency | Observation Throughput (`propose`) |
 | ---: | ---: | ---: | ---: | ---: |
-| `50` | `500` | `3.34 ms` | `1.67 ms` | `149,701 obs/s` |
-| `100` | `1,500` | `8.08 ms` | `2.91 ms` | `185,644 obs/s` |
-| `500` | `10,000` | `42.51 ms` | `15.29 ms` | `235,239 obs/s` |
-
-## Where `bluepencil` Fits in the Retrospective Line
-
-<p align="center">
-  <img src="media/retrospective-arc.svg" alt="Retrospective Line ten-repository architecture" width="900">
-</p>
+| `50` | `500` | `3.53 ms` | `2.06 ms` | `141,643 obs/s` |
+| `100` | `1,500` | `8.40 ms` | `3.31 ms` | `178,571 obs/s` |
+| `500` | `10,000` | `43.49 ms` | `13.92 ms` | `229,938 obs/s` |
 
 ## Documentation
 
@@ -112,6 +137,7 @@ Measured on a GitHub-hosted ubuntu-latest runner (`--release`, `631.9 KiB` binar
 - [Wire Formats & JSON Schemas](formats.md)
 - [Ecosystem Comparison](comparison.md)
 - [Performance Benchmarks](performance.md)
+- [Examples](https://github.com/david-engelmann/bluepencil/blob/main/examples/README.md)
 - [FAQ](faq.md)
 
 ## Status
@@ -124,4 +150,4 @@ MIT. See the [LICENSE](https://github.com/david-engelmann/bluepencil/blob/main/L
 
 ## Rust Library API Reference
 
-Programmatic callers embedding `bluepencil` as a Rust library crate can run `cargo doc --no-deps --open` locally for the module-level rustdoc. A crate-root re-export API is staged in companion portability PR #80; hosted rustdoc goes live when the documentation workflow merges.
+Programmatic callers embedding `bluepencil` as a Rust library crate can browse the hosted `rustdoc` reference at [`https://david-engelmann.github.io/bluepencil/api/bluepencil/index.html`](https://david-engelmann.github.io/bluepencil/api/bluepencil/index.html) (or run `cargo doc --no-deps --open` locally).

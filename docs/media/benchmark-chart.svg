@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 288" width="980" height="288" role="img" aria-label="bluepencil benchmark latency and throughput chart">
   <rect width="980" height="288" rx="14" fill="#0B0F17" stroke="#1E293B" stroke-width="2"/>
   <text x="28" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700" fill="#F8FAFC">bluepencil  //  SYNTHETIC SCALE BENCHMARK PROFILE</text>
-  <text x="28" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#94A3B8">Measured on GitHub-hosted ubuntu-latest (Intel Xeon Platinum 8573C)  |  Exact-text rule join  |  Stripped release binary: 631.9 KiB</text>
+  <text x="28" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#94A3B8">Measured on hosted ubuntu-latest (AMD EPYC 7763, 4 CPUs)  |  O(R + O) HashMap join  |  Stripped binary: 653.7 KiB</text>
   <line x1="28" y1="72" x2="952" y2="72" stroke="#1E293B" stroke-width="1.2"/>
   <text x="28" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" fill="#E2E8F0">50 rules x 500 obs</text>
-  <rect x="268" y="104" width="370" height="26" rx="6" fill="#131C2E" stroke="#1E293B" stroke-width="1"/>
+  <rect x="268" y="104" width="360" height="26" rx="6" fill="#131C2E" stroke="#1E293B" stroke-width="1"/>
   <rect x="268" y="104" width="28" height="26" rx="6" fill="#38BDF8" opacity="0.88"/>
-  <text x="654" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#38BDF8">3.34 ms propose  |  149,701 obs/s</text>
+  <text x="644" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#38BDF8">3.53 ms propose  |  141,643 obs/s</text>
   <text x="28" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" fill="#E2E8F0">100 rules x 1,500 obs</text>
-  <rect x="268" y="160" width="370" height="26" rx="6" fill="#131C2E" stroke="#1E293B" stroke-width="1"/>
-  <rect x="268" y="160" width="68" height="26" rx="6" fill="#38BDF8" opacity="0.88"/>
-  <text x="654" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#38BDF8">8.08 ms propose  |  185,644 obs/s</text>
+  <rect x="268" y="160" width="360" height="26" rx="6" fill="#131C2E" stroke="#1E293B" stroke-width="1"/>
+  <rect x="268" y="160" width="67" height="26" rx="6" fill="#38BDF8" opacity="0.88"/>
+  <text x="644" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#38BDF8">8.40 ms propose  |  178,571 obs/s</text>
   <text x="28" y="234" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" fill="#E2E8F0">500 rules x 10,000 obs</text>
-  <rect x="268" y="216" width="370" height="26" rx="6" fill="#131C2E" stroke="#1E293B" stroke-width="1"/>
-  <rect x="268" y="216" width="360" height="26" rx="6" fill="#38BDF8" opacity="0.88"/>
-  <text x="654" y="234" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#38BDF8">42.51 ms propose  |  235,239 obs/s</text>
+  <rect x="268" y="216" width="360" height="26" rx="6" fill="#131C2E" stroke="#1E293B" stroke-width="1"/>
+  <rect x="268" y="216" width="350" height="26" rx="6" fill="#38BDF8" opacity="0.88"/>
+  <text x="644" y="234" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#38BDF8">43.49 ms propose  |  229,938 obs/s</text>
 </svg>

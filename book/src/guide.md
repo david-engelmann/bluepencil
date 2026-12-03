@@ -34,7 +34,7 @@ Within the broader agent-quality portfolio, `bluepencil` judges the instructions
 
 ## 1. Installation (Avoiding the crates.io Collision)
 
-> **Important**: Do **not** run bare `cargo install bluepencil` from `crates.io`. The `bluepencil` package name on `crates.io` is occupied by an unrelated third-party prose/fiction linter. Always install from `david-engelmann/bluepencil` GitHub Releases (`install.sh`) or directly from the Git repository.
+> **Important**: Do **not** run bare `cargo install bluepencil` or `pip install bluepencil`. Those names on `crates.io` (`0.2.0`) and `PyPI` (`0.1.0`) belong to unrelated third-party packages. This project's Cargo package is named `bluemark` (`[package] name = "bluemark"`), installing the `bluepencil` binary and library. No tagged GitHub Release or `crates.io` build has been published yet, so `cargo install --git` or `cargo install --path .` is the active install route today (`install.sh`, `install.ps1`, and `cargo install bluemark --locked` activate once `v0.1.0` is tagged).
 
 ### Prebuilt Binary via `install.sh` (Recommended)
 
