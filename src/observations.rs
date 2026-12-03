@@ -10,6 +10,8 @@ use crate::failure::Failure;
 use crate::util::Msg;
 use crate::value::{Text, Value};
 
+/// The three observation kinds an evidence file may record, in the
+/// order counts are reported: `misreading`, `ignored`, `followed`.
 pub const KINDS: [&str; 3] = ["misreading", "ignored", "followed"];
 
 /// A kind's position in the canonical KINDS order,
