@@ -17,4 +17,4 @@ Measured by `.github/workflows/bench.yml` from a symbol-stripped `--release` bui
 ## Scaling Characteristics
 
 - **Linear `O(R + O)` Rule Join**: `src/proposals.rs` indexes rule texts once into `HashMap<&[u16], usize>` and streams observations in a single pass, keeping 500-rule x 10,000-observation corpora well under `50 ms` on shared CI runners.
-- **`O(R + P)` Diff Verification**: `src/diff.rs` verifies `target.sha256` over raw `rules.md` bytes and indexes inventory/rule IDs by `HashMap<&[u16], _>` before rendering hunks.
+- **`O(B + R + P)` Diff Verification**: `src/diff.rs` hashes the `B` raw `rules.md` bytes to verify `target.sha256` and indexes `R` inventory/rule IDs by `HashMap<&[u16], _>` before rendering `P` proposal hunks.
