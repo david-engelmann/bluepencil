@@ -7,22 +7,25 @@
   <circle cx="52" cy="31" r="6" fill="#F59E0B"/>
   <circle cx="72" cy="31" r="6" fill="#10B981"/>
   <text x="106" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#94A3B8">bluepencil  --  verified CLI capture</text>
-  <rect x="24" y="68" width="912" height="25" rx="5" fill="#152036"/>
-  <text x="34" y="84" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600" fill="#F8FAFC">$ bluepencil propose examples/rules.md examples/observations.json -o proposal.json</text>
-  <rect x="24" y="99" width="912" height="25" rx="5" fill="#152036"/>
-  <text x="34" y="115" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600" fill="#F8FAFC">$ bluepencil diff examples/rules.md proposal.json</text>
-  <text x="34" y="146" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600" fill="#38BDF8">bluepencil diff, 3 proposals (delete 1, rewrite 1, promote 1)</text>
-  <text x="34" y="177" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" fill="#94A3B8">target sha256 c6e65712...  |  input guard active: never mutates rules.md</text>
-  <text x="34" y="208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" fill="#FBBF24">## rewrite rule-1 (Repository rules)</text>
-  <text x="34" y="239" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" fill="#F87171">- - Run the verification gate before opening a pull request</text>
-  <text x="34" y="270" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600" fill="#34D399">+ - Run the full verification gate and confirm it exits 0 before opening any draft or ready pull request</text>
-  <text x="34" y="301" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" fill="#CBD5E1">  evidence, misreading, &quot;agent opened the draft pull request first and ran checks afterward&quot;</text>
-  <text x="34" y="332" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" fill="#F87171">## delete rule-2 (Repository rules)</text>
-  <text x="34" y="363" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" fill="#F87171">- - Never commit directly to main</text>
-  <text x="34" y="394" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" fill="#CBD5E1">  evidence, ignored (x2), &quot;session 04 committed directly on local main during hotfix&quot;</text>
-  <text x="34" y="425" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" fill="#38BDF8">## promote rule-7 (Repository rules / Architecture to Repository rules)</text>
-  <text x="34" y="456" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.2" font-weight="600" fill="#34D399">- - Keep error messages actionable and free of stack traces  [followed x2 -&gt; top section]</text>
+  <rect x="24" y="65" width="912" height="22" rx="5" fill="#152036"/>
+  <text x="34" y="80" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#F8FAFC">$ bluepencil propose examples/rules.md examples/observations.json -o proposals.json</text>
+  <rect x="24" y="90" width="912" height="22" rx="5" fill="#152036"/>
+  <text x="34" y="105" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#F8FAFC">$ bluepencil diff examples/rules.md proposals.json</text>
+  <text x="34" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#38BDF8">bluepencil diff, 3 proposals (delete 1, rewrite 1, promote 1)</text>
+  <text x="34" y="155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#94A3B8">target sha256 c6e6571273e93b6a525da154beb77f16bc709b4f08fd0b091593371374565938</text>
+  <text x="34" y="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#FBBF24">## rewrite rule-1 (Repository rules)</text>
+  <text x="34" y="205" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#F87171">- - Run the verification gate before opening a pull request</text>
+  <text x="34" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#34D399">+ - Run the full verification gate and confirm it exits 0 before opening any draft or ready pull request</text>
+  <text x="34" y="255" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#CBD5E1">  evidence, misreading, &quot;agent opened the draft pull request first and ran checks afterward&quot;</text>
+  <text x="34" y="280" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#F87171">## delete rule-2 (Repository rules)</text>
+  <text x="34" y="305" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#F87171">- - Never commit directly to main</text>
+  <text x="34" y="330" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#CBD5E1">  evidence, ignored, &quot;session 04 committed directly on local main during hotfix&quot;</text>
+  <text x="34" y="355" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#CBD5E1">  evidence, ignored, &quot;session 09 landed formatting commit straight on main&quot;</text>
+  <text x="34" y="380" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#38BDF8">## promote rule-7 (Repository rules / Architecture to Repository rules)</text>
+  <text x="34" y="405" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#34D399">- - Keep error messages actionable and free of stack traces</text>
+  <text x="34" y="430" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#CBD5E1">  evidence, followed, &quot;session 15 mapped parse failures to named stderr lines&quot;</text>
+  <text x="34" y="455" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#CBD5E1">  evidence, followed, &quot;session 18 returned exit code 1 with a descriptive refusal&quot;</text>
   <line x1="12" y1="492" x2="948" y2="492" stroke="#1E293B" stroke-width="1"/>
   <circle cx="32" cy="510" r="4.5" fill="#10B981"/>
-  <text x="44" y="514" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#38BDF8">EXIT 0  |  631.9 KiB stripped binary  |  500 rules x 10k obs proposed in 42.51 ms (235,239 obs/s)</text>
+  <text x="44" y="514" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#38BDF8">EXIT 0  |  653.7 KiB stripped binary  |  500 rules x 10k obs proposed in 43.49 ms (229,938 obs/s)</text>
 </svg>
