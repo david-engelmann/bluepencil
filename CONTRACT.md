@@ -31685,3 +31685,104 @@ in the round dossier, never a silent approximation.
   acts on none of them; no notice
   claims this round's surface beyond
   the owner's own claim.
+- BP-487. The base gate stands run
+  whole fresh on the merged base: the
+  base tree
+  38a1389a6b06ba11d1dd9d8af061f421d841
+  dbeb assembled fresh at 84 blobs
+  with 0 mismatches, the pinned
+  flighttape tree assembled at 50
+  blobs with 0 mismatches, the oracle
+  tree verified at 19 blobs with 0
+  mismatches, cargo at 64 tests as
+  library 3, binary 0, diff 18,
+  inventory 18, proposals 25, doc 0,
+  clippy clean and fmt clean, the
+  battery at 44 cells and 0 failures,
+  the split probe at 0 failures, the
+  differential at 16 cases, 220 steps,
+  0 failures, the pin suite at 241
+  over its 19 result lines with the
+  screen target at 13, and the golden
+  whole by its digest. The base
+  binary's md5 at this round's own
+  target path, h-base65 under this
+  round's scratch, stands at
+  0492bbe25565f4a4e65aceba02e6779d,
+  the folded value standing from Round
+  54, reproduced at this round's own
+  path on the same folded sources, no
+  source byte having changed since the
+  fold. The gate's course stands
+  disclosed whole: the Codespace
+  course stood exhausted before it at
+  its bound of three, each create
+  refused HTTP 402 on billing
+  account-wide, no machine started and
+  no stop owed, as BP-491 states in
+  the family's attempt history; the
+  gate ran under two launches on the
+  IP-130 precedent form, the first
+  launched at 2026-12-19T07:30:47Z,
+  waiting on the shared build slot
+  under a flock bound of 600 seconds
+  with the bound expiring unacquired
+  at 2026-12-19T07:40:47Z and the
+  launcher then taking this lane's own
+  lane lock, the runner running on
+  cycle 1 from 2026-12-19T07:40:49Z
+  and completing the assembly, the
+  cargo gate, the battery, and the
+  split probe before the build lane
+  died to a daemon restart with the
+  differential part-run at three
+  cases; the completion seating
+  relaunched the runner at
+  2026-12-19T08:01:17Z under the same
+  launcher form, its bound expiring
+  unacquired at 2026-12-19T08:11:17Z
+  and the lane lock taken, the
+  stage-marked runner repeating no
+  completed stage, the harness stage
+  re-running whole with the battery
+  and the split probe re-executed and
+  the differential executed whole, the
+  pin suite and the codepoint scan
+  then running, and the runner exiting
+  0 at 2026-12-19T08:26:01Z. The
+  settlement commit was pushed through
+  the API before the first launch:
+  branch refine/bp-round65 created at
+  the base, commit
+  9be189ab8818394a7514ab1f009e47eff46f
+  118d, contract 1,121,327, assertions
+  all passing. One further chain
+  incident stands disclosed here: the
+  completion seating's first
+  settlement-push invocation chained
+  on the standing branch head, its
+  banked progress header having
+  recorded the branch as not yet
+  standing, and appended BP-486 a
+  second time at commit
+  c20ca5917d3c3eef01faace9b10dbf6c7cf5
+  ed1f, contract 1,137,260; the
+  duplication stood caught at the same
+  hand from the push's own parent
+  figures, the parent contract
+  standing at 1,121,327 against the
+  base's 1,105,394, verified byte for
+  byte, both appends equal to the
+  banked wrapped BP-486, and repaired
+  by restoring the branch ref to
+  9be189ab8818394a7514ab1f009e47eff46f
+  118d, the duplicate commit discarded
+  unreviewed with no pull request
+  standing and no other consumer of
+  the branch, BP-486 standing once on
+  the branch as this item is written;
+  no in-place edit was made to any
+  standing item, and the incident
+  stands in the attempts ledger and on
+  the pull request body as it stands
+  here.
