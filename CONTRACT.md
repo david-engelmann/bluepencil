@@ -34687,3 +34687,83 @@ in the round dossier, never a silent approximation.
   acts on none of them; no notice
   claims this round's surface beyond
   the owner's own claim.
+- BP-519. The base gate stands run
+  whole fresh on the merged base: the
+  base tree
+  9e24058217aa6487896e3421f7663c8430a0
+  7528 assembled fresh at 84 blobs
+  with 0 mismatches, the pinned
+  flighttape tree assembled at 50
+  blobs with 0 mismatches, the oracle
+  tree verified at 19 blobs with 0
+  mismatches, cargo at 64 tests as
+  library 3, binary 0, diff 18,
+  inventory 18, proposals 25, doc 0,
+  clippy clean and fmt clean, the
+  battery at 44 cells and 0 failures,
+  the split probe at 0 failures, the
+  differential at 16 cases, 220 steps,
+  0 failures, the pin suite at 241
+  over exactly 19 result lines with
+  the screen target at 13, and the
+  golden whole by its digest. The base
+  binary's md5 at this round's own
+  target path, h-base69 under this
+  round's scratch, stands at
+  0492bbe25565f4a4e65aceba02e6779d,
+  the folded value standing from Round
+  54, reproduced at this round's own
+  path on the same folded sources, no
+  source byte having changed since the
+  fold. The gate's course stands
+  disclosed whole: the Codespace
+  course stood exhausted before it at
+  its bound of three, each create
+  refused HTTP 402 on billing
+  account-wide, no machine started and
+  no stop owed, as BP-523 states in
+  the family's attempt history; the
+  gate ran under two launches across
+  two seatings on the IP-130 precedent
+  form: the first seating's launch at
+  2026-12-19T19:49:12Z, waiting on the
+  shared build slot under a flock
+  bound of 600 seconds with the bound
+  expiring unacquired at
+  2026-12-19T19:59:12Z and the
+  launcher then taking this lane's own
+  lane lock, its runner completing the
+  assembly, the cargo gate, and the
+  harness stages, and the first
+  seating then dying in a daemon
+  restart during the pin stage, its
+  pin-test log standing interrupted
+  mid-compile; the completion
+  seating's relaunch at
+  2026-12-19T20:28:57Z, the shared
+  slot bound of 600 seconds again
+  expiring unacquired at
+  2026-12-19T20:38:57Z and the lane
+  lock again taken, its runner running
+  on cycle 1 from 2026-12-19T20:38:58Z
+  and completing the pin stage and the
+  codepoint scan over the assembled
+  tree at 82 text files with zero
+  U+2014 and zero U+2013, the planted
+  control counted first, and exiting 0
+  at 2026-12-19T20:43:54Z, no
+  completed stage repeated under
+  either launch. The settlement commit
+  was pushed through the API before
+  the first launch: branch
+  refine/bp-round69 created at the
+  base, commit
+  b4106a171b91e216ca7d1e321749acc0a1c1
+  2082, contract 1,226,497, assertions
+  all passing, and the completion
+  seating verified the banked
+  settlement live at its own hand
+  before relaunching, correcting
+  nothing. No chain incident stands
+  against this round at this item's
+  writing.
