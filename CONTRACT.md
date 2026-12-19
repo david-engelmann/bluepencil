@@ -35439,3 +35439,63 @@ in the round dossier, never a silent approximation.
   acts on none of them; no notice
   claims this round's surface beyond
   the owner's own claim.
+- BP-527. The base gate stands run
+  whole fresh on the merged base: the
+  base tree
+  1da2dc65c7a7995634432b1268c647faf147
+  5669 assembled fresh at 84 blobs
+  with 0 mismatches, the pinned
+  flighttape tree assembled at 50
+  blobs with 0 mismatches, the oracle
+  tree verified at 19 blobs with 0
+  mismatches, cargo at 64 tests as
+  library 3, binary 0, diff 18,
+  inventory 18, proposals 25, doc 0,
+  clippy clean and fmt clean, the
+  battery at 44 cells and 0 failures,
+  the split probe at 0 failures, the
+  differential at 16 cases, 220 steps,
+  0 failures, the pin suite at 241
+  over exactly 19 result lines with
+  the screen target at 13, and the
+  golden whole by its digest. The base
+  binary's md5 at this round's own
+  target path, h-base70 under this
+  round's scratch, stands at
+  0492bbe25565f4a4e65aceba02e6779d,
+  the folded value standing from Round
+  54, reproduced at this round's own
+  path on the same folded sources, no
+  source byte having changed since the
+  fold. The gate's course stands
+  disclosed whole: the Codespace
+  course stood exhausted before it at
+  its bound of three, each create
+  refused HTTP 402 on billing
+  account-wide, no machine started and
+  no stop owed, as BP-531 states in
+  the family's attempt history; the
+  gate ran under one launch: launched
+  at 2026-12-19T22:50:15Z, waiting on
+  the shared build slot under a flock
+  bound of 600 seconds with the slot
+  acquired at 2026-12-19T22:54:30Z,
+  its runner running on cycle 1 from
+  2026-12-19T22:54:31Z and completing
+  every stage, the assembly, the cargo
+  gate, the harnesses, the pin suite
+  and golden, and the codepoint scan
+  over the assembled tree at 82 text
+  files with zero U+2014 and zero
+  U+2013, the planted control counted
+  first, and exiting 0 at
+  2026-12-19T23:13:37Z. The settlement
+  commit was pushed through the API
+  before the launch: branch
+  refine/bp-round70 created at the
+  base, commit
+  77d1dcb00859e26e902951d2390866b263de
+  1b8e, contract 1,252,790, assertions
+  all passing. No chain incident
+  stands against this round at this
+  item's writing.
