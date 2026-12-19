@@ -35499,3 +35499,246 @@ in the round dossier, never a silent approximation.
   all passing. No chain incident
   stands against this round at this
   item's writing.
+- BP-528. The battery stands executed
+  whole on the merged base tree at
+  7f40ca2f, assembled through the API
+  at bluepencil-r70-tree, on the
+  md5-verified copies of the Round 21
+  harness (battery21.py at md5
+  fbbe91ffaa756094ebea480fd5865906,
+  split_probe21.py at md5
+  cb87cded93c3b5754a7c84c6f81b61f6,
+  differential21.py at md5
+  9f346303a241cdef3c863713cdd68503,
+  rt_position.py at md5
+  087b7373ecb3a7969e32e678052cc525,
+  bp10_clock.so at md5
+  8edb43b98c3234ac47d041c02a25f492,
+  bp10_urandom.so at md5
+  19875fdc80c29455282e7832cdcf5422,
+  bp10_ustream.so at md5
+  2719afc20af3aa2a765180311c74e4e4),
+  battery21.py standing at 44 cells
+  and 0 failures with its W4 E4 P7 V23
+  G6 decomposition standing whole, its
+  cells running against the merged
+  tree's own debug binary through the
+  harness's repository copy at
+  h-base70/repo, and the split probe
+  standing executed whole on the same
+  binary in its contracted shape, at 0
+  failures, paired-identical at 39 and
+  40 links and split outright at 41
+  and 42, its differential cell's
+  refusal naming the rules path, the
+  observations path, and the output
+  path under the harness directory,
+  and the refusal stderr standing byte
+  exact against its contracted form,
+  as the battery's own cell asserts;
+  the port binary the battery ran
+  against is the merged tree's own
+  debug build, standing at md5
+  0492bbe25565f4a4e65aceba02e6779d,
+  built under rustc 1.91.1 as cargo
+  reports it, and byte identical in
+  size and hash to the binary the
+  Round 69 base gate built at
+  c8d8fab5, the source and test trees
+  standing identical between the two
+  bases, the difference standing in
+  CONTRACT.md alone.
+- BP-529. The differential stands
+  executed whole on the merged base
+  tree at 7f40ca2f, assembled through
+  the API at bluepencil-r70-tree,
+  differential21.py standing at 16
+  cases and 220 steps with 0 failures
+  against the oracle read from the
+  extraction at bp-oracle, itself
+  verified blob for blob against the
+  pinned oracle tree in this round's
+  base gate at BP-527, the port binary
+  it ran against the merged tree's own
+  debug build at md5
+  0492bbe25565f4a4e65aceba02e6779d,
+  the identity the battery item above
+  records.
+- BP-530. The pin stands executed
+  whole in this round's base gate at
+  BP-527: the pinned flighttape tree
+  assembled through the API from the
+  pinned commit
+  74a83298aeb31c82e62b9fb0c613f5bc8600
+  799e, its tree
+  afd4d7d13520411e003762548fc79082a1b9
+  cf6e standing at 50 blobs, verified
+  blob for blob and mode for mode
+  before any reliance; cargo standing
+  at 241 tests passing over exactly 19
+  result lines, the screen target at
+  13 among them; the golden fixture
+  converted to a tape of 1,663 bytes,
+  its digest standing at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0
+  d401f297b5d61f6776903fa955a3 by
+  digest alone, and verify passing
+  against that digest. The wrap census
+  stands re-measured mechanically on
+  the base contract, the contract on
+  main at 7f40ca2f, at 50 full
+  occurrences of the identifier
+  255d973dc51ba9e80d056afd1575688a3432
+  a370 and 0 contiguous occurrences,
+  every full occurrence split across
+  the wrap and no occurrence standing
+  whole on one line, both de-wrap
+  forms agreeing, attributed exactly
+  as follows: BP-161, BP-166, BP-174,
+  BP-182, BP-189, BP-196, BP-203,
+  BP-210, BP-217, BP-224, BP-229,
+  BP-233, BP-240, BP-248, BP-255,
+  BP-262, BP-270, BP-277, and BP-298
+  at one each from BP-303's census,
+  and BP-368, BP-374, BP-381, BP-388,
+  BP-395, BP-401, BP-409, BP-417,
+  BP-425, BP-433, BP-441, BP-449,
+  BP-452, BP-457, BP-460, BP-465,
+  BP-468, BP-473, BP-476, BP-481,
+  BP-484, BP-490, BP-493, BP-498,
+  BP-501, BP-506, and BP-509 at one
+  each from BP-514's census, and
+  BP-514 and BP-517 at one each, as
+  BP-517's additions stated, and
+  BP-522 and BP-525 at one each, as
+  BP-525's additions stated.
+- BP-531. Storefront item 3 stands
+  PASSING outright at its four homes
+  on the merged main, verified byte
+  for byte at this hand: the
+  repository description, the README
+  lede at its line 17, the book
+  introduction at its line 17, and the
+  Cargo.toml description stand as one
+  byte-identical canonical line at 197
+  chars, the manifest standing as the
+  fold's bluemark settlement,
+  [package] name "bluemark" with [lib]
+  and [[bin]] names bluepencil, strip
+  = "symbols" in the release profile,
+  and the binstall templates hardcoded
+  to bluepencil-{target}; BP-48 stands
+  discharged by that settlement, and
+  no direction call stands open on it;
+  and no rounds line stands in the
+  README or the book introduction
+  after Round 61's closure removal,
+  both files standing as the docs
+  landings on main rewrote them. Items
+  6 and 7 stand re-executed on the
+  merged tree at this hand. Item 6:
+  the manifest carries license MIT and
+  version 0.1.0, and CITATION.cff
+  carries the repository field as
+  repository-code naming this
+  repository's URL, its version
+  "0.1.0" and license MIT agreeing
+  with the manifest, so the fields
+  stand present and correct in the
+  forms the tree carries them. Item 7:
+  the relative links of the tree's
+  documents stand checked at this
+  hand, 65 relative links over the
+  README, the docs tree, and the book
+  tree, counted over inline markdown
+  links and image references together
+  with HTML image sources and anchors,
+  srcset not counted, 54 resolving in
+  the tree as it stands, and the
+  remaining eleven, the book pages'
+  media references, resolving under
+  the docs workflow's own
+  construction, which copies
+  docs/media into book/src/media
+  before the build, as docs.yml stands
+  written; the hosted docs run on PR
+  128's closure head, run 50540735590,
+  stands completed success. The
+  storefront checklist stands
+  re-measured live whole at this hand:
+  item 1 PASSING, the title and the
+  one-line description standing as the
+  lede; item 2 PASSING outright, the
+  README's Run it locally section
+  carrying the worked example with its
+  full diff output in the README
+  itself; item 3 PASSING by name as
+  above; item 4 PASSING, the
+  Documentation section and
+  docs/README.md orienting a new
+  reader; item 5 PASSING, no TODO,
+  FIXME, or placeholder text standing
+  in the tree's working text, the only
+  TODO and FIXME strings in the tree
+  standing inside this contract's own
+  record prose quoting this checklist,
+  at 21 each at this hand's count over
+  the merged tree, the one placeholder
+  string standing as the issue
+  template's form-field key, and the
+  only XXX-shaped strings in the code
+  being unicode escape notation in the
+  Rust code, five across src/json.rs,
+  src/pyrepr.rs, and src/util.rs; item
+  6 PASSING on the basis stated above;
+  item 7 PASSING as executed above;
+  item 8 NOT PASSING on the fresh live
+  read at BP-526, the homepage field
+  null and the topics standing at
+  ai-agents, developer-tools, and
+  rust; item 9 graded on this pull
+  request's own head in the body's
+  Verified block; item 10 not
+  rendered, the README carrying its
+  media in the tree, the lockup, the
+  money-shot GIF, and the
+  architecture, benchmark, and
+  retrospective charts, and no
+  rendered check standing at this
+  hand, so nothing beyond their
+  presence is claimed; item 11, the
+  crate standing as a library, its
+  library target proven by the gate's
+  own cargo pairing at library 3, the
+  package standing as bluemark under
+  the settlement, no crate published
+  at this read, the release sequence
+  standing as the owner's later act in
+  the takeover. The family's attempt
+  history to this point stands
+  disclosed whole: the Codespace
+  course exhausted at its bound of
+  three before the gate, each create
+  refused HTTP 402 on billing
+  account-wide at
+  2026-12-19T22:48:31Z,
+  2026-12-19T22:48:38Z, and
+  2026-12-19T22:48:44Z, no machine
+  started and no stop owed; the base
+  gate ran under one launch, launched
+  at 2026-12-19T22:50:15Z with the
+  shared build slot acquired at
+  2026-12-19T22:54:30Z, its runner
+  completing every stage on cycle 1
+  with no stage repeated, exiting 0 at
+  2026-12-19T23:13:37Z, as BP-527
+  states; the settlement push landed
+  first try with its assertions
+  passing, and no chain incident
+  stands against the round; the wrap
+  census, the item 3 byte check, and
+  the item 6 and 7 checks ran at this
+  hand on their first attempts over
+  the gate's own assembled tree; no
+  other attempt stands against the
+  family.
