@@ -32468,3 +32468,69 @@ in the round dossier, never a silent approximation.
   none of them; no notice claims this
   round's surface beyond the owner's
   own claim.
+- BP-495. The base gate stands run
+  whole fresh on the merged base: the
+  base tree
+  b9f4db9f4072c88a108d1cbb907710f7bec4
+  b166 assembled fresh at 84 blobs
+  with 0 mismatches, the pinned
+  flighttape tree assembled at 50
+  blobs with 0 mismatches, the oracle
+  tree verified at 19 blobs with 0
+  mismatches, cargo at 64 tests as
+  library 3, binary 0, diff 18,
+  inventory 18, proposals 25, doc 0,
+  clippy clean and fmt clean, the
+  battery at 44 cells and 0 failures,
+  the split probe at 0 failures, the
+  differential at 16 cases, 220 steps,
+  0 failures, the pin suite at 241
+  over its 19 result lines with the
+  screen target at 13, and the golden
+  whole by its digest. The base
+  binary's md5 at this round's own
+  target path, h-base66 under this
+  round's scratch, stands at
+  0492bbe25565f4a4e65aceba02e6779d,
+  the folded value standing from Round
+  54, reproduced at this round's own
+  path on the same folded sources, no
+  source byte having changed since the
+  fold. The gate's course stands
+  disclosed whole: the Codespace
+  course stood exhausted before it at
+  its bound of three, each create
+  refused HTTP 402 on billing
+  account-wide, no machine started and
+  no stop owed, as BP-499 states in
+  the family's attempt history; the
+  gate ran under one launch on the
+  IP-130 precedent form, launched at
+  2026-12-19T10:58:47Z, waiting on the
+  shared build slot under a flock
+  bound of 600 seconds with the bound
+  expiring unacquired at
+  2026-12-19T11:08:47Z and the
+  launcher then taking this lane's own
+  lane lock, the runner running on
+  cycle 1 from 2026-12-19T11:08:48Z
+  and completing every stage in its
+  standing order, the assembly, the
+  cargo gate, the harnesses, the pin
+  suite and the golden, and the
+  codepoint scan over the assembled
+  tree at 82 text files with zero
+  U+2014 and zero U+2013, the planted
+  control counted first, and exiting 0
+  at 2026-12-19T11:33:54Z, no
+  completed stage repeated and no
+  second launch standing against the
+  gate. The settlement commit was
+  pushed through the API before the
+  launch: branch refine/bp-round66
+  created at the base, commit
+  0a870fd085b072177d991e7af712711e8bcf
+  b771, contract 1,148,764, assertions
+  all passing. No chain incident
+  stands against this round at this
+  item's writing.
