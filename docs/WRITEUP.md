@@ -22,7 +22,7 @@ bluepencil takes two inputs. One is the Markdown rules file. The other is an `ob
    - `promote` when a rule in the second half of the file has at least two `followed` observations and sits in a different section from the first rule.
 4. `diff` re-hashes the rules file and refuses to render if it no longer matches the proposal.
 
-Nothing is applied automatically, and a command that is pointed at an input file as its output target refuses and exits `1`. The full rules are in [ARCHITECTURE.md](ARCHITECTURE.md) and the file shapes are in [FORMATS.md](FORMATS.md).
+Nothing is applied automatically, and `-o` refuses and exits `1` when its output path names an input file. The full rules are in [ARCHITECTURE.md](ARCHITECTURE.md) and the file shapes are in [FORMATS.md](FORMATS.md).
 
 ## Reproduce the core behavior
 
@@ -101,4 +101,4 @@ python3 scripts/bench.py --json
 
 - It does not write replacement wording on its own. A rewrite needs a supplied replacement that quotes a recorded misreading.
 - It does not read raw session transcripts. Observations come from an upstream tool such as [unheard](https://github.com/david-engelmann/unheard).
-- It does not write to the files it reads. `-o` writes or overwrites a separate output file and refuses if that path names an input. That refusal covers `-o` only, so do not redirect stdout onto an input, because a shell redirect such as `>>` would append to it. A person still applies proposed rule edits by hand.
+- It does not write to the files it reads. `-o` writes or overwrites a separate output file and refuses if that path names an input, including through a hard link on Unix. That refusal covers `-o` only, so do not redirect stdout onto an input, because a shell redirect such as `>>` would append to it. A person still applies proposed rule edits by hand.
