@@ -37717,3 +37717,83 @@ in the round dossier, never a silent approximation.
   whole to its true final form, as
   BP-550 discharged for PR 134's shell
   in this round.
+
+- BP-558. Repair record, standing
+  outside the Status range. BP-556's
+  citation of the closure-census
+  lesson stands corrected at this
+  record, the original unrewritten.
+  As written, BP-556 states: 'and
+  the closure census stands to be
+  measured at the closure head
+  itself after the family stands
+  appended, never at an earlier
+  head, per the BP-40 lesson'. The
+  citation mispoints. BP-40 is the
+  temp placement law, the oracle's
+  mkstemp absolutization measured at
+  this crate's seam, and no census
+  lesson stands anywhere in its
+  text. The lesson the citation
+  invokes is Round 40's census
+  correction: the oracle census
+  contracted at BP-301 and BP-302
+  stood corrected at BP-303, a
+  repair record standing outside the
+  Status range, and BP-304 confirms
+  BP-303 stood as Round 40's tail
+  item; the standing rule that the
+  closure census is measured at the
+  closure head itself, never at an
+  earlier head, descends from that
+  correction. The citation in BP-556
+  stands corrected accordingly: the
+  lesson is Round 40's, and its
+  record is BP-303. The same
+  mispointing phrase stands in
+  thirteen predecessor closure
+  charges, named here and corrected
+  by this record in the same
+  respect, every original
+  unrewritten: BP-451, BP-459,
+  BP-467, BP-475, BP-483, BP-492,
+  BP-500, BP-508, BP-516, BP-524,
+  BP-532, BP-540, and BP-548. The
+  correction is directed by this
+  round's spec axis at its F-1, a
+  citation Minor (spec.md at 8,486
+  chars), sustaining in substance
+  the CodeRabbit inline Minor
+  4992028981, which raised the point
+  against BP-556 at this round's
+  Step 0. The build lane's
+  disposition, that the phrase
+  stands as the closure-charge
+  form's shorthand for the Round 40
+  lesson since BP-451, stands
+  recorded in the pull request body
+  and is not sustained: in this
+  contract a BP number denotes its
+  item, and a citation that lands a
+  reader on an unrelated law is
+  false however many standings it
+  carries. No in-place edit is made
+  to any standing item, the
+  append-only law forbidding the
+  rewrite. This record appends text
+  to the contract alone, every other
+  blob at this repair head standing
+  identical to the closure tree's,
+  and the closure-family figures
+  stand as executed whole on the
+  closure tree itself at the closure
+  head, unchanged by this record.
+  The wrap census stands as BP-557
+  measured it at the closure head,
+  fifty-eight full occurrences and
+  zero contiguous: this record does
+  not cite the counted string, so no
+  occurrence is added by it and none
+  stands to be re-attributed. The
+  charges forward stand as BP-557
+  left them.
