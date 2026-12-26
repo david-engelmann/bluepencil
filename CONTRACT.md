@@ -42667,3 +42667,48 @@ in the round dossier, never a silent approximation.
   81's settlement reads this round's
   review shell back whole to its true
   final form.
+- BP-616. A repair record, standing
+  outside the Status range. At Step 0
+  the bot's inline Minor 5063498431 on
+  PR 150 stands sustained in substance
+  at this lane's own hand: BP-611
+  states the port's byte-for-byte
+  parity with the Python original over
+  the whole command surface standing
+  proven by exactly the comparisons
+  stated, and no wider claim standing
+  made, and that sentence, read alone,
+  overstates the proven scope, because
+  BP-610 records a reachable
+  divergence the differential's
+  comparisons do not cover, at a
+  dangling chain of 41 links the port
+  refusing the write with exit 1 and
+  its stderr standing exactly as
+  error, bluepencil never writes to
+  its inputs, while the oracle writes,
+  the split probe diverging from the
+  oracle at 41 links in the same form
+  and standing in its one paired
+  disagreement at 42 links, its rust
+  head a link and its oracle head a
+  file. The corrected account stands
+  as follows. The differential of
+  BP-611 proves the port's
+  byte-for-byte parity with the Python
+  bluepencil oracle over its 16 cases
+  and 220 steps, comparing the exit
+  code, the stdout, the stderr, and
+  the full file tree after each step,
+  byte for byte, and the parity stands
+  proven over those 16 cases and 220
+  steps and no wider, the 41-link and
+  42-link divergences of BP-610
+  standing outside the proven scope
+  and standing exactly as BP-610
+  records them. BP-611 stands
+  corrected in this respect and in no
+  other, its figures standing as
+  measured, and nothing else in BP-608
+  to BP-615 stands corrected by this
+  record.
