@@ -41875,3 +41875,67 @@ in the round dossier, never a silent approximation.
   to its true final form, as BP-599
   discharged for PR 146's shell in
   this round.
+- BP-607. Repair record, standing
+  outside the Status range. Two claims
+  of this round stand corrected at
+  this record, the originals
+  unrewritten. BP-602 as written
+  states that the differential ran
+  against the extracted CPython oracle
+  and that every step's opcodes,
+  ratios and autojunk behaviour
+  matched the oracle's, the port's
+  parity with CPython difflib standing
+  re-proven on the base tree. No such
+  comparison stands in the harness.
+  differential21.py runs sixteen cases
+  over the whole command surface; each
+  step runs one invocation on both
+  arms, the Rust binary at the base
+  tree and the Python bluepencil
+  oracle read from the extraction at
+  bp-oracle, the original Python
+  implementation of this tool, itself
+  verified blob for blob against the
+  pinned oracle tree in the base gate,
+  and compares the exit code, the
+  stdout, the stderr, and the full
+  file tree after the step, byte for
+  byte; it reported 16 cases, 220
+  steps, 0 failures, and those figures
+  stand. BP-602's oracle and parity
+  claims stand corrected accordingly:
+  the differential proves the port's
+  byte-for-byte parity with the Python
+  original over the command surface,
+  and nothing about CPython difflib.
+  BP-604 as written quotes the
+  storefront description as a port of
+  Python's difflib to Rust, giving
+  Rust callers the exact opcodes,
+  ratios, autojunk behaviour and
+  unified and HTML diff formats of the
+  original, as a library and a command
+  line tool. That sentence stands
+  nowhere in the repository. The
+  canonical line standing at all four
+  homes, verified byte for byte at
+  this hand, is: An editor for rules
+  files that works the way a copy
+  editor works copy: strikes the rules
+  no agent follows, rewrites the ones
+  agents misread, and moves the buried
+  ones to the top, receipts attached.
+  It measures 197 characters, and item
+  3 stands PASSING on that line, as
+  BP-604's verdict stated. The
+  corrections sustain in substance the
+  two CodeRabbit inline Minors raised
+  at this round's Step 0, 5062088522
+  against BP-602 and 5062088526
+  against BP-604; the second finding's
+  own figure of 198 characters for the
+  README and Cargo descriptions is not
+  sustained, the line measuring 197 at
+  this hand, and stands corrected here
+  in the same respect.
