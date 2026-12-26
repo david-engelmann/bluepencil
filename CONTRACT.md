@@ -41122,3 +41122,60 @@ in the round dossier, never a silent approximation.
   checks standing at this hand on
   first attempts over the gate's
   assembled tree.
+- BP-597. The closure gate stands to
+  run whole on the closure tree
+  itself, assembled fresh from the API
+  at this lane's own closure targets
+  with blob equality asserted at
+  assembly and this round's resolver
+  (resolve78c) asserting the head and
+  tree it resolves and aborting on
+  mismatch, in the standing resolver
+  line: cargo at 64 tests in the
+  standing pairing, the battery at 44
+  cells, the split probe, the
+  differential at 16 cases and 220
+  steps, the pin suite at 241 over
+  exactly 19 with the screen target at
+  13, the golden whole by digest, and
+  the closure binary's md5 standing at
+  the folded value at the closure
+  target path; and the closure census
+  stands to be measured at the closure
+  head itself after the family stands
+  appended, never at an earlier head,
+  per the Round 40 census correction
+  recorded at BP-303; the gate's
+  figures standing deferred to the
+  pull request record in the standing
+  form, this item contracting the
+  execution whole, not its numbers.
+- BP-598. Round 78 closes here, the
+  Status range sentence standing
+  written here in its standing form,
+  Status: this contract records the
+  state of bluepencil at the close of
+  Round 78. The record stands at BP-1
+  to BP-598. The closure gate stands
+  run whole on the closure tree itself
+  under the asserting resolver, its
+  figures standing in the pull request
+  record as BP-597 contracts. The
+  closure census stands measured on
+  the intended closure bytes before
+  the push and charged to
+  re-measurement on the landed bytes:
+  sixty-eight full occurrences and
+  zero contiguous, the counted string
+  named here as the oracle commit
+  identifier
+  255d973dc51ba9e80d056afd1575688a3432
+  a370, the two additions over the
+  base census attributed one to BP-595
+  and one to this item, each naming
+  the identifier in full once. Round
+  79's settlement stands charged to
+  read this round's review shell back
+  whole to its true final form, as
+  BP-591 discharged for PR 144's shell
+  in this round.
