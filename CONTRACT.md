@@ -41558,3 +41558,262 @@ in the round dossier, never a silent approximation.
   CONTRACT.md standing at one addition
   and one deletion, the pure rename,
   and this lane acts on none of it.
+- BP-600. The base gate ran whole on
+  the base tree at
+  81b084d589860463e73ebba3acb07caad16e
+  532d, its inputs assembled fresh
+  through the API at this lane's own
+  target paths and verified blob for
+  blob and mode for mode before
+  reliance, under the owner's scoped
+  execution ruling. The base tree
+  assembled at 84 blobs with 0
+  mismatches, the pinned flighttape
+  tree at 50 blobs with 0 mismatches
+  at pin commit
+  74a83298aeb31c82e62b9fb0c613f5bc8600
+  799e and tree
+  afd4d7d13520411e003762548fc79082a1b9
+  cf6e, and the bluepencil oracle
+  extraction verified at 19 blobs with
+  0 mismatches at commit
+  255d973dc51ba9e80d056afd1575688a3432
+  a370 and tree
+  9ca149dbf934ba7e54e8409101d06c86990a
+  035e. Cargo test on the base tree
+  passed 64 in total, as library 3,
+  binary 0, diff 18, inventory 18,
+  proposals 25, doc 0, with clippy
+  clean and fmt clean. The battery,
+  the split probe, the differential,
+  the pin suite and the golden all ran
+  clean on the base binary, as the
+  next items state, and the dash scan
+  over the assembled tree found zero
+  U+2014 and zero U+2013 across its 82
+  text files, the planted control
+  counted first at one U+2014 and two
+  U+2013. The settlement commit stands
+  pushed through the API before the
+  launch, the branch created at the
+  base for it, at commit
+  bc7112d46a550283a075a444ba132e0bc34a
+  838b and a contract of 1,465,259
+  bytes, its assertions passing, the
+  Codespace course exhausted at its
+  bound of three before it, each
+  create refused HTTP 402 on billing
+  account-wide, as the family item
+  states. The gate then ran under one
+  launch, launched at
+  2026-12-26T15:57:26Z, its shared
+  build slot standing held by another
+  lane's gate at the launch and its
+  lane lock acquired at the launch
+  instant under the standing fallback,
+  its probe loop riding the box write
+  fault through twenty-two probes to
+  its start at 2026-12-26T16:13:15Z,
+  one assembly attempt dying on a
+  credential-surrogate timeout after
+  one write mismatch under the fault,
+  the runner's stage-marked cycles
+  retrying the assembly whole, its
+  cycles three to sixteen riding probe
+  refusals at their starts, and its
+  seventeenth cycle completing every
+  stage, its runner exiting 0 at
+  2026-12-26T17:22:39Z. The base
+  binary stands at md5
+  0492bbe25565f4a4e65aceba02e6779d at
+  h-base79, the folded value the
+  closing pair must meet at the
+  closure.
+- BP-601. The adversarial battery and
+  the split probe ran whole against
+  the base binary at h-base79, md5
+  0492bbe25565f4a4e65aceba02e6779d,
+  byte-identical in size and hash to
+  the prior round's base-gate binary,
+  the source and test trees standing
+  identical between the two bases, the
+  difference standing in CONTRACT.md
+  alone. The battery, battery21.py at
+  md5 fbbe91ff against the base tree
+  at bluepencil-r79-tree, rustc
+  1.91.1, reported 44 cells with 0
+  failures, as write 4, edit 4,
+  precedence 7, version 23, gate 6,
+  the 41-link chain splitting the arms
+  outright, the refusal's standard
+  error standing byte-exact as error,
+  bluepencil never writes to its
+  inputs. The split probe,
+  split_probe21.py at md5 cb87cded,
+  reported 0 failures across its 42
+  cases, the two builds agreeing
+  pairwise in 39 of 40 equal-length
+  cases, the equal-length case at n=42
+  standing as the probe's one paired
+  disagreement, its rust head a link
+  and its oracle head a file, and
+  splitting outright in 41 of 42
+  cases, the outright exception
+  standing as that same n=42, the
+  single dangling-link case where the
+  refusal fires.
+- BP-602. The differential ran whole
+  against the base binary at h-base79,
+  differential21.py at md5 9f346303
+  driving the Rust port at the base
+  tree and the extracted CPython
+  oracle at
+  ~/workspace/retro-line/bp-oracle
+  over 16 generated cases, and
+  reported 16 cases, 220 steps, 0
+  failures. Every step's opcodes,
+  ratios and autojunk behaviour
+  matched the oracle's, the port's
+  parity with CPython difflib standing
+  re-proven on the base tree at this
+  round's hand.
+- BP-603. The pin suite ran whole
+  against the pinned flighttape tree
+  assembled fresh through the API at
+  this lane's own target path,
+  verified blob for blob and mode for
+  mode before reliance. Cargo test on
+  the pin tree passed 241 in total
+  over exactly 19 result lines, 0
+  failed, with the screen target
+  standing at 13, and the golden check
+  read the 1,663-byte tape at digest
+  cc9c4e01fca418dcc33114caf75fae1f6bf0
+  d401f297b5d61f6776903fa955a3 by
+  digest alone, its verify line
+  standing as digest matches, the
+  golden file's bytes never opened.
+  The wrap census stands re-measured
+  mechanically on the base contract,
+  the contract on main at
+  81b084d589860463e73ebba3acb07caad16e
+  532d, at 68 full occurrences of the
+  identifier
+  255d973dc51ba9e80d056afd1575688a3432
+  a370 and 0 contiguous occurrences,
+  every full occurrence split across
+  the wrap and no occurrence standing
+  whole on one line, both de-wrap
+  forms agreeing, attributed exactly
+  as follows: BP-161, BP-166, BP-174,
+  BP-182, BP-189, BP-196, BP-203,
+  BP-210, BP-217, BP-224, BP-229,
+  BP-233, BP-240, BP-248, BP-255,
+  BP-262, BP-270, BP-277, and BP-298
+  at one each from BP-303's census,
+  and BP-368, BP-374, BP-381, BP-388,
+  BP-395, BP-401, BP-409, BP-417,
+  BP-425, BP-433, BP-441, BP-449,
+  BP-452, BP-457, BP-460, BP-465,
+  BP-468, BP-473, BP-476, BP-481,
+  BP-484, BP-490, BP-493, BP-498,
+  BP-501, BP-506, and BP-509 at one
+  each from BP-514's census, and
+  BP-514 and BP-517 at one each, as
+  BP-517's additions stated, and
+  BP-522 and BP-525 at one each, as
+  BP-525's additions stated, and
+  BP-530 and BP-533 at one each, as
+  BP-533's additions stated, and
+  BP-538 and BP-541 at one each, as
+  BP-541's additions stated, and
+  BP-546 and BP-549 at one each, as
+  BP-549's additions stated, and
+  BP-554 and BP-557 at one each, as
+  BP-557's additions stated, and
+  BP-563 and BP-566 at one each, as
+  BP-566's additions stated, and
+  BP-571 and BP-574 at one each, as
+  BP-574's additions stated, and
+  BP-579 and BP-582 at one each, as
+  BP-582's additions stated, and
+  BP-587 and BP-590 at one each, as
+  BP-590's additions stated, and
+  BP-595 and BP-598 at one each, as
+  BP-598's additions stated.
+- BP-604. The storefront checks ran
+  live at this round's hand over the
+  base tree and the live repository.
+  Item 3 stands PASSING, the
+  description A port of Python's
+  difflib to Rust, giving Rust callers
+  the exact opcodes, ratios, autojunk
+  behaviour and unified and HTML diff
+  formats of the original, as a
+  library and a command line tool.
+  standing at 197 characters at all
+  four homes, the repository
+  description, the README lede at line
+  17, the book's introduction at line
+  17, and the Cargo manifest's
+  description, the manifest's package
+  name standing as bluemark under the
+  settled package ruling. Item 5
+  stands measured over the whole tree
+  at TODO 31 and FIXME 31, every
+  occurrence standing inside this
+  contract's own record prose quoting
+  the checklist, the XXX-shaped
+  strings standing five across
+  src/json.rs at one, src/pyrepr.rs at
+  three, and src/util.rs at one. Item
+  6 stands as MIT at license and 0.1.0
+  at version in the manifest,
+  CITATION.cff agreeing at both, its
+  repository-code naming the
+  repository's own URL. Item 7 stands
+  at 65 relative links across the
+  tree's Markdown, 54 resolving inside
+  the tree and 11 standing as the
+  book's media under the docs
+  workflow's construction, the
+  workflow copying docs/media to
+  book/src/media before the book
+  builds, the hosted docs run on the
+  prior pull request's closure head
+  standing at success. The attempt
+  history of the round stands as
+  follows. The Codespace course stands
+  exhausted at its bound of three, its
+  creates refused at
+  2026-12-26T15:44:52Z,
+  2026-12-26T15:45:02Z, and
+  2026-12-26T15:45:10Z, each HTTP 402
+  on billing account-wide, the local
+  course under the lane lock standing
+  as the round's course. The
+  settlement push landed on its second
+  attempt, its first attempt never
+  running, the shell's log redirect
+  refused under the box write fault
+  before the push executed. The base
+  gate stands at one launch, launched
+  at 2026-12-26T15:57:26Z, its shared
+  build slot standing held by another
+  lane's gate at the launch and its
+  lane lock acquired at the launch
+  instant under the standing fallback,
+  its probe loop riding the write
+  fault through twenty-two probes to
+  its start at 2026-12-26T16:13:15Z,
+  one assembly attempt dying on a
+  credential-surrogate timeout after
+  one write mismatch under the fault,
+  its cycles three to sixteen riding
+  probe refusals at their starts, its
+  seventeenth cycle completing every
+  stage, and its runner exiting 0 at
+  2026-12-26T17:22:39Z. The census and
+  storefront checks stand at their
+  first attempts over the gate's
+  assembled tree.
