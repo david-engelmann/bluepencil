@@ -18,6 +18,7 @@ Welcome to the documentation suite for `bluepencil`, the evidence-backed rules f
 | [Wire Formats & Schemas](FORMATS.md) | Upstream/downstream integrators | `observations.json` (`unheard` output), `proposal.json` (`1.0`), `diff` rendering grammar, exit codes |
 | [Ecosystem Comparison](COMPARISON.md) | Evaluators & leads | How `bluepencil` differs from LLM prompt optimizers (DSPy/TextGrad), static linters, and `retroforge` |
 | [Performance & Scale](PERFORMANCE.md) | Infrastructure teams | Measured benchmarks up to `500` rules x `10,000` observations (`229,938` obs/sec on a GitHub-hosted ubuntu-latest runner) |
+| [One-page write-up](WRITEUP.md) | Evaluators & interviewers | Problem, mechanism, reproducible examples, and locally measured benchmark results |
 | [Frequently Asked Questions](FAQ.md) | All users | Crates.io naming note (package name settled as `bluemark`), why edits are never auto-applied, threshold rationale |
 
 ## Machine-Readable Contracts
