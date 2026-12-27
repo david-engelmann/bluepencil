@@ -43456,3 +43456,60 @@ in the round dossier, never a silent approximation.
   82's settlement reads this round's
   review shell back whole to its true
   final form.
+- BP-625. A repair record, standing
+  outside the Status range. At this
+  lane's own hand, in the drafting of
+  this round's family items, four
+  identifier renderings in Round 80's
+  family items stand found defective,
+  each sharing its first eight
+  characters with the true value and
+  diverging after, and each corrected
+  here, the originals unrewritten.
+  BP-609 renders the Python oracle's
+  tree as
+  9ca149db0bf0c4cebb71ebc6f4af4f9d1db5
+  a4cf; the tree stands at
+  9ca149dbf934ba7e54e8409101d06c86990a
+  035e, the value the oracle verifier
+  asserts and against which the
+  extraction stood verified at 19
+  blobs and zero mismatches in Round
+  80's gates and in this round's base
+  gate, and the value every other
+  occurrence of the tree in this
+  contract, twenty-three of them,
+  carries. BP-610 renders the battery
+  harness battery21.py at md5
+  fbbe91ff64c3e3c8b30f5b1ec7a5fe7 and
+  the split probe harness
+  split_probe21.py at md5
+  cb87cdeddbd02c8ee30d0eb9dbd1b0cb;
+  the harnesses stand at md5
+  fbbe91ffaa756094ebea480fd5865906 and
+  md5
+  cb87cded93c3b5754a7c84c6f81b61f6,
+  the values in the standing harness
+  md5 set against which this round's
+  gate prep verified its copies before
+  reliance, and the values BP-619
+  states at this hand. BP-611 renders
+  the differential harness
+  differential21.py at md5
+  9f346303d5bdb3a4b6ab8a1d2e07ac9e;
+  the harness stands at md5
+  9f346303a241cdef3c863713cdd68503,
+  the value in the same set, and the
+  value BP-620 states at this hand.
+  The verifications themselves stand
+  unaffected in every case: the gates
+  executed against the true values,
+  checked mechanically before
+  reliance, and only the items'
+  renderings of those values stand
+  wrong. BP-609, BP-610, and BP-611
+  stand corrected in these respects
+  and in no others, their figures
+  standing as measured, and nothing
+  else in BP-608 to BP-616 stands
+  corrected by this record.
