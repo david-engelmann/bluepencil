@@ -47197,3 +47197,46 @@ in the round dossier, never a silent approximation.
   lock. The census and storefront
   checks ran at their first attempts
   over the gate's assembled tree.
+- BP-664. The closure record follows
+  this item, and the figures it would
+  carry stand deferred to Round 87's
+  settlement, which reads them back
+  from the landed head and the closure
+  gate's own logs and states them in
+  full: the closure gate's outcome on
+  the closure tree itself, the census
+  at the closure head, and the pull
+  request's number, the bot's shell in
+  its true final form, and the gate
+  record's number. The deferral stands
+  in the form Round 40's closure took
+  before its correction at BP-303,
+  this contract's record of that
+  correction standing as the charge's
+  own authority, and no figure stands
+  asserted in the closure record that
+  the settlement cannot read back
+  whole.
+- BP-665. The round closes on the
+  closure gate's outcome standing
+  charged to Round 87's settlement,
+  which reads the gate's logs and
+  states the outcome in full. Status:
+  this contract records the state of
+  bluepencil at the close of Round 86.
+  The record stands at BP-1 to BP-665.
+  The wrap census at this closure head
+  stands measured on the intended
+  closure bytes before this push and
+  charged to re-measurement on the
+  landed bytes, and stands at 92 full
+  occurrences of the oracle identifier
+  255d973dc51ba9e80d056afd1575688a3432
+  a370 and zero contiguous, every full
+  occurrence split across the wrap,
+  the additions over the base census
+  of 89 standing one to BP-659, one to
+  BP-662, and one to this item. Round
+  87's settlement reads this round's
+  review shell back whole to its true
+  final form.
