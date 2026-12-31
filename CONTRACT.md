@@ -48236,3 +48236,280 @@ in the round dossier, never a silent approximation.
   stand outside the Status range the
   round that appended each of them
   closed under.
+- BP-675. The base gate ran whole on
+  the tree of main at
+  33414d185b88bcfd08441c838f820ad8fd61
+  9902, the merge of Round 87, under
+  one launch at 2026-12-31T17:27:08Z,
+  the shared build slot's bound of 600
+  seconds expiring unacquired, this
+  lane's own lock acquired at
+  2026-12-31T17:37:08Z on the standing
+  precedent form, its two cycles
+  completing every stage between them,
+  the first cycle standing at the
+  waitrate and worktree stages and the
+  second completing the assembly,
+  gate, harness, pin and scan stages,
+  the runner exiting 0 under the lane
+  lock at 2026-12-31T17:42:21Z. Its
+  trees came through the API and stand
+  verified blob for blob before
+  reliance: the base tree's 84 blobs
+  at zero mismatches, the pinned
+  flighttape tree's 50 blobs at zero
+  mismatches, the tree of commit
+  74a83298aeb31c82e62b9fb0c613f5bc8600
+  799e, and the Python oracle's 19
+  blobs at zero mismatches, the tree
+  of commit
+  255d973dc51ba9e80d056afd1575688a3432
+  a370 and tree
+  9ca149dbf934ba7e54e8409101d06c86990a
+  035e, the extraction verified
+  against the pin in this gate
+  standing as the gate's own measure
+  of the pin's identity. The
+  settlement commit pushed to the
+  round branch ahead of the launch,
+  its contract standing at 1,700,323
+  bytes. Cargo ran 64 tests with zero
+  failures, the library at 3, the
+  binary target at 0, diff at 18,
+  inventory at 18, proposals at 25,
+  and doc at 0, with clippy clean and
+  the formatting check clean. The scan
+  found the assembled base tree's 82
+  text files clean of U+2014 and
+  U+2013, the planted control counted
+  first at one U+2014 and two U+2013.
+  The gate's base binary stands at md5
+  0492bbe25565f4a4e65aceba02e6779d,
+  the value the closing pair must
+  meet, byte-identical in size and
+  hash to the prior round's base-gate
+  binary, the source and test trees
+  identical between the two bases, the
+  difference in this contract alone.
+- BP-676. The contract battery ran
+  whole against the base binary, its
+  harness battery21.py standing at md5
+  fbbe91ffaa756094ebea480fd5865906,
+  reporting 44 cells at zero failures
+  as write 4, edit 4, precedence 7,
+  version 23, and gate 6, with rustc
+  1.91.1, the base binary at h-base88
+  standing at md5
+  0492bbe25565f4a4e65aceba02e6779d,
+  byte-identical in size and hash to
+  the prior round's base-gate binary,
+  the source and test trees identical
+  between the two bases, the
+  difference in this contract alone. A
+  dangling chain at 41 links splits
+  the arms outright, the port refusing
+  the write with exit 1 and its stderr
+  standing exactly as error,
+  bluepencil never writes to its
+  inputs, while the oracle writes. The
+  split probe ran whole against the
+  same binary, its harness
+  split_probe21.py standing at md5
+  cb87cded93c3b5754a7c84c6f81b61f6,
+  reporting zero failures across its
+  42 cases, the two arms
+  paired-identical in 39 of 40
+  equal-length cases, the n=42 case
+  standing as the one paired
+  disagreement, its rust head a link
+  and its oracle head a file, the
+  probe splitting outright in 41 of 42
+  cases, the outright exception that
+  same n=42 case, the port's refusal
+  stderr byte-exact as the battery's.
+- BP-677. The differential ran whole
+  against the base binary, its harness
+  differential21.py standing at md5
+  9f346303a241cdef3c863713cdd68503,
+  running 16 cases over the whole
+  command surface, each case a
+  scripted sequence of steps and each
+  step one invocation run on both
+  arms, the Rust binary built from the
+  base tree and the Python bluepencil
+  oracle read from the extraction at
+  bp-oracle, the original Python
+  implementation of this tool, itself
+  verified blob for blob against the
+  pinned oracle tree in the base gate,
+  and comparing the exit code, the
+  stdout, the stderr, and the full
+  file tree after the step, byte for
+  byte. It reported 16 cases and 220
+  steps at zero failures, the port's
+  byte-for-byte parity with the Python
+  original standing proven over those
+  16 cases and 220 steps and no wider,
+  the 41-link and 42-link divergences
+  of BP-676 standing outside the
+  proven scope and standing exactly as
+  BP-676 records them.
+- BP-678. The pin suite ran whole on
+  the pinned flighttape tree,
+  reporting 241 passing tests over
+  exactly 19 result lines at zero
+  failures, the screen target standing
+  at 13, and the golden check read the
+  pinned convert program's 1,663-byte
+  tape at digest
+  cc9c4e01fca418dcc33114caf75fae1f6bf0
+  d401f297b5d61f6776903fa955a3 by
+  digest alone, its verify line
+  standing as digest matches,
+  cc9c4e01fca418dcc33114caf75fae1f6bf0
+  d401f297b5d61f6776903fa955a3. The
+  wrap census ran on the contract on
+  main at
+  33414d185b88bcfd08441c838f820ad8fd61
+  9902, the base of this round, by
+  BP-222's method, and found the
+  oracle identifier
+  255d973dc51ba9e80d056afd1575688a3432
+  a370 in full 95 times and zero times
+  contiguous, the two de-wrap forms
+  agreeing, every full occurrence
+  split across the wrap. The additions
+  stand attributed as BP-161, BP-166,
+  BP-174, BP-182, BP-189, BP-196,
+  BP-203, BP-210, BP-217, BP-224,
+  BP-229, BP-233, BP-240, BP-248,
+  BP-255, BP-262, BP-270, BP-277, and
+  BP-298 at one each from BP-303's
+  census, BP-368, BP-374, BP-381,
+  BP-388, BP-395, BP-401, BP-409,
+  BP-417, BP-425, BP-433, BP-441,
+  BP-449, BP-452, BP-457, BP-460,
+  BP-465, BP-468, BP-473, BP-476,
+  BP-481, BP-484, BP-490, BP-493,
+  BP-498, BP-501, BP-506, and BP-509
+  at one each from BP-514's census,
+  BP-514 and BP-517 at one each, as
+  BP-517's additions stated, BP-522
+  and BP-525 at one each, as BP-525's
+  additions stated, BP-530 and BP-533
+  at one each, as BP-533's additions
+  stated, BP-538 and BP-541 at one
+  each, as BP-541's additions stated,
+  BP-546 and BP-549 at one each, as
+  BP-549's additions stated, BP-554
+  and BP-557 at one each, as BP-557's
+  additions stated, BP-563 and BP-566
+  at one each, as BP-566's additions
+  stated, BP-571 and BP-574 at one
+  each, as BP-574's additions stated,
+  BP-579 and BP-582 at one each, as
+  BP-582's additions stated, BP-587
+  and BP-590 at one each, as BP-590's
+  additions stated, BP-595 and BP-598
+  at one each, as BP-598's additions
+  stated, BP-600, BP-603, and BP-606
+  at one each, as BP-606's additions
+  stated, BP-609, BP-612, and BP-615
+  at one each, as BP-615's additions
+  stated, BP-618, BP-621, and BP-624
+  at one each, as BP-624's additions
+  stated, BP-627, BP-630, and BP-633
+  at one each, as BP-633's additions
+  stated, BP-635, BP-638, and BP-641
+  at one each, as BP-641's additions
+  stated, and BP-643, BP-646, and
+  BP-649 at one each, as BP-649's
+  additions stated, BP-651, BP-654,
+  and BP-657 at one each, as BP-657's
+  additions stated, BP-659, BP-662,
+  and BP-665 at one each, as BP-665's
+  additions stated, BP-667, BP-670,
+  and BP-673 at one each, as BP-673's
+  additions stated.
+- BP-679. The storefront checks ran on
+  the assembled base tree, the tree of
+  main at
+  33414d185b88bcfd08441c838f820ad8fd61
+  9902, and read item 3 at the
+  canonical line, An editor for rules
+  files that works the way a copy
+  editor works copy: strikes the rules
+  no agent follows, rewrites the ones
+  agents misread, and moves the buried
+  ones to the top, receipts attached.,
+  standing at 197 characters,
+  byte-identical at all four of its
+  homes, the repository description,
+  the README lede at its line 17, the
+  book introduction at its line 17,
+  and the Cargo description, the
+  package standing as bluemark. Item 5
+  stands at TODO 40 and FIXME 40 over
+  the whole tree, every occurrence
+  standing inside this contract's own
+  record prose quoting the checklist,
+  with XXX-shaped strings standing at
+  five across src, one in src/json.rs,
+  three in src/pyrepr.rs, and one in
+  src/util.rs. Item 6 stands at MIT
+  and 0.1.0, with CITATION.cff
+  agreeing and its repository-code
+  naming the repository's own URL.
+  Item 7 stands at 65 relative links
+  in the book sources, 54 resolving
+  inside the tree and 11 unresolved,
+  every one of the 11 a book media
+  reference resolving under the docs
+  workflow's own construction, the
+  workflow copying docs/media to
+  book/src/media ahead of the build,
+  and the hosted docs run on the prior
+  pull request's closure head standing
+  at success. The round's attempt
+  history stands as follows. The
+  Codespace course stands refused on
+  billing account-wide at HTTP 402,
+  established from the record, no
+  fresh attempts standing burned this
+  round under the owner's ruling, the
+  local course standing as the round's
+  course. The machinery adaptation ran
+  clean at its first attempt, every
+  file read back byte-identical and
+  every compile and syntax check clean
+  before any push. The settlement
+  reads ran at their first attempts
+  save the live read of PR 164, whose
+  console capture stood truncated by a
+  closed pipe at this lane's own hand
+  and whose queue pull request filter
+  stood adapted to the prior round's
+  queue ref at that run, the filter
+  corrected and the read rerun whole
+  at its first further attempt and no
+  figure taken from the truncated
+  capture or from the first run's
+  queue line. The repair census's
+  opening test returned the twenty at
+  its first run, no recalibration
+  standing consumed this round. The
+  settlement push landed at its first
+  attempt, one server-side commit
+  carrying this contract alone to the
+  new branch refine/bp-round88. The
+  base gate ran under one launch, the
+  shared build slot's bound of 600
+  seconds expiring unacquired, this
+  lane's own lock acquired on the
+  standing precedent form, its two
+  cycles completing every stage
+  between them, the runner exiting 0
+  under the lane lock. The census and
+  storefront checks ran at their first
+  attempts over the gate's assembled
+  tree.
