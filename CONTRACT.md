@@ -47240,3 +47240,653 @@ in the round dossier, never a silent approximation.
   87's settlement reads this round's
   review shell back whole to its true
   final form.
+- BP-666. Settlement of the Round 86
+  landing, contracted from this lane's
+  own reads. The merge stands verified
+  at this lane's own hand through the
+  live API: PR 162 stands closed and
+  merged at 2026-12-31T05:35:28Z, its
+  merge commit
+  3242b3a7883e6a8fea07791e874bc64f9d2d
+  3874 carries the single parent
+  3fc6ebe6a32411831532a846f6eb84f98dc5
+  9a18, and its tree
+  b11e8fd0a7d0e29b6b912d50b82e89fc4b53
+  1484 stands identical to the
+  reviewed tree and to the tree main's
+  head names at this writing; the
+  CONTRACT blob on main stands at
+  a19ab97581b5383b07742a6d5a05ae45f47a
+  ff2f and 1,665,399 bytes, the record
+  closing at BP-665 with the repair
+  census at twenty and no repair
+  record in Round 86. The round's
+  chain stands at three commits over
+  the Round 85 merge: the settlement
+  f8e2c30921b750ef1ceee1fd1977b4a080ed
+  e41c (tree
+  35286f467b74ddc1009beb23982d2c93bfc2
+  eb64, the contract at
+  85728da7faf996d6c6594c55c7a41035626e
+  2297 and 1,654,242 bytes), the
+  family
+  8efb0c04484f785ae47ab28c95faa4805dc0
+  59b8 (tree
+  a8367c49157c113d17f1f4497a226ccee284
+  ec33, the contract at
+  ae6ddc60f4ffca2b59d4143c63e3e0776e95
+  a0e4 and 1,663,856 bytes), and the
+  closure
+  9a9d7d8ed59ab4d9f122475c93b7439dfa9f
+  0367 (tree
+  b11e8fd0a7d0e29b6b912d50b82e89fc4b53
+  1484, the contract at
+  a19ab97581b5383b07742a6d5a05ae45f47a
+  ff2f and 1,665,399 bytes); each
+  head's contract stands a strict
+  prefix of the next head's, each tree
+  stands at 84 blobs, the README blob
+  07f2244e9941f70bde7dc2dd935120c37a33
+  6aec, the book introduction blob
+  e6525f2fe5df36c95bcbb849882996548bb0
+  3f5c and the Cargo blob
+  8ad5b6a06e69858b1931b249d8fbe6b67e6a
+  4432 stand byte-identical at every
+  head, and the sign-off trailer
+  stands exactly once in each commit.
+  The title stands at 121 chars in 19
+  words, identical in shape to PR
+  160's title. The body's course
+  stands read whole: the lane's
+  provisional body at 12,849 chars,
+  its final body at 15,152 chars with
+  the appendix pair standing at offset
+  14,783 spanning 369, and the owner's
+  patch removing the doubled list
+  marker the three axes found, the
+  patched body standing at 15,150
+  chars with the pair re-solved under
+  marker-start at offset 14,781
+  spanning 369, the appendix preserved
+  byte-identical and the patched body
+  read back byte-identical; at this
+  lane's hand the body stands at
+  15,150 chars with the pair verified
+  at offset 14,781 and span 369
+  summing to the body's length
+  exactly, zero braces and zero of
+  each dash in the authored body and
+  in the appendix both, the authored
+  body pure ASCII, and one right
+  single quote standing in the
+  appendix as the bot's own character.
+  Every CI figure in this item is
+  stated as read at this lane's hand
+  at the writing of this item, under
+  the appending note: check runs
+  appended to a head or a merge commit
+  after a body's or an item's
+  statement move its figures, and
+  later statements read them fresh.
+  The settlement head f8e2c309 stands
+  at five check runs (three success,
+  one failure, one cancelled), the ci
+  run 52194783033 and the bench run
+  52194783048 among them, standing as
+  the body's Verified block states.
+  The family head 8efb0c04 stands at
+  five check runs, all success, the ci
+  run 52198632897 and the bench run
+  52198632873 among them. The closure
+  head 9a9d7d8e stands at 19 check
+  runs (18 success, one skipped) under
+  the appending note: the body read
+  five (three success, one failure,
+  one cancelled) before the opening,
+  the owner's gate record read 18 (16
+  success, one skipped, one cancelled)
+  after its re-run cures discharged
+  the ci run 52201848055 at attempt 2
+  and the push ci run 52198880585 at
+  attempt 3, and the cancelled smoke
+  leg's re-run on run 52201847736
+  stands resolved to success since
+  that read; the push runs stand at ci
+  52198880585 and bench 52198880535,
+  both success, and the pull request
+  runs at docs 52201847708,
+  clean-install 52201847736, ci
+  52201848055 and the dynamic run
+  52201845276, all success. The merge
+  commit 3242b3a7 stands at 12 check
+  runs, all success, under the
+  appending note: the ci run
+  52909602119, the docs run
+  52909602127, the clean-install run
+  52909602116, the bench run
+  52909602204 and the Push on main
+  dynamic run 52909601393 at success,
+  and no completed job failed on any
+  test. The earlier merges stand read
+  fresh under the appending note: PR
+  160's merge commit 3fc6ebe6 stands
+  at 25 check runs (22 success, one
+  failure, two cancelled), thirteen
+  runs appended since BP-658's
+  statement of 12 (nine success, one
+  failure, two cancelled), its one
+  failure standing in the ci run
+  52185657021's aggregate gate job
+  over that run's platform-cancelled
+  macos leg, in the re-run attempts of
+  the runs BP-658 named; PR 158's
+  merge 77632cb3 stands at 22 (15
+  success, three failure, four
+  cancelled), PR 156's merge d2eaf451
+  at 22 (17 success, two failure,
+  three cancelled), PR 154's merge
+  d279ff54 at 22 (16 success, three
+  failure, three cancelled), PR 152's
+  merge 319340bd at 22 (18 success,
+  two failure, two cancelled), and PR
+  150's merge a81d12a1 at 22 all
+  success, each standing unmoved from
+  BP-658's statement. The census in
+  merged form stands at four issue
+  comments, one review and zero review
+  comments. The Trunk note 8135440876
+  stands at 403 chars in its opening
+  form and at 228 chars in its merged
+  form, created at
+  2026-12-28T01:23:15Z, the merge
+  submitted at 2026-12-31T05:27:43Z
+  and merged at 2026-12-31T05:35:29Z
+  by the note's own account. The shell
+  8135443196 stands settled here in
+  its TRUE FINAL FORM, as PR 162's
+  body charged: created at
+  2026-12-28T01:23:22Z at 5,673 chars
+  in its progress form, its completed
+  form standing at 11,485 chars as the
+  build lane read it and its
+  post-patch re-render at 11,065 chars
+  as the review axes saved it, and at
+  this lane's hand it stands at 10,801
+  chars, updated at
+  2026-12-31T05:35:35Z after the
+  merge, the final re-render having
+  removed the CodeRabbit Verify
+  invitation block whole, with its
+  billing-update funding notice,
+  restyled the merge-risk header into
+  its badge form and the
+  architecture-risk header into plain
+  text, and moved nothing of substance
+  besides; it stands with no
+  actionable comments generated, Merge
+  Risk Minimal up to 9a9d7d8e under a
+  reviewed kind, architecture risk
+  Low, a walkthrough in three rows, a
+  related pull requests section naming
+  PR 160, estimated effort 2 (Simple)
+  at about 15 minutes, its kind Other,
+  pre-merge checks at three passed and
+  one failed with the Title check at
+  Warning standing in the bot's formal
+  review, its Finishing Touches and
+  Autofix checkboxes unticked, and run
+  3e83f665-8949-477f-b108-25f788a115a9
+  ; seven brace pairs, one em dash and
+  four right single quotes stand in
+  the shell as the bot's own
+  characters, and no release-notes
+  appendix and no Prompt for AI Agents
+  block stands in the shell, the
+  appendix standing in the body alone.
+  The bot's formal review 6524959914
+  stands COMMENTED at 4,536 chars,
+  submitted at 2026-12-28T01:25:25Z,
+  carrying the Title check at Warning
+  alone, and its review comments stand
+  at none. The owner's gate record
+  8245288637 stands at 1,151 chars,
+  created at 2026-12-31T05:27:40Z and
+  never edited; the enqueue 8245289056
+  stands at 12 chars, created at
+  2026-12-31T05:27:41Z. The queue pull
+  request Trunk opened for PR 162
+  stands as PR 163, closed unmerged,
+  created at 2026-12-31T05:34:28Z and
+  closed at 2026-12-31T05:35:27Z, its
+  head ref
+  trunk-merge/pr-162/fb8a6e13-f8d5-4ab
+  3-93ca-345857678dc3. Round 86's gate
+  stands graded CLEAN as discharged
+  from the reports on disk: spec
+  fidelity PASS at 16,929 chars on one
+  body-only Minor (F-1, the doubled
+  list marker in the body's last
+  Verified bullet), standards APPROVE
+  at 11,441 chars on one body-only
+  Minor (S-1, the same defect), and
+  red team APPROVE at 10,107 chars on
+  one body-only Minor (F-1, the same
+  defect), all three disposed in the
+  owner's gate record, which records
+  the owner's body patch curing the
+  doubled marker with the pair
+  re-solved at 14,781 and 369 against
+  the patched body of 15,150 chars,
+  the appendix preserved
+  byte-identical, and the typography
+  scan figures standing at 82 text
+  files at both gates on the trees
+  themselves; no repair record stood
+  owed on the round, and none stands.
+  The figures BP-664 deferred stand
+  discharged here from the Round 86
+  closure gate's stage logs: the
+  assemblies at 84 repo blobs, 50 pin
+  blobs and 19 oracle blobs, each at
+  zero mismatches; the cargo gate
+  whole at 64 as 3+0+18+18+25+0 with
+  clippy and fmt clean; the battery at
+  44 cells and zero failures; the
+  split probe at zero failures; the
+  differential at 16 cases and 220
+  steps at zero; the pin suite at 241
+  passing over exactly 19 result
+  lines; the golden by digest alone at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0
+  d401f297b5d61f6776903fa955a3 over a
+  converted tape of 1,663 bytes; the
+  typography scan over the closure
+  tree's own 82 text files at zero of
+  each dash with the planted control
+  counted first; the closing pair
+  equal at
+  0492bbe25565f4a4e65aceba02e6779d;
+  and the gate completing whole as
+  RUN86C_ALL_STAGES_DONE at
+  2026-12-28T01:21:35Z under the lane
+  lock after the shared build slot's
+  bound of 600 seconds expired
+  unacquired. The census at the
+  closure head stands at 92 full
+  occurrences and zero contiguous,
+  measured on the intended closure
+  bytes before the closure push and
+  re-measured on the landed bytes, and
+  this lane's census on the landed
+  contract that forms this round's
+  base reproduces 92 and zero. PR 119
+  stands open at head
+  7178a3e5a385e06644b079503630d95240b5
+  2080 on base
+  3fc6ebe6a32411831532a846f6eb84f98dc5
+  9a18 after the Grokbot seat's main
+  catch-up merge on its own branch
+  under its claim notice of
+  2026-12-27T23:54:29Z and its landing
+  notice of 2026-12-28T00:15:34Z, at
+  seven files and 150 additions
+  against one deletion (CONTRACT.md at
+  one addition and one deletion, the
+  pure rename at BP-37's line;
+  docs/README.md at one;
+  docs/WRITEUP.md at 104;
+  examples/README.md at 11;
+  examples/reworded-rule/rules.md at
+  22; src/failure.rs at nine;
+  src/observations.rs at two),
+  standing AMBER on Main's route; this
+  lane acts on none of it. The
+  coordination read stands done: the
+  fleet-records clone at 6ae8e74a,
+  5,591 notices on disk of which 139
+  name bluepencil (83 claude-seat, 15
+  antigravity, 41 grokbot), the
+  owner's Round 86 LANDING notice of
+  2026-12-31T07:02:00Z and Round 87
+  CLAIM notice of 2026-12-31T07:03:00Z
+  standing, the Grokbot landing of
+  2026-12-28T00:15:34Z covering PR
+  119's branch alone and noting this
+  lane's claim, and no stand-down owed
+  on any notice read. The wrap census
+  stands recomputed whole on the base
+  contract: the oracle identifier
+  occurs in full 92 times, every
+  occurrence split across the wrap and
+  zero contiguous, both de-wrap forms
+  agreeing, the additions over the 89
+  the base of Round 86 carried
+  standing at BP-659, BP-662 and
+  BP-665 at one each. The repair
+  census stands recomputed whole on
+  the base contract at twenty by the
+  precise opening test, an item
+  counting when its opening declares
+  Repair record or A repair record
+  immediately after its header: BP-76
+  and BP-123 stand inside their
+  rounds' ranges, and BP-138, BP-146,
+  BP-154, BP-155, BP-163, BP-171,
+  BP-179, BP-229, BP-245, BP-267,
+  BP-303, BP-318, BP-368, BP-485,
+  BP-558, BP-607, BP-616 and BP-625
+  stand outside the Status range the
+  round that appended each of them
+  closed under.
+- BP-667. The base gate ran whole on
+  the tree of main at
+  3242b3a7883e6a8fea07791e874bc64f9d2d
+  3874, the merge of Round 86, under
+  one launch at 2026-12-31T07:57:39Z,
+  the shared build slot's bound of 600
+  seconds expiring unacquired, this
+  lane's own lock acquired at
+  2026-12-31T08:07:39Z on the standing
+  precedent form, its first cycle
+  completing every stage, the runner
+  exiting 0 under the lane lock at
+  2026-12-31T08:17:40Z. Its trees came
+  through the API and stand verified
+  blob for blob before reliance: the
+  base tree's 84 blobs at zero
+  mismatches, the pinned flighttape
+  tree's 50 blobs at zero mismatches,
+  the tree of commit
+  74a83298aeb31c82e62b9fb0c613f5bc8600
+  799e, and the Python oracle's 19
+  blobs at zero mismatches, the tree
+  of commit
+  255d973dc51ba9e80d056afd1575688a3432
+  a370 and tree
+  9ca149dbf934ba7e54e8409101d06c86990a
+  035e, the extraction verified
+  against the pin in this gate
+  standing as the gate's own measure
+  of the pin's identity. The
+  settlement commit pushed to the
+  round branch ahead of the launch,
+  its contract standing at 1,677,192
+  bytes. Cargo ran 64 tests with zero
+  failures, the library at 3, the
+  binary target at 0, diff at 18,
+  inventory at 18, proposals at 25,
+  and doc at 0, with clippy clean and
+  the formatting check clean. The scan
+  found the assembled base tree's 82
+  text files clean of U+2014 and
+  U+2013, the planted control counted
+  first at one U+2014 and two U+2013.
+  The gate's base binary stands at md5
+  0492bbe25565f4a4e65aceba02e6779d,
+  the value the closing pair must
+  meet, byte-identical in size and
+  hash to the prior round's base-gate
+  binary, the source and test trees
+  identical between the two bases, the
+  difference in this contract alone.
+- BP-668. The contract battery ran
+  whole against the base binary, its
+  harness battery21.py standing at md5
+  fbbe91ffaa756094ebea480fd5865906,
+  reporting 44 cells at zero failures
+  as write 4, edit 4, precedence 7,
+  version 23, and gate 6, with rustc
+  1.91.1, the base binary at h-base87
+  standing at md5
+  0492bbe25565f4a4e65aceba02e6779d,
+  byte-identical in size and hash to
+  the prior round's base-gate binary,
+  the source and test trees identical
+  between the two bases, the
+  difference in this contract alone. A
+  dangling chain at 41 links splits
+  the arms outright, the port refusing
+  the write with exit 1 and its stderr
+  standing exactly as error,
+  bluepencil never writes to its
+  inputs, while the oracle writes. The
+  split probe ran whole against the
+  same binary, its harness
+  split_probe21.py standing at md5
+  cb87cded93c3b5754a7c84c6f81b61f6,
+  reporting zero failures across its
+  42 cases, the two arms
+  paired-identical in 39 of 40
+  equal-length cases, the n=42 case
+  standing as the one paired
+  disagreement, its rust head a link
+  and its oracle head a file, the
+  probe splitting outright in 41 of 42
+  cases, the outright exception that
+  same n=42 case, the port's refusal
+  stderr byte-exact as the battery's.
+- BP-669. The differential ran whole
+  against the base binary, its harness
+  differential21.py standing at md5
+  9f346303a241cdef3c863713cdd68503,
+  running 16 cases over the whole
+  command surface, each case a
+  scripted sequence of steps and each
+  step one invocation run on both
+  arms, the Rust binary built from the
+  base tree and the Python bluepencil
+  oracle read from the extraction at
+  bp-oracle, the original Python
+  implementation of this tool, itself
+  verified blob for blob against the
+  pinned oracle tree in the base gate,
+  and comparing the exit code, the
+  stdout, the stderr, and the full
+  file tree after the step, byte for
+  byte. It reported 16 cases and 220
+  steps at zero failures, the port's
+  byte-for-byte parity with the Python
+  original standing proven over those
+  16 cases and 220 steps and no wider,
+  the 41-link and 42-link divergences
+  of BP-668 standing outside the
+  proven scope and standing exactly as
+  BP-668 records them.
+- BP-670. The pin suite ran whole on
+  the pinned flighttape tree,
+  reporting 241 passing tests over
+  exactly 19 result lines at zero
+  failures, the screen target standing
+  at 13, and the golden check read the
+  pinned convert program's 1,663-byte
+  tape at digest
+  cc9c4e01fca418dcc33114caf75fae1f6bf0
+  d401f297b5d61f6776903fa955a3 by
+  digest alone, its verify line
+  standing as digest matches,
+  cc9c4e01fca418dcc33114caf75fae1f6bf0
+  d401f297b5d61f6776903fa955a3. The
+  wrap census ran on the contract on
+  main at
+  3242b3a7883e6a8fea07791e874bc64f9d2d
+  3874, the base of this round, by
+  BP-222's method, and found the
+  oracle identifier
+  255d973dc51ba9e80d056afd1575688a3432
+  a370 in full 92 times and zero times
+  contiguous, the two de-wrap forms
+  agreeing, every full occurrence
+  split across the wrap. The additions
+  stand attributed as BP-161, BP-166,
+  BP-174, BP-182, BP-189, BP-196,
+  BP-203, BP-210, BP-217, BP-224,
+  BP-229, BP-233, BP-240, BP-248,
+  BP-255, BP-262, BP-270, BP-277, and
+  BP-298 at one each from BP-303's
+  census, BP-368, BP-374, BP-381,
+  BP-388, BP-395, BP-401, BP-409,
+  BP-417, BP-425, BP-433, BP-441,
+  BP-449, BP-452, BP-457, BP-460,
+  BP-465, BP-468, BP-473, BP-476,
+  BP-481, BP-484, BP-490, BP-493,
+  BP-498, BP-501, BP-506, and BP-509
+  at one each from BP-514's census,
+  BP-514 and BP-517 at one each, as
+  BP-517's additions stated, BP-522
+  and BP-525 at one each, as BP-525's
+  additions stated, BP-530 and BP-533
+  at one each, as BP-533's additions
+  stated, BP-538 and BP-541 at one
+  each, as BP-541's additions stated,
+  BP-546 and BP-549 at one each, as
+  BP-549's additions stated, BP-554
+  and BP-557 at one each, as BP-557's
+  additions stated, BP-563 and BP-566
+  at one each, as BP-566's additions
+  stated, BP-571 and BP-574 at one
+  each, as BP-574's additions stated,
+  BP-579 and BP-582 at one each, as
+  BP-582's additions stated, BP-587
+  and BP-590 at one each, as BP-590's
+  additions stated, BP-595 and BP-598
+  at one each, as BP-598's additions
+  stated, BP-600, BP-603, and BP-606
+  at one each, as BP-606's additions
+  stated, BP-609, BP-612, and BP-615
+  at one each, as BP-615's additions
+  stated, BP-618, BP-621, and BP-624
+  at one each, as BP-624's additions
+  stated, BP-627, BP-630, and BP-633
+  at one each, as BP-633's additions
+  stated, BP-635, BP-638, and BP-641
+  at one each, as BP-641's additions
+  stated, and BP-643, BP-646, and
+  BP-649 at one each, as BP-649's
+  additions stated, BP-651, BP-654,
+  and BP-657 at one each, as BP-657's
+  additions stated, BP-659, BP-662,
+  and BP-665 at one each, as BP-665's
+  additions stated.
+- BP-671. The storefront checks ran on
+  the assembled base tree, the tree of
+  main at
+  3242b3a7883e6a8fea07791e874bc64f9d2d
+  3874, and read item 3 at the
+  canonical line, An editor for rules
+  files that works the way a copy
+  editor works copy: strikes the rules
+  no agent follows, rewrites the ones
+  agents misread, and moves the buried
+  ones to the top, receipts attached.,
+  standing at 197 characters,
+  byte-identical at all four of its
+  homes, the repository description,
+  the README lede at its line 17, the
+  book introduction at its line 17,
+  and the Cargo description, the
+  package standing as bluemark. Item 5
+  stands at TODO 39 and FIXME 39 over
+  the whole tree, every occurrence
+  standing inside this contract's own
+  record prose quoting the checklist,
+  with XXX-shaped strings standing at
+  five across src, one in src/json.rs,
+  three in src/pyrepr.rs, and one in
+  src/util.rs. Item 6 stands at MIT
+  and 0.1.0, with CITATION.cff
+  agreeing and its repository-code
+  naming the repository's own URL.
+  Item 7 stands at 65 relative links
+  in the book sources, 54 resolving
+  inside the tree and 11 unresolved,
+  every one of the 11 a book media
+  reference resolving under the docs
+  workflow's own construction, the
+  workflow copying docs/media to
+  book/src/media ahead of the build,
+  and the hosted docs run on the prior
+  pull request's closure head standing
+  at success. The round's attempt
+  history stands as follows. The
+  Codespace course stands refused on
+  billing account-wide at HTTP 402,
+  established from the record, no
+  fresh attempts standing burned this
+  round under the owner's ruling, the
+  local course standing as the round's
+  course. The machinery adaptation ran
+  clean at its first attempt, every
+  file read back byte-identical and
+  every compile and syntax check clean
+  before any push. The settlement
+  reads ran at their first attempts
+  save the live read of PR 162, whose
+  console capture stood truncated by a
+  closed pipe at this lane's own hand,
+  the missed reads completed by
+  supplementary reads at their first
+  attempts and no figure taken from
+  the truncated capture, standing
+  disclosed in the attempts ledger.
+  The repair census's opening test
+  returned the twenty at its first run
+  in the two written forms the
+  adaptation carried, no recalibration
+  standing consumed this round. The
+  settlement push landed at its first
+  attempt, one server-side commit
+  carrying this contract alone to the
+  new branch refine/bp-round87. The
+  base gate ran under one launch, the
+  shared build slot's bound of 600
+  seconds expiring unacquired, this
+  lane's own lock acquired on the
+  standing precedent form, its first
+  cycle completing every stage, the
+  runner exiting 0 under the lane
+  lock. The census and storefront
+  checks ran at their first attempts
+  over the gate's assembled tree.
+- BP-672. The closure record follows
+  this item, and the figures it would
+  carry stand deferred to Round 88's
+  settlement, which reads them back
+  from the landed head and the closure
+  gate's own logs and states them in
+  full: the closure gate's outcome on
+  the closure tree itself, the census
+  at the closure head, and the pull
+  request's number, the bot's shell in
+  its true final form, and the gate
+  record's number. The deferral stands
+  in the form Round 40's closure took
+  before its correction at BP-303,
+  this contract's record of that
+  correction standing as the charge's
+  own authority, and no figure stands
+  asserted in the closure record that
+  the settlement cannot read back
+  whole.
+- BP-673. The round closes on the
+  closure gate's outcome standing
+  charged to Round 88's settlement,
+  which reads the gate's logs and
+  states the outcome in full. Status:
+  this contract records the state of
+  bluepencil at the close of Round 87.
+  The record stands at BP-1 to BP-673.
+  The wrap census at this closure head
+  stands measured on the intended
+  closure bytes before this push and
+  charged to re-measurement on the
+  landed bytes, and stands at 95 full
+  occurrences of the oracle identifier
+  255d973dc51ba9e80d056afd1575688a3432
+  a370 and zero contiguous, every full
+  occurrence split across the wrap,
+  the additions over the base census
+  of 92 standing one to BP-667, one to
+  BP-670, and one to BP-673. Round
+  88's settlement reads this round's
+  review shell back whole to its true
+  final form.
