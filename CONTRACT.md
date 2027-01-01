@@ -49933,3 +49933,35 @@ in the round dossier, never a silent approximation.
   under resolve90c.py, its figures
   deferred to Round 91's settlement at
   BP-697. Round 91 opens at BP-699.
+- BP-699. Repair record. BP-691 states
+  PR 168 as opened at
+  2027-01-01T00:17:52Z; that instant
+  does not stand. The pull request's
+  own record, read whole at this
+  lane's hand from the live API,
+  stands its opening in its created_at
+  field at 2027-01-01T00:17:54Z. No
+  source for the stated figure stands
+  anywhere reachable: PR 168's
+  settlement commit
+  4eb66ebd5211d77db676579acb56f08aa585
+  9029 stands committed at
+  2026-12-31T23:49:11Z, its Trunk note
+  stands at 2027-01-01T00:17:57Z and
+  its shell at 2027-01-01T00:18:05Z,
+  and no Round 89 record states an
+  opening instant. BP-691's opening
+  instant stands corrected to the pull
+  request's created_at here, BP-691
+  itself unrewritten. The correction
+  stands at two seconds, and nothing
+  in the round's account loads on the
+  instant. The spec fidelity axis's
+  finding stands upheld in substance
+  and discharged by this record. The
+  repair census stands at twenty-two
+  with this record. This record
+  consumes the number BP-698 pointed
+  the next round at, and the pointer
+  stands restated in the standing
+  form: Round 91 opens at BP-700.
