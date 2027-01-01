@@ -49211,3 +49211,43 @@ in the round dossier, never a silent approximation.
   90's settlement reads this round's
   review shell back whole to its true
   final form.
+- BP-690. Repair record. BP-682 states
+  the owner's Round 88 LANDING notice
+  as of 2026-01-01T00:07:00Z and the
+  Round 89 CLAIM notice as of
+  2026-01-01T00:08:00Z, transcribing
+  the two notices' filename labels as
+  their timestamps; those dates do not
+  stand. The notices stand in the
+  fleet-records coordination directory
+  under the filenames
+  20260101T000700Z-claude-seat-bluepen
+  cil-3843ee05c5.md and
+  20260101T000800Z-claude-seat-bluepen
+  cil-3843ee05c5.md, and their filing
+  instants stand in that repository's
+  commit record: the LANDING notice
+  was committed at
+  2026-12-31T23:39:08Z in commit
+  44da9eaf439db26c53e3f73ad50fc05fc55b
+  8652 and the CLAIM notice at
+  2026-12-31T23:39:11Z in commit
+  b9408e9e93bf1331fc25b95ffb2fbcaab9c0
+  3a06, each file standing as first
+  committed and never edited since,
+  both instants after the merge they
+  announce at 2026-12-31T22:48:23Z, as
+  a landing notice's must be. The
+  filename labels are the owner seat's
+  own and are not the filing instants
+  in any reading, and BP-682's two
+  dates stand corrected to the commit
+  record's instants here, BP-682
+  itself unrewritten. The bot's
+  finding stands upheld in substance
+  and discharged by this record. This
+  record consumes the number BP-689
+  pointed the next round at, and the
+  pointer stands restated in the
+  standing form: Round 90 opens at
+  BP-691.
