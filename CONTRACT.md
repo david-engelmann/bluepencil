@@ -49884,3 +49884,52 @@ in the round dossier, never a silent approximation.
   before the base gate, the volume
   standing at 99 percent with 6.2G
   free at the removal.
+- BP-697. The closure figures of this
+  round stand deferred to Round 91's
+  settlement in the corrected form
+  BP-303 settled: the closure gate
+  runs on the closure tree itself
+  under resolve90c.py, which resolves
+  the branch head live and asserts the
+  closure head and tree before the
+  gate runs, and its figures (the
+  assemblies, the suite, the battery,
+  the differential, the pin suite, the
+  golden check, the typography scan
+  and the closing pair) stand to be
+  read from its stage logs and stated
+  whole in Round 91's settlement item,
+  as BP-688's and BP-689's deferral
+  stands discharged at BP-691 of this
+  round. The closure record follows at
+  BP-698 carrying the round's status,
+  the closure census and the pointer,
+  and nothing in this deferral asserts
+  a closure figure in this round's own
+  items.
+- BP-698. Round 90 closes. The record
+  stands at BP-1 to BP-698 in the
+  Status range. The settlement of PR
+  168 stands at BP-691, the base gate
+  at BP-692, the battery and split
+  probe at BP-693, the differential at
+  BP-694, the pin suite and census at
+  BP-695, and the storefront and
+  attempts at BP-696, with the closure
+  deferral at BP-697. The contract on
+  the closure head stands at 1,759,975
+  bytes. The wrap census on the
+  closure head, measured on the
+  intended closure bytes before this
+  push and standing to be verified on
+  the landed bytes, stands at 103 full
+  occurrences of the oracle identifier
+  255d973dc51ba9e80d056afd1575688a3432
+  a370 and zero contiguous, the
+  additions over the base census of
+  101 standing attributed as BP-695
+  and BP-698 at one each. The closure
+  gate runs on the closure tree itself
+  under resolve90c.py, its figures
+  deferred to Round 91's settlement at
+  BP-697. Round 91 opens at BP-699.
