@@ -451,7 +451,7 @@ in the round dossier, never a silent approximation.
   cells and passes the agreeing ones.
 - BP-37. Round 6 probes the temp placement law
   at this crate's write seam, the family
-  measured in secondbill's Round 5,
+  measured in muda's Round 5,
   retroforge's Round 6, and tetlock's
   Round 6, and which this crate's seam
   predates. The oracle's write creates its
