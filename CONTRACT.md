@@ -52581,3 +52581,58 @@ in the round dossier, never a silent approximation.
   resolve94c.py, its figures deferred
   to Round 95's settlement at BP-730.
   Round 95 opens at BP-732.
+- BP-732. Repair record, appended in
+  this round under the standing form,
+  the originals unrewritten. The bot's
+  formal review of PR 179 (review
+  6589766732, standing COMMENTED)
+  carried one Minor, that BP-726
+  through BP-730 render inside
+  BP-725's list item instead of as
+  separate entries, and the finding
+  stands upheld in substance at this
+  lane's own read of the landed
+  closure bytes: BP-724, BP-725 and
+  BP-731 each begin at a line start
+  with their list markers, while
+  BP-726, BP-727, BP-728, BP-729 and
+  BP-730 stand run on inside the
+  single wrapped paragraph the family
+  push made of its one prose file,
+  their headings standing
+  mid-paragraph with no marker and no
+  break, where the standing form
+  pushes each item as its own file.
+  The correction stands as follows:
+  BP-726, BP-727, BP-728, BP-729 and
+  BP-730 each stand as separate items
+  of this record in their own right,
+  each item's text beginning at its
+  own heading as it stands in the
+  closure head's contract (BP-726 at
+  "The battery stands run whole",
+  BP-727 at "The differential stands
+  run whole", BP-728 at "The pin suite
+  and the censuses", BP-729 at "The
+  storefront read stands taken",
+  BP-730 at "The closure figures of
+  this round stand deferred") and
+  running to the next item's heading,
+  and the round's items stand at eight
+  in number, BP-724 to BP-731, as the
+  record intends. The review's further
+  direction, to recalculate the
+  closure byte count, stands declined
+  with its ground stated: no byte of
+  BP-724 to BP-731 changes under this
+  record, so the closure figures of
+  BP-731, the contract at 1,852,637
+  bytes and the wrap census at 110
+  full occurrences and zero contiguous
+  on the closure head, stand true of
+  the closure head exactly as solved
+  at their fixed point and verified on
+  the landed bytes, and this record's
+  own bytes stand outside those
+  figures as the standing form
+  provides. Round 95 opens at BP-733.
