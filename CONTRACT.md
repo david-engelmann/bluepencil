@@ -53185,3 +53185,34 @@ in the round dossier, never a silent approximation.
   resolve95c.py, its figures deferred
   to Round 96's settlement at BP-739.
   Round 96 opens at BP-741.
+- BP-741. Repair record. Two
+  statements of this round stand
+  corrected here, both this lane's own
+  drafting errors, the originals
+  unrewritten. BP-737 states the base
+  census of 109 as standing at the
+  Round 94 head; the census of 109
+  stands at the Round 93 head, BP-723
+  its latest addition, and the Round
+  94 head's census stands at 110, the
+  figure BP-737 itself opens with,
+  BP-731 its latest addition. BP-740
+  states the contract at the closure
+  head as 1,873,809 bytes; it stands
+  at 1,873,814 bytes, this lane's hand
+  substitution of the additions phrase
+  at five bytes over the solver's
+  solved text being the whole
+  difference, and the additions stand
+  attributed as BP-740 at one in the
+  solved form. Every other figure in
+  BP-737 and BP-740 stands as stated:
+  the wrap census at the closure head
+  stands at 111 full and zero
+  contiguous on the landed bytes,
+  verified at this lane's hand after
+  the closure push; the pin suite at
+  241 over exactly 19; the golden by
+  digest alone; and the repair census
+  stands at twenty-four with this
+  record. Round 96 opens at BP-742.
