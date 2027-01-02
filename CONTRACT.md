@@ -53033,3 +53033,129 @@ in the round dossier, never a silent approximation.
   tree itself, its figures deferred to
   Round 96's settlement in the form
   BP-303 corrected.
+- BP-734. The base gate stands run
+  whole on the base tree
+  f76e24b22de8dea4eadc6a2f99db2ab1ebd1
+  6565 at this lane's hand. Assemblies
+  stood at 84 blobs for the base tree,
+  50 for the pinned flighttape tree
+  afd4d7d1 and 19 for the oracle tree,
+  zero mismatches in each, every blob
+  verified on fetch and on write,
+  modes honored. Cargo stood at 64
+  tests as library 3, binary 0, diff
+  18, inventory 18, proposals 25 and
+  doc 0, clippy and fmt clean. The
+  standing laws stand verified in the
+  landed texts: BP-4 (the output is a
+  diff for a human and is never auto
+  applied), BP-12 (the tool never
+  writes to the rules file it judges),
+  the loader's version law and
+  precedence (shape, then version,
+  then entries), the draw's entropy
+  law, and the dangling chain's split
+  at 41 links. The base build's binary
+  stands at md5
+  0492bbe25565f4a4e65aceba02e6779d.
+  The typography scan over the base
+  tree's own 82 text files stood at 0
+  em dashes and 0 en dashes with the
+  planted control counted first at one
+  U+2014 and two U+2013.
+- BP-735. The battery stands run whole
+  on both builds at this lane's hand:
+  44 cells (W4 E4 P7 V23 G6) and 0
+  failures, the port and the oracle
+  paired identical on every cell. The
+  split probe stands at 0 failures,
+  the contracted split standing whole:
+  the dangling chain at depth 41
+  divides the arms outright, the
+  oracle walking the chain and the
+  port refusing, and the port's
+  refusal standing as the exact text
+  'error, bluepencil never writes to
+  its inputs'.
+- BP-736. The differential stands run
+  whole at this lane's hand: 16 cases
+  and 220 steps and 0 failures, parity
+  standing in BP-616's corrected
+  account, the port and the oracle
+  standing in full parity on every
+  case and every step.
+- BP-737. The pin suite and the
+  censuses stand measured at this
+  lane's hand. The pin suite stands at
+  241 tests over exactly 19 targets on
+  the pinned flighttape tree, and the
+  golden stands by digest alone at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0
+  d401f297b5d61f6776903fa955a3 over
+  the 1,663-byte tape. The oracle ID
+  wrap census stands recounted at this
+  lane's hand on the base contract:
+  110 occurrences in full, every one
+  split across the wrap, and zero
+  contiguous, BP-731 standing as the
+  latest addition at one over the base
+  census of 109 at the Round 94 head,
+  itself one over BP-723. The repair
+  census stands at twenty-three:
+  BP-76, BP-123, BP-138, BP-146,
+  BP-154, BP-155, BP-163, BP-171,
+  BP-179, BP-229, BP-245, BP-267,
+  BP-303, BP-318, BP-368, BP-485,
+  BP-558, BP-607, BP-616, BP-625,
+  BP-690, BP-699 and BP-732.
+- BP-738. The storefront read stands
+  taken at this lane's hand on the
+  assembled base tree, and the
+  attempts of this round stand
+  recorded in the lane's attempts
+  file, each retry disclosed there.
+  Item 3 stands passing in fact at
+  this lane's read: the repository
+  description, the README lede at line
+  17 and the Cargo description stand
+  byte-identical at 197 chars, and the
+  package name stands at bluemark in
+  the fold settlement's form. Item 5's
+  counts stand measured on the base
+  tree in the standing form: TODO 47
+  and FIXME 47, every occurrence
+  inside the contract itself, and XXX
+  46 in total, 41 inside the contract
+  and five across src. Item 6 stands
+  with its fields in agreement: the
+  manifest carries license MIT and
+  version 0.1.0, and CITATION.cff
+  carries version 0.1.0, license MIT
+  and the repository-code URL of this
+  repository. Item 7 stands with its
+  relative links counted at 65, 54
+  resolving inside the tree and 11
+  unresolved, every unresolved
+  reference a media path under the
+  book sources, the docs workflow's
+  copy of docs/media to book/src/media
+  standing as the build-time
+  resolution. Item 8 stands NOT
+  PASSING: the homepage stands null.
+  Item 9 stands NOT PASSING: releases
+  and tags stand at zero, read live at
+  this lane's hand. Item 10 stands as
+  not rendered.
+- BP-739. The closure figures of this
+  round stand deferred to Round 96's
+  settlement. The closure gate runs on
+  the closure tree itself under
+  resolve95c.py, which resolves the
+  branch head live and asserts the
+  head and tree it resolves before the
+  gate runs; its stage logs and lock
+  course stand banked in this lane's
+  scratch, and Round 96's settlement
+  discharges this deferral from them
+  in full, in the form BP-303
+  corrected.
