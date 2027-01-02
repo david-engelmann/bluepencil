@@ -52555,3 +52555,29 @@ in the round dossier, never a silent approximation.
   the gate's form and the closure
   item's own figures as solved at
   their fixed point in BP-731.
+- BP-731. Round 94 closes. The record
+  stands at BP-1 to BP-731 in the
+  Status range. The settlement of PR
+  177 stands at BP-724, the base gate
+  at BP-725, the battery and split
+  probe at BP-726, the differential at
+  BP-727, the pin suite and census at
+  BP-728, and the storefront and
+  attempts at BP-729, with the closure
+  deferral at BP-730. The contract on
+  the closure head stands at 1,852,637
+  bytes. The wrap census on the
+  closure head, measured on the
+  intended closure bytes before this
+  push and standing to be verified on
+  the landed bytes, stands at 110 full
+  occurrences of the oracle identifier
+  255d973dc51ba9e80d056afd1575688a3432
+  a370 and zero contiguous, the
+  additions over the base census of
+  109 standing attributed as BP-731 at
+  one. The closure gate runs on the
+  closure tree itself under
+  resolve94c.py, its figures deferred
+  to Round 95's settlement at BP-730.
+  Round 95 opens at BP-732.
