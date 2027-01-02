@@ -52373,3 +52373,185 @@ in the round dossier, never a silent approximation.
   itself, its figures deferred to
   Round 95's settlement in the form
   BP-303 corrected.
+- BP-725. The base gate stands run
+  whole on the base tree at this
+  lane's hand. The gate's launcher
+  started at 2027-01-02T10:14:27Z, the
+  shared build slot's bound of 600
+  seconds expired unacquired at
+  2027-01-02T10:24:27Z, and this
+  lane's own lock was acquired at
+  2027-01-02T10:24:27Z on the standing
+  precedent form, the runner exiting 0
+  under the lane lock with
+  RUN94_ALL_STAGES_DONE standing at
+  2027-01-02T10:43:20Z on its first
+  cycle. Its assemblies stood at 84
+  blobs for the base tree
+  3d2984cdf7db7bebba9eb85c6aa8aa54a540
+  db78, 50 blobs for the pin tree
+  afd4d7d13520411e003762548fc79082a1b9
+  cf6e and 19 blobs for the oracle
+  tree 9ca149db, each with zero
+  mismatches against the live API,
+  mode-for-mode as well as
+  blob-for-blob. Its cargo suite stood
+  at 64 tests as library 3, binary 0,
+  diff 18, inventory 18, proposals 25
+  and doc 0, with clippy and fmt
+  clean. The standing laws stand
+  verified in the landed texts the
+  suite exercises: BP-4, that output
+  is a diff for a human and never auto
+  applied; BP-12, that the port never
+  writes to the rules file it judges;
+  the loader's version law, accepting
+  observations_version "1.0" or its
+  absence and refusing any other value
+  by name, with precedence shape, then
+  version, then entries; the draw's
+  entropy law, OS entropy carried per
+  candidate; and the dangling chain at
+  41 links splitting the arms
+  outright, the port refusing with the
+  exact stderr "error, bluepencil
+  never writes to its inputs" while
+  the oracle writes. The base build's
+  binary stands at md5
+  0492bbe25565f4a4e65aceba02e6779d.
+  The typography scan over the base
+  tree's own 82 text files stood at 0
+  em dashes and 0 en dashes with the
+  planted control counted first at one
+  U+2014 and two U+2013. BP-726. The
+  battery stands run whole on both
+  builds at this lane's hand.
+  battery21.py stands at md5
+  fbbe91ffaa756094ebea480fd5865906 and
+  split_probe21.py at md5
+  cb87cded93c3b5754a7c84c6f81b61f6,
+  the harness texts verified against
+  the standing forms before reliance.
+  The battery stood at 44 cells, W4 E4
+  P7 V23 G6, with 0 failures across
+  both builds. The split probe stood
+  at n=42 with 0 failures, its single
+  divergence the contracted
+  dangling-chain split of BP-725, the
+  oracle writing where the port
+  refuses with the exact stderr the
+  law names. BP-727. The differential
+  stands run whole at this lane's
+  hand. differential21.py stands at
+  md5
+  9f346303a241cdef3c863713cdd68503,
+  verified against the standing form
+  before reliance. The differential
+  stood at 16 cases and 220 steps with
+  0 failures, parity stated in
+  BP-616's corrected account, the
+  usage and error-text surface inside
+  the comparison as the corrected
+  account contracts it. BP-728. The
+  pin suite and the censuses stand
+  measured at this lane's hand. The
+  pin stands at commit
+  74a83298aeb31c82e62b9fb0c613f5bc8600
+  799e, tree
+  afd4d7d13520411e003762548fc79082a1b9
+  cf6e, 50 blobs assembled fresh
+  through the API with zero
+  mismatches, mode-for-mode as well as
+  blob-for-blob. Its suite stood at
+  241 tests over exactly 19 result
+  lines, recounted at this lane's hand
+  from the stage log. The golden check
+  stood by digest alone at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0
+  d401f297b5d61f6776903fa955a3 over
+  the 1,663-byte converted tape, the
+  golden fixture blob standing at
+  1,661 bytes. The oracle ID wrap
+  census on the base contract stands
+  at 109 full occurrences and zero
+  contiguous, every occurrence split
+  across the contract's wrap; the
+  attribution stands through BP-723,
+  with BP-720 and BP-723 the latest
+  additions at one each over the
+  census BP-715 stated. The repair
+  census stands at twenty-two, BP-76
+  and BP-123 inside their rounds'
+  ranges and BP-138, BP-146, BP-154,
+  BP-155, BP-163, BP-171, BP-179,
+  BP-229, BP-245, BP-267, BP-303,
+  BP-318, BP-368, BP-485, BP-558,
+  BP-607, BP-616, BP-625, BP-690 and
+  BP-699 outside, each verified at
+  this lane's hand against the fetched
+  head contract. BP-729. The
+  storefront read stands taken on the
+  assembled base tree and live at this
+  lane's hand. Item 3 stands PASSING:
+  the repository description, the
+  README lede and the Cargo
+  description stand byte-identical at
+  197 characters, and the package name
+  stands at bluemark with the library
+  and binary names unchanged. Item 5's
+  counts stand measured on the base
+  tree in the standing form: TODO 46
+  and FIXME 46, all inside the
+  contract, and XXX 45, forty in the
+  contract and five across src, the
+  head contract's counts rising by
+  self-quoting in the standing form.
+  Item 6 stands at license MIT and
+  version 0.1.0 at the manifest and
+  the citation, the citation's
+  repository field naming the
+  repository. Item 7 stands at 65
+  relative links with 54 resolving
+  in-tree, the 11 unresolved all book
+  media paths, with docs.yml copying
+  docs/media to book/src/media at
+  build time. Item 8 stands NOT
+  PASSING by name: the homepage stands
+  null, read live. Item 9 stands NOT
+  PASSING by name: releases stand at
+  zero and tags at zero, read live.
+  Item 10 stands stated as not
+  rendered, no rendered check
+  standing. The attempts record stands
+  as follows: Codespaces starts stand
+  refused account-wide on billing
+  (HTTP 402) as the established record
+  states, and no fresh start was
+  attempted; the base gate's lock
+  course stands disclosed in BP-725,
+  the shared slot's bound expiring
+  unacquired and this lane's own lock
+  taken on the standing precedent
+  form; and the spent Round 93
+  assemblies and target directories
+  stand removed before the gate under
+  the volume's standing pressure,
+  disclosed in this lane's bank.
+  BP-730. The closure figures of this
+  round stand deferred to Round 95's
+  settlement in the form BP-303
+  corrected: the closure gate runs on
+  the closure tree itself under
+  resolve94c.py, which resolves the
+  branch head live and asserts the
+  closure head and tree before the
+  gate runs; its outcome, assemblies,
+  suite counts, battery, split probe,
+  differential, pin, golden, scan and
+  closing pair stand to be discharged
+  there from the closure gate's own
+  stage logs at that lane's hand. What
+  stands contracted in this round is
+  the gate's form and the closure
+  item's own figures as solved at
+  their fixed point in BP-731.
