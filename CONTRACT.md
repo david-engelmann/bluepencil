@@ -52005,3 +52005,29 @@ in the round dossier, never a silent approximation.
   nothing in this deferral asserts a
   closure figure in this round's own
   items.
+- BP-723. Round 93 closes. The record
+  stands at BP-1 to BP-723 in the
+  Status range. The settlement of PR
+  174 stands at BP-716, the base gate
+  at BP-717, the battery and split
+  probe at BP-718, the differential at
+  BP-719, the pin suite and census at
+  BP-720, and the storefront and
+  attempts at BP-721, with the closure
+  deferral at BP-722. The contract on
+  the closure head stands at 1,833,461
+  bytes. The wrap census on the
+  closure head, measured on the
+  intended closure bytes before this
+  push and standing to be verified on
+  the landed bytes, stands at 109 full
+  occurrences of the oracle identifier
+  255d973dc51ba9e80d056afd1575688a3432
+  a370 and zero contiguous, the
+  additions over the base census of
+  107 standing attributed as BP-720
+  and BP-723 at one each. The closure
+  gate runs on the closure tree itself
+  under resolve93c.py, its figures
+  deferred to Round 94's settlement at
+  BP-722. Round 94 opens at BP-724.
