@@ -53159,3 +53159,29 @@ in the round dossier, never a silent approximation.
   discharges this deferral from them
   in full, in the form BP-303
   corrected.
+- BP-740. Round 95 closes. The record
+  stands at BP-1 to BP-740 in the
+  Status range. The settlement of PR
+  179 stands at BP-733, the base gate
+  at BP-734, the battery and split
+  probe at BP-735, the differential at
+  BP-736, the pin suite and census at
+  BP-737, and the storefront and
+  attempts at BP-738, with the closure
+  deferral at BP-739. The contract on
+  the closure head stands at 1,873,809
+  bytes. The wrap census on the
+  closure head, measured on the
+  intended closure bytes before this
+  push and standing to be verified on
+  the landed bytes, stands at 111 full
+  occurrences of the oracle identifier
+  255d973dc51ba9e80d056afd1575688a3432
+  a370 and zero contiguous, the
+  additions over the base census of
+  110 standing attributed as BP-740 at
+  one each. The closure gate runs on
+  the closure tree itself under
+  resolve95c.py, its figures deferred
+  to Round 96's settlement at BP-739.
+  Round 96 opens at BP-741.
